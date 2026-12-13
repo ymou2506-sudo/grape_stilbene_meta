@@ -123,6 +123,21 @@ in the article remain significant (FDR < 0.05) and five more pass the threshold:
 were just above it (FDR 0.0504-0.0506, including plant-pathogen interaction) and
 ath00999, whose gene set KEGG has changed.
 
+## Additions in version 1.1.0
+
+Version 1.1.0 adds the robustness analyses (steps 13a-13d), the figures of the revised
+article (step 14) and Table S6 (step 15). Steps 03-12 and their result tables are unchanged.
+Two drawing errors were corrected: `fig3_forest` marked every RNA-seq study as a microarray
+study, and the wording of `fig2_workflow` now follows the article.
+
+On 13 December 2026 steps 13a-15 were run in a separate copy of the repository with the
+archived matrices (`bash run_pipeline.sh --from 13`, about 5 min). All 17 tables in
+`results/13_robustness/` were byte-identical to the archived ones, the eight figures were
+identical at 150 dpi, and the contents of Tables S1-S6 were identical. The Snakemake rules
+for these steps run the same commands but have not been executed separately.
+
+`results/13_robustness/hartung_knapp.tsv` (8 MB) is in the Zenodo archive only.
+
 ## Rerunning
 
 ```bash

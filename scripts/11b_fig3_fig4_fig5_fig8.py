@@ -58,12 +58,12 @@ for pi, (ax, (gid, sym)) in enumerate(zip(axes.flat, PANELS)):
         ax.axhspan(yb-0.5, yb+0.5, color=PALE, zorder=0)
     for y, (_, r) in zip(ys, sub.iterrows()):
         lo, hi = r.log2fc - 1.96*r.lfcse, r.log2fc + 1.96*r.lfcse
-        c = BLUE if r.mod == "RNA-seq" else ACCENT
+        c = BLUE if r["mod"] == "RNA-seq" else ACCENT
         ax.plot([lo, hi], [y, y], color=c, lw=1.5, zorder=2)
     w = 1.0/sub.lfcse.values**2
     sizes = 38 + 100*(w/w.max())
     for i, ((_, r), y) in enumerate(zip(sub.iterrows(), ys)):
-        if r.mod == "RNA-seq":
+        if r["mod"] == "RNA-seq":
             ax.scatter(r.log2fc, y, s=sizes[i], color=BLUE,
                        edgecolors="white", linewidths=0.7, zorder=3)
         else:

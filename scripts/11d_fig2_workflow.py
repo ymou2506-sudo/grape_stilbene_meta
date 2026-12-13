@@ -105,7 +105,7 @@ details = [
      "WRKY03 (= WRKY8), TCP14 repression; HY5 \u2192 MYB14/15"],
 ]
 outputs = [
-    "749 robust up-regulated genes",
+    "749 induced genes",
     "69 stilbene-core hubs (r = 0.406)",
     f"weighted mean AUC = {LOSO:.3f}",
     "AC element OR 15.0; extended W-box OR 3.26",
@@ -135,7 +135,7 @@ CX, CW = 75.0, 23.5
 box(CX, 62.5, CW, 17.5, NAVY, ec=NAVY, lw=1.2)
 text(CX+CW/2, 77.0, "Consensus ranking", size=10.2, color="white",
      weight="bold", ha="center")
-text(CX+CW/2, 73.6, "mean of 3 scaled evidence streams", size=8.3,
+text(CX+CW/2, 73.6, "mean percentile of up to 3 streams", size=8.3,
      color=LIGHT, ha="center")
 text(CX+CW/2, 70.6, "meta  +  WGCNA  +  ML", size=9.2, color="white",
      weight="bold", ha="center")
@@ -145,7 +145,7 @@ text(CX+CW/2, 64.6, "\u2192 tiered candidate list", size=8.6, color="white",
      ha="center", style="italic")
 
 box(CX, 20.5, CW, 31.5, "#fbf6ec", ec=ACCENT, lw=1.4)
-text(CX+CW/2, 49.4, "Ranked stilbene regulators", size=10.2, color="#7a4a00",
+text(CX+CW/2, 49.4, "Ranked candidate regulators", size=10.2, color="#7a4a00",
      weight="bold", ha="center")
 text(CX+1.4, 45.6,
      "Top-ranked TFs:", size=8.4, color=NAVY, weight="bold")

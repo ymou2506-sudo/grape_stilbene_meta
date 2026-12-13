@@ -1,5 +1,5 @@
 # ============================================================
-# Snakefile - steps 03-12, from the Salmon quantifications to figures and tables.
+# Snakefile - steps 03-15, from the Salmon quantifications to figures and tables.
 # Equivalent to run_pipeline.sh, with dependency tracking.
 #   snakemake -s workflow/Snakefile --cores 8          (run from the repository root)
 #   snakemake -s workflow/Snakefile -n                 (dry run)
@@ -15,11 +15,14 @@ MOT = "results/09_motif_enrichment"
 FIG = "results/08_figures"
 FIGS = ["fig1_study_flow", "fig2_workflow", "fig3_forest", "fig4_loso_auc", "fig5_network",
         "fig6_tf_ranking", "fig7_motif_enrichment", "fig8_s06_sts_trajectory", "fig9_funnel_egger"]
+MSFIGS = ["Figure_1", "Figure_2", "Figure_3", "Figure_4", "Figure_5", "Figure_6", "Figure_S2", "Figure_S5"]
+ROB = "results/13_robustness"
 
 rule all:
     input:
         expand(f"{FIG}/{{f}}.pdf", f=FIGS),
-        "results/12_supplementary_tables/Supplementary_Tables_S1-S5.xlsx"
+        "results/12_supplementary_tables/Supplementary_Tables_S1-S6.xlsx",
+        expand("results/14_manuscript_figures/{f}.pdf", f=MSFIGS)
 
 rule matrix:                       # 03
     input:
@@ -191,14 +194,70 @@ rule fig_2:                        # 11d (schematic; AUC and network size from 0
     shell:
         "python scripts/11d_fig2_workflow.py > {log} 2>&1"
 
-rule supplementary_tables:         # 12
+rule robustness_meta:              # 13a
     input:
+        f"{META}/meta_effects.tsv", f"{META}/meta_robust_up.tsv", f"{META}/all_studies_deg.tsv", f"{MAT}/gene_counts.tsv",
+           expand(f"{ARR}/{{s}}/{{s}}_deg.tsv", s=["S01", "S08", "S11"])
+    output:
+        f"{ROB}/sts_family_per_study.tsv", f"{ROB}/sts_family_meta.tsv", f"{ROB}/subgroup.tsv",
+           f"{ROB}/refit_summary.tsv", f"{ROB}/refit_markers.tsv"
+    log:
+        "logs/13a.log"
+    shell:
+        "Rscript scripts/13a_robustness_meta.R > {log} 2>&1"
+
+rule robustness_promoter_ranking:  # 13b
+    input:
+        f"{MOT}/motif_enrichment.tsv", "results/07_grn/final_candidate_ranking.tsv", "results/07_grn/tf_sts_coexpression.tsv",
+           f"{META}/meta_effects.tsv", "results/06_ml/loso_auc.tsv", f"{MAT}/gene_tpm.tsv"
+    output:
+        f"{ROB}/motif_clustered.tsv", f"{ROB}/motif_gc_matched.tsv", f"{ROB}/motif_tandem_arrays.tsv",
+           f"{ROB}/ranking_sensitivity.tsv", f"{ROB}/regulator_recovery.tsv", f"{ROB}/sts_score_auc.tsv"
+    log:
+        "logs/13b.log"
+    shell:
+        "python scripts/13b_robustness_promoter_ranking.py > {log} 2>&1"
+
+rule baseline_heterogeneity:       # 13c
+    input:
+        f"{ROB}/sts_family_per_study.tsv", f"{MAT}/gene_tpm.tsv", f"{FIG}/s06_gene_tpm.tsv"
+    output:
+        f"{ROB}/sts_baseline.tsv", f"{ROB}/baseline_regression.tsv", f"{ROB}/baseline_all_genes.tsv", f"{ROB}/hartung_knapp.tsv"
+    log:
+        "logs/13c.log"
+    shell:
+        "Rscript scripts/13c_baseline_heterogeneity.R > {log} 2>&1"
+
+rule baseline_validation:          # 13d
+    input:
+        f"{ROB}/sts_baseline.tsv", f"{ROB}/sts_family_per_study.tsv"
+    output:
+        f"{ROB}/baseline_validation.tsv", f"{ROB}/baseline_within_study.tsv"
+    log:
+        "logs/13d.log"
+    shell:
+        "Rscript scripts/13d_baseline_validation.R > {log} 2>&1"
+
+rule manuscript_figures:           # 14
+    input:
+        f"{ROB}/baseline_validation.tsv", f"{ROB}/baseline_within_study.tsv", f"{ROB}/subgroup.tsv", f"{ROB}/motif_clustered.tsv",
+           f"{ROB}/sts_score_auc.tsv", f"{ROB}/baseline_regression.tsv", f"{MOT}/go_enrichment.tsv", f"{MOT}/kegg_enrichment.tsv"
+    output:
+        expand("results/14_manuscript_figures/{f}.pdf", f=MSFIGS)
+    log:
+        "logs/14.log"
+    shell:
+        "python scripts/14_manuscript_figures.py > {log} 2>&1"
+
+rule supplementary_tables:         # 15 (script 12; Table S6 needs 13a-13d)
+    input:
+        f"{ROB}/baseline_validation.tsv", f"{ROB}/refit_markers.tsv", f"{ROB}/motif_clustered.tsv",
         f"{META}/meta_effects.tsv", "results/05_wgcna/sts_module_hub_genes.tsv",
            "results/07_grn/final_candidate_ranking.tsv", f"{MOT}/go_enrichment.tsv",
            f"{MOT}/kegg_enrichment.tsv", f"{MOT}/motif_enrichment.tsv"
     output:
-        "results/12_supplementary_tables/Supplementary_Tables_S1-S5.xlsx"
+        "results/12_supplementary_tables/Supplementary_Tables_S1-S6.xlsx"
     log:
-        "logs/12.log"
+        "logs/15.log"
     shell:
         "python scripts/12_supplementary_tables.py > {log} 2>&1"

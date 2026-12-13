@@ -3,7 +3,7 @@
 # run_pipeline.sh - re-run the analysis from the Salmon quantifications
 #                   (or from the expression matrices) to the figures and tables.
 #
-#   bash run_pipeline.sh            # steps 03-12 (needs results/02_quant + the reference GTF)
+#   bash run_pipeline.sh            # steps 03-15 (needs results/02_quant + the reference GTF)
 #   bash run_pipeline.sh --from 04  # start from the released expression matrices
 #
 # Steps 00-02 (metadata, ~490 GB of reads, Salmon) are run separately, see README.
@@ -15,7 +15,7 @@ FROM="03"
 case "${1:-}" in
     "")     ;;
     --from) FROM="${2:-}"
-            [[ "$FROM" =~ ^(0[3-9]|1[0-2])[a-d]?$ ]] || { echo "usage: bash run_pipeline.sh [--from STEP]   (STEP 03-12, e.g. 04 or 10c)"; exit 2; } ;;
+            [[ "$FROM" =~ ^(0[3-9]|1[0-5])[a-d]?$ ]] || { echo "usage: bash run_pipeline.sh [--from STEP]   (STEP 03-15, e.g. 04 or 10c)"; exit 2; } ;;
     *)      echo "usage: bash run_pipeline.sh [--from STEP]"; exit 2 ;;
 esac
 mkdir -p logs
@@ -65,5 +65,10 @@ run 11a  python  scripts/11a_fig1_fig6_fig9.py
 run 11b  python  scripts/11b_fig3_fig4_fig5_fig8.py
 run 11c  python  scripts/11c_fig7_motif_enrichment.py
 run 11d  python  scripts/11d_fig2_workflow.py
-run 12   python  scripts/12_supplementary_tables.py
+run 13a  Rscript scripts/13a_robustness_meta.R
+run 13b  python  scripts/13b_robustness_promoter_ranking.py
+run 13c  Rscript scripts/13c_baseline_heterogeneity.R
+run 13d  Rscript scripts/13d_baseline_validation.R
+run 14   python  scripts/14_manuscript_figures.py
+run 15   python  scripts/12_supplementary_tables.py      # last: Table S6 needs steps 13a-13d
 echo "[$(date +%T)] all steps finished"

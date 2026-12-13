@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""12_supplementary_tables.py - build Supplementary_Tables_S1-S5.xlsx
+"""12_supplementary_tables.py - build Supplementary_Tables_S1-S6.xlsx
 
-Five sheets (Table S1-S5) from the analysis result TSVs:
+Six sheets (Table S1-S6) from the analysis result TSVs:
   S1 full random-effects meta-analysis (23,870 genes)
   S2 WGCNA module-trait correlations + tan-module hub genes
   S3 complete consensus candidate ranking (21,788 genes)
   S4 STS promoter motif counts/presence + genome-wide motif enrichment
   S5 GO enrichment, KEGG enrichment, grape-to-Arabidopsis best-hit mapping
+  S6 robustness analyses (steps 13a-13d)
 """
 import os
 import numpy as np
@@ -17,7 +18,7 @@ from openpyxl.utils import get_column_letter
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 R = os.path.join(BASE, "results")
-OUT = os.path.join(BASE, "results", "12_supplementary_tables", "Supplementary_Tables_S1-S5.xlsx")
+OUT = os.path.join(BASE, "results", "12_supplementary_tables", "Supplementary_Tables_S1-S6.xlsx")
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 
 TITLE_FONT = Font(bold=True, size=11)
@@ -242,11 +243,35 @@ hrC, drC, _ = write_table(ws, bh, None, start_row=n2 + 2,
     section="C. Grape-to-Arabidopsis TAIR10.1 BLASTp best-hit mapping "
             "(E < 10⁻⁵, identity ≥30%, query coverage ≥40%)")
 finish_sheet(ws,
-    "Table S5. Orthology-based functional enrichment of the robust up-regulated "
+    "Table S5. Orthology-based functional enrichment of the induced "
     "genes and the complete grape-to-Arabidopsis best-hit mapping underlying it. "
     "(A) GO enrichment; (B) KEGG enrichment; (C) best-hit BLASTp table.",
     max(go.shape[1], kegg.shape[1], bh.shape[1]),
     title_height=42, freeze=f"A{drA}")
+
+# ---------------------------------------------------------------- Table S6
+RB = os.path.join(R, "13_robustness")
+if os.path.isdir(RB):
+    ws = wb.create_sheet("Table S6"); row = 3
+    for f, t in [("sts_family_per_study", "A. STS family total (47 loci): effect per RNA-seq study"),
+                 ("sts_family_meta", "B. STS family total: pooled effects"),
+                 ("subgroup", "C. Pooled effects by stress class (Hartung-Knapp); QM_p and R2 refer to stress class as moderator"),
+                 ("refit_summary", "D. Genome-wide refits: number of induced genes (pooled effect > 0, FDR < 0.05)"),
+                 ("refit_markers", "E. Genome-wide refits: marker genes"),
+                 ("sts_baseline", "F. STS family expression in control and treated samples"),
+                 ("baseline_regression", "G. Meta-regression of the STS effect on control level"),
+                 ("baseline_validation", "H. Checks of the relation between control level and effect"),
+                 ("baseline_within_study", "I. Genotype x time combinations within S04 and S05"),
+                 ("motif_clustered", "J. Promoter elements with one member per similarity group"),
+                 ("motif_gc_matched", "K. Promoter elements against GC-matched promoter sets"),
+                 ("motif_tandem_arrays", "L. Promoter elements in the tandem arrays of at least ten genes"),
+                 ("ranking_sensitivity", "M. Transcription-factor ranks under alternative scoring rules"),
+                 ("regulator_recovery", "N. Correlation of published regulators with STS genes"),
+                 ("sts_score_auc", "O. Classifier and STS-only baseline: AUC per study")]:
+        d = pd.read_csv(os.path.join(RB, f + ".tsv"), sep="\t")
+        for c in d.select_dtypes("float"): d[c] = d[c].map(lambda v: float(f"{v:.4g}") if pd.notna(v) else v)
+        row = write_table(ws, d, None, start_row=row, section=t)[2] + 1
+    finish_sheet(ws, "Table S6. Robustness analyses.", 15)
 
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 wb.save(OUT)

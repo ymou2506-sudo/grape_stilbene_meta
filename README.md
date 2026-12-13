@@ -12,7 +12,7 @@ integrated with co-expression (WGCNA), machine learning and promoter-motif evide
 rank candidate regulators of stilbene synthase (STS) genes.
 
 * **Code** (this repository): MIT licence.
-* **Data archive** (Zenodo, [doi:10.5281/zenodo.25119068](https://doi.org/10.5281/zenodo.25119068)): this
+* **Data archive** (Zenodo, [doi:10.5281/zenodo.25119067](https://doi.org/10.5281/zenodo.25119067), latest version): this
   repository plus the files too large for git - the 521-sample gene-level TPM and count
   matrices, the reference and annotation files used, the BLAST search output and the
   dated copies of the GO annotation used. With it, the results can be regenerated
@@ -36,8 +36,8 @@ scripts/      numbered pipeline steps (below); scripts/setup/ builds reference/I
 resources/    curated small tables: ID maps (catalogue/, old_ids/), TF annotation and
               literature edges (ref/), Arabidopsis protein-to-locus table (enrichment/)
 results/      outputs of every step (large matrices in the Zenodo archive)
-workflow/     Snakefile (steps 03-12)
-run_pipeline.sh   one-command re-run of steps 03-12
+workflow/     Snakefile (steps 03-15)
+run_pipeline.sh   one-command re-run of steps 03-15
 ```
 
 ## Software
@@ -97,20 +97,24 @@ in `datasets/studies.tsv`).
 
 | Step | Script | What it does | Article |
 |---|---|---|---|
-| 00-01 | `00_fetch_sra_metadata.py`, `01*_download*` | run metadata, download, fastp QC; S02 pseudo-bulk proxy; S06 figshare | Methods 2.1-2.3, Fig. 1 |
+| 00-01 | `00_fetch_sra_metadata.py`, `01*_download*` | run metadata, download, fastp QC; S02 pseudo-bulk proxy; S06 figshare | Methods 2.1-2.3 |
 | 02 | `02_quantify_salmon.sh`, `02b_parallel_quant.sh` | Salmon against the augmented PN40024.v4 transcriptome | 2.3 |
 | 03 | `03_build_expression_matrix.R` | tximport gene matrices; drops zero-count (S14) and excluded (S06) samples | 2.3 |
-| 04 | `04_deg_per_study.R`; `04a-c_microarray_*.R` | DESeq2 per study (`~ genotype + group` when needed); limma for S01/S08/S11 | 2.4-2.5 |
-| 05 | `05_meta_analysis.R` | REML random-effects meta-analysis per gene (>= 3 studies) | 2.6, Fig. 3, Table S1 |
+| 04 | `04_deg_per_study.R`; `04a-c_microarray_*.R` | DESeq2 per study (`~ genotype + group` when needed); limma for S01/S08/S11 | 2.3-2.4 |
+| 05 | `05_meta_analysis.R` | REML random-effects meta-analysis per gene (>= 3 studies) | 2.5, Table S1 |
 | 06 | `06_wgcna.R` | signed WGCNA on within-study z-scores; STS module | 2.7, Table S2 |
-| 07 | `07_ml_screening.py` | RF + LASSO + SVM-RFE + XGBoost importance (rank-averaged over 50 seeds); leave-one-study-out AUC (20 seeds) | 2.8, Fig. 4 |
-| 08 | `08_grn_prediction.py` | consensus ranking of the three evidence streams; network | 2.9, Figs 5-6, Table 2, Table S3 |
-| 09 | `09_s06_tpm.R` | S06 STS trajectories | 2.13, Fig. 8 |
+| 07 | `07_ml_screening.py` | RF + LASSO + SVM-RFE + XGBoost importance (rank-averaged over 50 seeds); leave-one-study-out AUC (20 seeds) | 2.8 |
+| 08 | `08_grn_prediction.py` | consensus ranking of the three evidence streams; network | 2.9, Table S3 |
+| 09 | `09_s06_tpm.R` | S06 gene-level TPM and differential table | 2.2 |
 | 10a-b | `10a_enrichment_references.sh`, `10b_blastp_orthology.sh` | Arabidopsis references; longest-isoform BLASTp | 2.11 |
-| 10c | `10c_motif_scan.py` | promoter motif scan (3 kb), Fisher tests | 2.10, Fig. 7A, Table S4 |
-| 10d | `10d_go_kegg_enrichment.py` | GO/KEGG over-representation | 2.11, Fig. 7B-C, Table S5 |
-| 11a-d | `11*_fig*.py` | Figures 1-9 (PDF + 300-dpi PNG; Fig. 2 values read from steps 07-08); funnel plots and Egger tests in 11a | Figs 1-9, 2.12 |
-| 12 | `12_supplementary_tables.py` | Supplementary Tables S1-S5 workbook | Tables S1-S5 |
+| 10c | `10c_motif_scan.py` | promoter motif scan (3 kb), Fisher tests | 2.10, Table S4 |
+| 10d | `10d_go_kegg_enrichment.py` | GO/KEGG over-representation | 2.11, Table S5 |
+| 11a-d | `11*_fig*.py` | figures of release v1.0.0 (`results/08_figures/`); three are still used: workflow (`fig2_workflow`), network (`fig5_network`), funnel plots and Egger tests (`fig9_funnel_egger`) | 2.12, Figs S1, S3, S4 |
+| 13a | `13a_robustness_meta.R` | STS family total per study and pooled; stress-class subgroups; leave-one-out and other refits | 2.4-2.6, Figs 2, S5A, Table S6 |
+| 13b | `13b_robustness_promoter_ranking.py` | promoter tests corrected for tandem duplication and GC; ranking rules; recovery of published regulators; STS-only classifier baseline | 2.8-2.10, Figs 3, S5B, S5D, Table S6 |
+| 13c-d | `13c_baseline_heterogeneity.R`, `13d_baseline_validation.R` | STS level in controls as a source of heterogeneity, and its checks; genome-wide Hartung-Knapp tests | 2.5-2.6, Figs 2B, S5C, Table S6 |
+| 14 | `14_manuscript_figures.py` | Figures 1-6, S2 and S5 at print size | Figs 1-6, S2, S5 |
+| 15 | `12_supplementary_tables.py` | Supplementary Tables S1-S6 workbook (runs last) | Tables S1-S6 |
 
 Parameters are in `config/config.yaml` (steps 03-08) or at the top of each script.
 
@@ -128,13 +132,14 @@ descriptor-based, PlantTFDB family names) were built.
 
 ## Key outputs
 
-* `results/04_meta/meta_robust_up.tsv` - robustly stress-induced genes (FDR < 0.05, pooled log2FC > 0)
+* `results/04_meta/meta_robust_up.tsv` - induced genes (FDR < 0.05, pooled log2FC > 0)
 * `results/06_ml/loso_auc.tsv` - leave-one-study-out AUC per held-out study
 * `results/07_grn/final_candidate_ranking.tsv` - consensus regulator ranking
 * `results/07_grn/stilbene_regulatory_network.graphml` - network (Cytoscape)
 * `results/07_grn/tf_sts_coexpression.tsv` - correlation of each transcription factor with the STS genes
 * `results/09_motif_enrichment/` - promoter-motif, GO and KEGG enrichment
-* `results/08_figures/` - Figures 1-9; `results/12_supplementary_tables/` - Tables S1-S5
+* `results/13_robustness/` - robustness analyses
+* `results/14_manuscript_figures/` - Figures 1-6, S2 and S5; `results/12_supplementary_tables/` - Tables S1-S6
 
 `docs/REPRODUCIBILITY.md` reports an independent clean re-run of the whole pipeline and how
 its outputs compare with the article.

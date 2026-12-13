@@ -9,6 +9,8 @@ results/03_matrix/gene_counts.tsv
 results/03_matrix/gene_tpm.tsv
 results/06_ml/ml_importance_by_seed.tsv.gz
 results/08_figures/*.png
+results/13_robustness/hartung_knapp.tsv
+results/14_manuscript_figures/*.png
 results/08_figures/s06_gene_tpm.tsv
 resources/ref/*.gtf
 resources/ref/*.fa
