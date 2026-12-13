@@ -109,7 +109,7 @@ box(0.2,3.55,5.4,2.45,
 # left: S02 caveat (clean white card; hatch shown as a chip only)
 box(0.2,0.65,5.4,2.25,"",fc="white",ec=MID,lw=1.2)
 ax.text(0.45,2.55,"S02 included with caveat",fontsize=8.4,fontweight="bold",color=NAVY,zorder=3)
-chip(0.45,1.40,"10x snRNA-seq used as a truncated bulk proxy\n(first 8M R2 reads per run); LOSO AUC = 0.84","//")
+chip(0.45,1.40,"10x snRNA-seq used as a truncated bulk proxy\n(first 8M R2 reads per run); LOSO AUC = 0.85","//")
 
 # right: excluded container (no hatch behind any text)
 ax.add_patch(FancyBboxPatch((6.0,0.65),5.8,5.35,boxstyle="round,pad=0.02,rounding_size=0.10",
@@ -118,7 +118,7 @@ ax.add_patch(FancyBboxPatch((6.0,5.33),5.8,0.67,boxstyle="round,pad=0.02,roundin
              fc="#e9eef3",ec=GREY,lw=1.2,zorder=2))
 ax.text(8.9,5.665,"NOT included in primary analysis (n = 4)",ha="center",va="center",
         fontsize=8.7,fontweight="bold",color=NAVY,zorder=3)
-rows=[("S06 · constitutive defence, resistant V. piasezkii\n(effect reversal) — analysed separately (Fig. 8)","...."),
+rows=[("S06 · high baseline STS, resistant V. piasezkii\n(effect reversal) — analysed separately (Fig. 8)","...."),
       ("S14 · 3\u2032-DGE tag-seq — <2% quasi-mapping","...."),
       ("S03 · single-cell study — no public records yet","...."),
       ("S15 · no public accession; literature corroboration","....")]
