@@ -94,7 +94,7 @@ for s in rna:
     c = COL[CLASS[s]]; X, Y, E = b.control[s], x.log2fc[s], x.lfcse[s]; ax.errorbar(X, Y, 1.96 * E, fmt=MK[CLASS[s]], ms=5, color=c, lw=.9, mec="white", mew=.6, zorder=3); ax.annotate(lab(s), (X, Y), OFF[s], textcoords="offset points", fontsize=7)
 ax.plot(b.control["S06"], s6, "*", ms=10, mfc="white", mec=PM, mew=1.1, zorder=4); ax.annotate("S06† (not used in fit)", (b.control["S06"], s6), (-7, -3), textcoords="offset points", fontsize=7, ha="right")
 ax.axhline(0, color=SUB, lw=.8, ls=(0, (4, 3)), zorder=0); ax.set_xlim(2, 13); ax.set_xlabel("STS expression in controls, mean log$_2$(TPM + 1)"); ax.set_ylabel("log$_2$ fold change, STS family")
-ax.text(.97, .97, f"slope = {q.slope:.2f}, $P$ = {q.p:.4f}", transform=ax.transAxes, ha="right", va="top", fontsize=7.5); tag(ax, "B", -.17, "Effect against control level")
+ax.text(.97, .97, f"slope = \u2212{abs(q.slope):.2f}, $p$ = {q.p:.4f}", transform=ax.transAxes, ha="right", va="top", fontsize=7.5); tag(ax, "B", -.17, "Effect against control level")
 for i, (gid, t, k) in enumerate([("Vitvi16g01484", "STS48", "STS48"), ("Vitvi01g01680", "WRKY03/8", "WRKY03/8"), ("Vitvi08g00793", "WRKY24/33", "WRKY24/33"), ("Vitvi05g01733", "MYB15", "MYB15")]):
     ax = fig.add_axes([.145 + i * .2145, .105, .197, .36]); gene_panel(ax, gid, t, k, i == 0, (-6.5, 7.5) if i == 0 else (-4.5, 5.5)); ax.text(-.38 / .5633 if i == 0 else 0, 1.02, "CDEF"[i], transform=ax.transAxes, fontsize=10, fontweight="bold")
     if i: ax.texts[-1].set_position((-.03, 1.02))
