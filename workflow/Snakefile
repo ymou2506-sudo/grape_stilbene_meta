@@ -1,0 +1,204 @@
+# ============================================================
+# Snakefile - steps 03-12, from the Salmon quantifications to figures and tables.
+# Equivalent to run_pipeline.sh, with dependency tracking.
+#   snakemake -s workflow/Snakefile --cores 8          (run from the repository root)
+#   snakemake -s workflow/Snakefile -n                 (dry run)
+# Steps 00-02 (metadata, read download, Salmon) are documented in README.md.
+# ============================================================
+configfile: "config/config.yaml"
+
+MAT = "results/03_matrix"
+META = "results/04_meta"
+ARR = "results/04_microarray"
+ENR = "resources/enrichment"
+MOT = "results/09_motif_enrichment"
+FIG = "results/08_figures"
+FIGS = ["fig1_study_flow", "fig2_workflow", "fig3_forest", "fig4_loso_auc", "fig5_network",
+        "fig6_tf_ranking", "fig7_motif_enrichment", "fig8_s06_sts_trajectory", "fig9_funnel_egger"]
+
+rule all:
+    input:
+        expand(f"{FIG}/{{f}}.pdf", f=FIGS),
+        "results/12_supplementary_tables/Supplementary_Tables_S1-S5.xlsx"
+
+rule matrix:                       # 03
+    input:
+        "config/samplesheet.tsv", "config/exclude_studies.tsv", config["reference"]["annotation_gtf"]
+    output:
+        f"{MAT}/gene_tpm.tsv", f"{MAT}/gene_counts.tsv", "config/samplesheet.clean.tsv"
+    log:
+        "logs/03.log"
+    shell:
+        "Rscript scripts/03_build_expression_matrix.R > {log} 2>&1"
+
+rule deg:                          # 04
+    input:
+        f"{MAT}/gene_counts.tsv", "config/samplesheet.clean.tsv"
+    output:
+        f"{META}/all_studies_deg.tsv"
+    log:
+        "logs/04.log"
+    shell:
+        "Rscript scripts/04_deg_per_study.R > {log} 2>&1"
+
+rule microarray:                   # 04a-04c
+    output:
+        f"{ARR}/{{sid}}/{{sid}}_deg.tsv"
+    log:
+        "logs/04_microarray_{sid}.log"
+    params:
+        script=lambda w: {"S01": "04a_microarray_S01.R", "S08": "04b_microarray_S08.R",
+                              "S11": "04c_microarray_S11.R"}[w.sid]
+    shell:
+        "Rscript scripts/{params.script} > {log} 2>&1"
+
+rule meta:                         # 05
+    input:
+        f"{META}/all_studies_deg.tsv", expand(f"{ARR}/{{s}}/{{s}}_deg.tsv", s=["S01", "S08", "S11"])
+    output:
+        f"{META}/meta_effects.tsv", f"{META}/meta_robust_up.tsv", f"{META}/marker_genes_check.tsv"
+    log:
+        "logs/05.log"
+    shell:
+        "Rscript scripts/05_meta_analysis.R > {log} 2>&1"
+
+rule wgcna:                        # 06
+    input:
+        f"{MAT}/gene_tpm.tsv", "config/samplesheet.clean.tsv"
+    output:
+        "results/05_wgcna/sts_module_hub_genes.tsv", "results/05_wgcna/module_trait_corr.tsv"
+    log:
+        "logs/06.log"
+    shell:
+        "Rscript scripts/06_wgcna.R > {log} 2>&1"
+
+rule ml:                           # 07
+    input:
+        f"{MAT}/gene_tpm.tsv", "config/samplesheet.clean.tsv"
+    output:
+        "results/06_ml/ml_feature_ranking.tsv", "results/06_ml/loso_auc.tsv", "results/06_ml/loso_auc_by_seed.tsv",
+            "results/06_ml/ml_importance_by_seed.tsv.gz"
+    log:
+        "logs/07.log"
+    shell:
+        "python scripts/07_ml_screening.py > {log} 2>&1"
+
+rule grn:                          # 08
+    input:
+        f"{META}/meta_robust_up.tsv", "results/05_wgcna/sts_module_hub_genes.tsv",
+           "results/06_ml/ml_feature_ranking.tsv", f"{MAT}/gene_tpm.tsv"
+    output:
+        "results/07_grn/final_candidate_ranking.tsv", "results/07_grn/stilbene_regulatory_network.graphml",
+           "results/07_grn/tf_sts_coexpression.tsv"
+    log:
+        "logs/08.log"
+    shell:
+        "python scripts/08_grn_prediction.py > {log} 2>&1"
+
+rule s06_tpm:                      # 09
+    input:
+        "config/samplesheet.tsv", "config/samplesheet.clean.tsv", config["reference"]["annotation_gtf"]
+    output:
+        f"{FIG}/s06_gene_tpm.tsv", f"{META}/excluded_studies/S06_deg.tsv"
+    log:
+        "logs/09.log"
+    shell:
+        "Rscript scripts/09_s06_tpm.R > {log} 2>&1"
+
+rule enrichment_refs:              # 10a
+    output:
+        f"{ENR}/athdb.pin", f"{ENR}/np_to_locus.tsv"
+    log:
+        "logs/10a.log"
+    shell:
+        "bash scripts/10a_enrichment_references.sh > {log} 2>&1"
+
+rule blastp:                       # 10b
+    input:
+        f"{ENR}/athdb.pin", "resources/catalogue/v4.3_on_40X_ref_all_proteins.fasta"
+    output:
+        f"{ENR}/blastp_vvi_ath.tsv"
+    log:
+        "logs/10b.log"
+    threads:
+        8
+    shell:
+        "bash scripts/10b_blastp_orthology.sh {threads} > {log} 2>&1"
+
+rule motif:                        # 10c
+    input:
+        f"{META}/meta_robust_up.tsv", "resources/catalogue/v4.3_on_40X_ref_promoters_standard.fasta"
+    output:
+        f"{MOT}/motif_enrichment.tsv", f"{MOT}/sts_promoter_motif_counts.tsv", f"{MOT}/sts_promoter_motif_matrix.tsv"
+    log:
+        "logs/10c.log"
+    shell:
+        "python scripts/10c_motif_scan.py > {log} 2>&1"
+
+# kegg_enrichment.tsv is deliberately not an output: Snakemake would delete the archived
+# table, and step 10d only recomputes it if the KEGG tables have been downloaded.
+rule go_kegg:                      # 10d
+    input:
+        f"{META}/meta_robust_up.tsv", f"{ENR}/blastp_vvi_ath.tsv", f"{ENR}/np_to_locus.tsv"
+    output:
+        f"{MOT}/go_enrichment.tsv", f"{MOT}/grape_to_arabidopsis_besthit.tsv"
+    log:
+        "logs/10d.log"
+    shell:
+        "python scripts/10d_go_kegg_enrichment.py > {log} 2>&1"
+
+rule fig_1_6_9:                    # 11a
+    input:
+        "results/07_grn/final_candidate_ranking.tsv", f"{META}/all_studies_deg.tsv",
+           expand(f"{ARR}/{{s}}/{{s}}_deg.tsv", s=["S01", "S08", "S11"])
+    output:
+        f"{FIG}/fig1_study_flow.pdf", f"{FIG}/fig6_tf_ranking.pdf", f"{FIG}/fig9_funnel_egger.pdf"
+    log:
+        "logs/11a.log"
+    shell:
+        "python scripts/11a_fig1_fig6_fig9.py > {log} 2>&1"
+
+rule fig_3_4_5_8:                  # 11b
+    input:
+        f"{META}/marker_genes_check.tsv", "results/06_ml/loso_auc.tsv",
+           "results/07_grn/stilbene_regulatory_network.graphml", f"{FIG}/s06_gene_tpm.tsv"
+    output:
+        f"{FIG}/fig3_forest.pdf", f"{FIG}/fig4_loso_auc.pdf", f"{FIG}/fig5_network.pdf",
+            f"{FIG}/fig8_s06_sts_trajectory.pdf"
+    log:
+        "logs/11b.log"
+    shell:
+        "python scripts/11b_fig3_fig4_fig5_fig8.py > {log} 2>&1"
+
+rule fig_7:                        # 11c
+    input:
+        f"{MOT}/motif_enrichment.tsv", f"{MOT}/go_enrichment.tsv", f"{MOT}/kegg_enrichment.tsv"
+    output:
+        f"{FIG}/fig7_motif_enrichment.pdf"
+    log:
+        "logs/11c.log"
+    shell:
+        "python scripts/11c_fig7_motif_enrichment.py > {log} 2>&1"
+
+rule fig_2:                        # 11d (schematic; AUC and network size from 07-08)
+    input:
+        "results/06_ml/loso_auc.tsv", "results/07_grn/final_candidate_ranking.tsv",
+           "results/07_grn/stilbene_regulatory_network.graphml"
+    output:
+        f"{FIG}/fig2_workflow.pdf"
+    log:
+        "logs/11d.log"
+    shell:
+        "python scripts/11d_fig2_workflow.py > {log} 2>&1"
+
+rule supplementary_tables:         # 12
+    input:
+        f"{META}/meta_effects.tsv", "results/05_wgcna/sts_module_hub_genes.tsv",
+           "results/07_grn/final_candidate_ranking.tsv", f"{MOT}/go_enrichment.tsv",
+           f"{MOT}/kegg_enrichment.tsv", f"{MOT}/motif_enrichment.tsv"
+    output:
+        "results/12_supplementary_tables/Supplementary_Tables_S1-S5.xlsx"
+    log:
+        "logs/12.log"
+    shell:
+        "python scripts/12_supplementary_tables.py > {log} 2>&1"

@@ -1,0 +1,40 @@
+run_accession	sample_accession	sample_alias	sample_title	experiment_title
+SRR34726559	SAMN50209780	Sample10_infected_5dpi	sample10 grapevine leaves infected with E. necator 5dpi	Illumina NovaSeq X Plus sequencing: Single nucleus RNAseq Sample10_infected_5dpi
+SRR34726575	SAMN50209774	Sample8_infected_1dpi	sample8 grapevine leaves infected with E. necator 1dpi	Illumina NovaSeq X Plus sequencing: Single nucleus RNAseq Sample8_infected_1dpi
+SRR34883873	SAMN50476677	Sample 2 Control leaf 5dpi	Sample 2 mock inoculated grapevine leaf 5dpi RNAseq	Element AVITI sequencing: RNAseq Sample2_control_5dpi
+SRR34883876	SAMN50476690	Sample 3 Infected leaf 10dpi	Sample 3 E. necator inoculated grapevine leaf 10dpi RNAseq	Element AVITI sequencing: RNAseq Sample3_infected_10dpi
+SRR34883879	SAMN50476687	Sample 3 Infected leaf 5dpi	Sample 3 E. necator inoculated grapevine leaf 5dpi RNAseq	Element AVITI sequencing: RNAseq Sample3_infected_5dpi
+SRR34726557	SAMN50209779	Sample6_infected_5dpi	sample6 grapevine leaves infected with E. necator 5dpi	Illumina NovaSeq X Plus sequencing: Single nucleus RNAseq Sample6_infected_5dpi_lane1
+SRR34726571	SAMN50209776	Sample5_control_5dpi	sample5 control grapevine leaves 5dpi	Illumina NovaSeq X Plus sequencing: Single nucleus RNAseq Sample5_control_5dpi_lane2
+SRR34726577	SAMN50209767	Sample1B_control_1dpi	sample1B control grapevine leaves 1dpi	Illumina NovaSeq X Plus sequencing: Single nucleus RNAseq Sample1B_control_1dpi
+SRR34883869	SAMN50476681	Sample 3 Control leaf 10dpi	Sample 3 mock inoculated grapevine leaf 10dpi RNAseq	Element AVITI sequencing: RNAseq Sample3_control_10dpi
+SRR34883875	SAMN50476675	Sample 3 Control leaf 1dpi	Sample 3 mock inoculated grapevine leaf 1dpi RNAseq	Element AVITI sequencing: RNAseq Sample3_control_1dpi
+SRR34883880	SAMN50476686	Sample 2 Infected leaf 5dpi	Sample 2 E. necator inoculated grapevine leaf 5dpi RNAseq	Element AVITI sequencing: RNAseq Sample2_infected_5dpi
+SRR34883884	SAMN50476674	Sample 2 Control leaf 1dpi	Sample 2 mock inoculated grapevine leaf 1dpi RNAseq	Element AVITI sequencing: RNAseq Sample2_control_1dpi
+SRR34726565	SAMN50209772	Sample1_infected_1dpi	sample1 grapevine leaves infected with E. necator 1dpi	Illumina NovaSeq X Plus sequencing: Single nucleus RNAseq Sample1_infected_1dpi_lane1
+SRR34726568	SAMN50209773	Sample2_infected_1dpi	sample2 grapevine leaves infected with E. necator 1dpi	Illumina NovaSeq X Plus sequencing: Single nucleus RNAseq Sample2_infected_1dpi_lane2
+SRR34726569	SAMN50209778	Sample3B_infected_5dpi	sample3B grapevine leaves infected with E. necator 5dpi	Illumina NovaSeq X Plus sequencing: Single nucleus RNAseq Sample3B_infected_5dpi
+SRR34726570	SAMN50209777	Sample9_control_5dpi	sample9 control grapevine leaves 5dpi	Illumina NovaSeq X Plus sequencing: Single nucleus RNAseq Sample9_control_5dpi
+SRR34726573	SAMN50209775	Sample4_control_5dpi	sample4 control grapevine leaves 5dpi	Illumina NovaSeq X Plus sequencing: Single nucleus RNAseq Sample4_control_5dpi_lane2
+SRR34726574	SAMN50209775	Sample4_control_5dpi	sample4 control grapevine leaves 5dpi	Illumina NovaSeq X Plus sequencing: Single nucleus RNAseq Sample4_control_5dpi_lane1
+SRR34883868	SAMN50476682	Sample 1 Infected leaf 1dpi	Sample 1 E. necator inoculated grapevine leaf 1dpi RNAseq	Element AVITI sequencing: RNAseq Sample1_infected_1dpi
+SRR34883872	SAMN50476678	Sample 3 Control leaf 5dpi	Sample 3 mock inoculated grapevine leaf 5dpi RNAseq	Element AVITI sequencing: RNAseq Sample3_control_5dpi
+SRR34883878	SAMN50476688	Sample 1 Infected leaf 10dpi	Sample 1 E. necator inoculated grapevine leaf 10dpi RNAseq	Element AVITI sequencing: RNAseq Sample1_infected_10dpi
+SRR34883882	SAMN50476684	Sample 3 Infected leaf 1dpi	Sample 3 E. necator inoculated grapevine leaf 1dpi RNAseq	Element AVITI sequencing: RNAseq Sample3_infected_1dpi
+SRR34883883	SAMN50476683	Sample 2 Infected leaf 1dpi	Sample 2 E. necator inoculated grapevine leaf 1dpi RNAseq	Element AVITI sequencing: RNAseq Sample2_infected_1dpi
+SRR34883885	SAMN50476673	Sample 1 Control leaf 1dpi	Sample 1 mock inoculated grapevine leaf 1dpi RNAseq	Element AVITI sequencing: RNAseq Sample1_control_1dpi
+SRR34726558	SAMN50209779	Sample6_infected_5dpi	sample6 grapevine leaves infected with E. necator 5dpi	Illumina NovaSeq X Plus sequencing: Single nucleus RNAseq Sample6_infected_5dpi_lane2
+SRR34726560	SAMN50209768	Sample3_control_1dpi	sample3 control grapevine leaves 1dpi	Illumina NovaSeq X Plus sequencing: Single nucleus RNAseq Sample3_control_1dpi_lane2
+SRR34726562	SAMN50209769	Sample7_control_1dpi	sample7 control grapevine leaves 1dpi	Illumina NovaSeq X Plus sequencing: Single nucleus RNAseq Sample7_control_1dpi
+SRR34726563	SAMN50209770	Sample11_control_1dpi	sample11 control grapevine leaves 1dpi	Illumina NovaSeq X Plus sequencing: Single nucleus RNAseq Sample11_control_1dpi
+SRR34726572	SAMN50209776	Sample5_control_5dpi	sample5 control grapevine leaves 5dpi	Illumina NovaSeq X Plus sequencing: Single nucleus RNAseq Sample5_control_5dpi_lane1
+SRR34883870	SAMN50476680	Sample 2 Control leaf 10dpi	Sample 2 mock inoculated grapevine leaf 10dpi RNAseq	Element AVITI sequencing: RNAseq Sample2_control_10dpi
+SRR34883881	SAMN50476685	Sample 1 Infected leaf 5dpi	Sample 1 E. necator inoculated grapevine leaf 5dpi RNAseq	Element AVITI sequencing: RNAseq Sample1_infected_5dpi
+SRR34726561	SAMN50209781	Sample12_infected_5dpi	sample12 grapevine leaves infected with E. necator 5dpi	Illumina NovaSeq X Plus sequencing: Single nucleus RNAseq Sample12_infected_5dpi
+SRR34726564	SAMN50209771	Sample2A_infected_1dpi	sample2A grapevine leaves infected with E. necator 1dpi	Illumina NovaSeq X Plus sequencing: Single nucleus RNAseq Sample2A_infected_1dpi
+SRR34726566	SAMN50209772	Sample1_infected_1dpi	sample1 grapevine leaves infected with E. necator 1dpi	Illumina NovaSeq X Plus sequencing: Single nucleus RNAseq Sample1_infected_1dpi_lane2
+SRR34726567	SAMN50209773	Sample2_infected_1dpi	sample2 grapevine leaves infected with E. necator 1dpi	Illumina NovaSeq X Plus sequencing: Single nucleus RNAseq Sample2_infected_1dpi_lane1
+SRR34726576	SAMN50209768	Sample3_control_1dpi	sample3 control grapevine leaves 1dpi	Illumina NovaSeq X Plus sequencing: Single nucleus RNAseq Sample3_control_1dpi_lane1
+SRR34883871	SAMN50476679	Sample 1 Control leaf 10dpi	Sample 1 mock inoculated grapevine leaf 10dpi RNAseq	Element AVITI sequencing: RNAseq Sample1_control_10dpi
+SRR34883874	SAMN50476676	Sample 1 Control leaf 5dpi	Sample 1 mock inoculated grapevine leaf 5dpi RNAseq	Element AVITI sequencing: RNAseq Sample1_control_5dpi
+SRR34883877	SAMN50476689	Sample 2 Infected leaf 10dpi	Sample 2 E. necator inoculated grapevine leaf 10dpi RNAseq	Element AVITI sequencing: RNAseq Sample2_infected_10dpi

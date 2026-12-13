@@ -1,0 +1,38 @@
+# ---- large or regenerable data: distributed through the Zenodo data archive, not git ----
+# (kegg_*.txt: KEGG terms of use, not redistributed at all)
+results/01_fastq/
+results/01_fastq_s06/raw/
+results/01b_qc/
+results/02_quant/
+results/03_microarray/
+results/03_matrix/gene_counts.tsv
+results/03_matrix/gene_tpm.tsv
+results/06_ml/ml_importance_by_seed.tsv.gz
+results/08_figures/*.png
+results/08_figures/s06_gene_tpm.tsv
+resources/ref/*.gtf
+resources/ref/*.fa
+resources/ref/salmon_index*/
+resources/catalogue/*.fasta
+resources/catalogue/*.zip
+resources/catalogue/*.gff3
+resources/catalogue/equiv_*.csv
+resources/old_ids/*.fa.gz
+resources/old_ids/v4tx_blastdb/
+resources/enrichment/ath_pep.faa
+resources/enrichment/ath_pep.faa.gz
+resources/enrichment/athdb.*
+resources/enrichment/TAIR10_genomic.gff.gz
+resources/enrichment/tair.gaf.gz
+resources/enrichment/go-basic.obo
+resources/enrichment/blastp_vvi_ath.tsv
+resources/enrichment/kegg_*.txt
+resources/enrichment/vitis_longest_pep.fa
+resources/enrichment/chunks/
+resources/enrichment/makeblastdb.*
+# ---- local ----
+logs/
+__pycache__/
+*.pyc
+.snakemake/
+.Rhistory

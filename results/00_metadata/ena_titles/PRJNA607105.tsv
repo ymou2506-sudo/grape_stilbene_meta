@@ -1,0 +1,19 @@
+run_accession	sample_accession	sample_alias	sample_title	experiment_title
+SRR11101998	SAMN14125126	H_C_96h	Plant sample from Vitis pseudoreticulata	Illumina HiSeq 2500 sequencing: H_C_96h_rep2
+SRR11102001	SAMN14125125	H_C_24h	Plant sample from Vitis pseudoreticulata	Illumina HiSeq 2500 sequencing: H_C_24h_rep2
+SRR11102002	SAMN14125125	H_C_24h	Plant sample from Vitis pseudoreticulata	Illumina HiSeq 2500 sequencing: H_C_24h_rep1
+SRR11102007	SAMN14125128	H_T_24h	Plant sample from Vitis pseudoreticulata	Illumina HiSeq 2500 sequencing: H_T_24h_rep3
+SRR11102008	SAMN14125128	H_T_24h	Plant sample from Vitis pseudoreticulata	Illumina HiSeq 2500 sequencing: H_T_24h_rep2
+SRR11102003	SAMN14125124	H_C_6h	Plant sample from Vitis pseudoreticulata	Illumina HiSeq 2500 sequencing: H_C_6h_rep3
+SRR11102004	SAMN14125129	H_T_96h	Plant sample from Vitis pseudoreticulata	Illumina HiSeq 2500 sequencing: H_T_96h_rep3
+SRR11102011	SAMN14125127	H_T_6h	Plant sample from Vitis pseudoreticulata	Illumina HiSeq 2500 sequencing: H_T_6h_rep2
+SRR11102013	SAMN14125124	H_C_6h	Plant sample from Vitis pseudoreticulata	Illumina HiSeq 2500 sequencing: H_C_6h_rep1
+SRR11102000	SAMN14125125	H_C_24h	Plant sample from Vitis pseudoreticulata	Illumina HiSeq 2500 sequencing: H_C_24h_rep3
+SRR11102005	SAMN14125129	H_T_96h	Plant sample from Vitis pseudoreticulata	Illumina HiSeq 2500 sequencing: H_T_96h_rep2
+SRR11102012	SAMN14125124	H_C_6h	Plant sample from Vitis pseudoreticulata	Illumina HiSeq 2500 sequencing: H_C_6h_rep2
+SRR11101996	SAMN14125127	H_T_6h	Plant sample from Vitis pseudoreticulata	Illumina HiSeq 2500 sequencing: H_T_6h_rep1
+SRR11102009	SAMN14125128	H_T_24h	Plant sample from Vitis pseudoreticulata	Illumina HiSeq 2500 sequencing: H_T_24h_rep1
+SRR11101997	SAMN14125126	H_C_96h	Plant sample from Vitis pseudoreticulata	Illumina HiSeq 2500 sequencing: H_C_96h_rep3
+SRR11101999	SAMN14125126	H_C_96h	Plant sample from Vitis pseudoreticulata	Illumina HiSeq 2500 sequencing: H_C_96h_rep1
+SRR11102006	SAMN14125129	H_T_96h	Plant sample from Vitis pseudoreticulata	Illumina HiSeq 2500 sequencing: H_T_96h_rep1
+SRR11102010	SAMN14125127	H_T_6h	Plant sample from Vitis pseudoreticulata	Illumina HiSeq 2500 sequencing: H_T_6h_rep3

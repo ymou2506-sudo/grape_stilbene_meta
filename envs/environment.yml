@@ -1,0 +1,22 @@
+# Conda environment with the command-line tools and Python packages used in the study.
+#   conda env create -f envs/environment.yml && conda activate grape-meta
+# R 4.5.2 and the Bioconductor 3.22 packages are installed separately:
+#   Rscript envs/install_r_packages.R
+# The optional Snakemake workflow needs Python >= 3.11, so it gets its own environment:
+#   conda create -n snakemake -c conda-forge -c bioconda snakemake-minimal=9.27
+name: grape-meta
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.10.13
+  # read download, QC, quantification, homology search (versions used in the study)
+  - salmon=2.7.0
+  - fastp=1.3.6
+  - blast=2.9.0
+  - sra-tools=3.2
+  - aria2=1.35.0
+  - curl
+  - pip
+  - pip:
+      - -r requirements.txt

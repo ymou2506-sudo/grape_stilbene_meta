@@ -1,0 +1,54 @@
+# ============================================================
+# Global configuration read by steps 03-08.
+# Values are those used for the published analysis; parameters of later steps
+# (motif scan, enrichment, figures) are set at the top of each script.
+# ============================================================
+project:
+  name: grape_stilbene_meta
+  organism: Vitis vinifera
+  reference: PN40024
+  reference_version: PN40024.v4   # Ensembl Plants release 60 annotation, used throughout
+
+paths:
+  ref_dir: resources/ref
+  quant_dir: results/02_quant
+  matrix_dir: results/03_matrix
+  meta_dir: results/04_meta
+  wgcna_dir: results/05_wgcna
+  ml_dir: results/06_ml
+  grn_dir: results/07_grn
+
+reference:
+  # created by scripts/setup/download_reference.sh
+  annotation_gtf: resources/ref/Vitvi_PN40024.v4.60.gtf
+  # positive-control genes reported in results/04_meta/marker_genes_check.tsv
+  # (names without a VCost symbol are skipped; VvWRKY8 is VCost WRKY03, Vitvi01g01680)
+  marker_genes:
+    sts: [VvSTS15, VvSTS21, VvSTS29, VvSTS41, VvSTS16, VvSTS48]
+    tf_known: [VvMYB14, VvMYB15, VvMYB30, VvWRKY8, VvWRKY24, VvWRKY40, VvERF062, VvHY5, VvBEE1, VqAL4]
+  # descriptor-based TF annotation (family names as in PlantTFDB); built by scripts/setup/build_tf_annotation.py
+  tf_annotation: resources/ref/vv_tf_annotation.tsv
+
+deg:                             # step 04 (DESeq2)
+  padj_cutoff: 0.05              # only used for the per-study DEG counts printed to the log
+  log2fc_cutoff: 1.0             # idem
+  min_reps: 2                    # minimum replicates per group; also the count filter (>= 10 reads in >= min_reps samples)
+
+meta_analysis:                   # step 05 (metafor::rma)
+  method: REML                   # random-effects estimator
+  min_studies: 3                 # a gene enters the meta-analysis if tested in >= 3 studies
+  fdr_cutoff: 0.05               # BH FDR threshold for meta_robust_up.tsv
+
+wgcna:                           # step 06
+  power_candidate: [4, 6, 8, 10, 12, 14, 16, 18, 20]
+  min_module_size: 30
+  merge_cutheight: 0.25
+
+ml:                              # step 07
+  top_k: 100                     # SVM-RFE target size and number of RF-selected genes per LOSO fold
+  n_repeats: 50                  # seeds averaged for RF, LASSO and XGBoost importances
+  seed_offset: 0                 # first seed (seeds seed_offset .. seed_offset + n_repeats - 1)
+  loso_repeats: 20               # seeds 0 .. loso_repeats-1 for the LOSO feature-selection forests
+
+grn:                             # step 08
+  tf_target_db: resources/ref/known_regulation_edges.tsv   # curated literature edges (MYB14/15 -> STS, ...)

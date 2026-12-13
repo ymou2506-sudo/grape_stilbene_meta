@@ -1,0 +1,5 @@
+run_accession	sample_accession	sample_alias	sample_title	experiment_title
+SRR653087	SAMN01906004	Va	Vitis amueris	Illumina HiSeq 2000 sequencing: vitis amuseris CT
+SRR653089	SAMN01906022	Vv CT	Vitis vinifera CT	Illumina HiSeq 2000 sequencing: Vv CT
+SRR653090	SAMN01906023	Vv NCT	vitis vinifera NCT	Illumina HiSeq 2000 sequencing: Vv NCT
+SRR653088	SAMN01906014	Va NCT	Vitis amuseris NCT	Illumina HiSeq 2000 sequencing: Va NCT

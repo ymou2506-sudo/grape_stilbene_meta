@@ -1,0 +1,4755 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d3" for="edge" attr.name="evidence" attr.type="string" />
+  <key id="d2" for="edge" attr.name="sign" attr.type="string" />
+  <key id="d1" for="edge" attr.name="source" attr.type="string" />
+  <key id="d0" for="edge" attr.name="weight" attr.type="double" />
+  <graph edgedefault="directed">
+    <node id="Vitvi16g04541" />
+    <node id="Vitvi00g04885" />
+    <node id="Vitvi00g04887" />
+    <node id="Vitvi00g04888" />
+    <node id="Vitvi10g01391" />
+    <node id="Vitvi10g01598" />
+    <node id="Vitvi10g01599" />
+    <node id="Vitvi10g04624" />
+    <node id="Vitvi10g04741" />
+    <node id="Vitvi10g04742" />
+    <node id="Vitvi16g00991" />
+    <node id="Vitvi16g00995" />
+    <node id="Vitvi16g01458" />
+    <node id="Vitvi16g01459" />
+    <node id="Vitvi16g01460" />
+    <node id="Vitvi16g01462" />
+    <node id="Vitvi16g01463" />
+    <node id="Vitvi16g01464" />
+    <node id="Vitvi16g01465" />
+    <node id="Vitvi16g01466" />
+    <node id="Vitvi16g01467" />
+    <node id="Vitvi16g01468" />
+    <node id="Vitvi16g01470" />
+    <node id="Vitvi16g01471" />
+    <node id="Vitvi16g01474" />
+    <node id="Vitvi16g01477" />
+    <node id="Vitvi16g01478" />
+    <node id="Vitvi16g01479" />
+    <node id="Vitvi16g01480" />
+    <node id="Vitvi16g01481" />
+    <node id="Vitvi16g01482" />
+    <node id="Vitvi16g01483" />
+    <node id="Vitvi16g01484" />
+    <node id="Vitvi16g01485" />
+    <node id="Vitvi16g01486" />
+    <node id="Vitvi16g04528" />
+    <node id="Vitvi16g04534" />
+    <node id="Vitvi16g04536" />
+    <node id="Vitvi16g04537" />
+    <node id="Vitvi16g01475" />
+    <node id="Vitvi16g01476" />
+    <node id="Vitvi06g01601" />
+    <node id="Vitvi16g04349" />
+    <node id="Vitvi16g01469" />
+    <node id="Vitvi06g04066" />
+    <node id="Vitvi06g01603" />
+    <node id="Vitvi05g01757" />
+    <node id="Vitvi05g00072" />
+    <node id="Vitvi06g01605" />
+    <node id="Vitvi13g01250" />
+    <node id="Vitvi06g04030" />
+    <node id="Vitvi09g01664" />
+    <node id="Vitvi05g01942" />
+    <node id="Vitvi05g00483" />
+    <node id="Vitvi05g01583" />
+    <node id="Vitvi01g01801" />
+    <node id="Vitvi06g01917" />
+    <node id="Vitvi02g01406" />
+    <node id="Vitvi05g00071" />
+    <node id="Vitvi09g01665" />
+    <node id="Vitvi05g01759" />
+    <node id="Vitvi18g00202" />
+    <node id="Vitvi04g01412" />
+    <node id="Vitvi08g01744" />
+    <node id="Vitvi13g00578" />
+    <node id="Vitvi11g01045" />
+    <node id="Vitvi02g00263" />
+    <node id="Vitvi14g00500" />
+    <node id="Vitvi12g00076" />
+    <node id="Vitvi04g00510" />
+    <node id="Vitvi12g00220" />
+    <node id="Vitvi08g01377" />
+    <node id="Vitvi11g00261" />
+    <node id="Vitvi01g00525" />
+    <node id="Vitvi07g00598" />
+    <node id="Vitvi00g04362" />
+    <node id="Vitvi00g04886" />
+    <node id="Vitvi16g01473" />
+    <node id="Vitvi16g04533" />
+    <node id="Vitvi16g04535" />
+    <node id="Vitvi05g01733" />
+    <node id="Vitvi08g00793" />
+    <node id="Vitvi01g01680" />
+    <node id="Vitvi17g00581" />
+    <node id="Vitvi04g00464" />
+    <edge source="Vitvi16g04541" target="Vitvi00g04885">
+      <data key="d0">0.639</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04541" target="Vitvi00g04887">
+      <data key="d0">0.803</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04541" target="Vitvi00g04888">
+      <data key="d0">0.923</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04541" target="Vitvi10g01391">
+      <data key="d0">0.867</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04541" target="Vitvi10g01598">
+      <data key="d0">0.799</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04541" target="Vitvi10g01599">
+      <data key="d0">0.811</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04541" target="Vitvi10g04624">
+      <data key="d0">0.678</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04541" target="Vitvi10g04741">
+      <data key="d0">0.817</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04541" target="Vitvi10g04742">
+      <data key="d0">0.816</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04541" target="Vitvi16g00991">
+      <data key="d0">0.833</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04541" target="Vitvi16g00995">
+      <data key="d0">0.863</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04541" target="Vitvi16g01458">
+      <data key="d0">0.918</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04541" target="Vitvi16g01459">
+      <data key="d0">0.787</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04541" target="Vitvi16g01460">
+      <data key="d0">0.737</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04541" target="Vitvi16g01462">
+      <data key="d0">0.839</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04541" target="Vitvi16g01463">
+      <data key="d0">0.626</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04541" target="Vitvi16g01464">
+      <data key="d0">0.875</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04541" target="Vitvi16g01465">
+      <data key="d0">0.871</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04541" target="Vitvi16g01466">
+      <data key="d0">0.825</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04541" target="Vitvi16g01467">
+      <data key="d0">0.86</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04541" target="Vitvi16g01468">
+      <data key="d0">0.888</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04541" target="Vitvi16g01470">
+      <data key="d0">0.902</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04541" target="Vitvi16g01471">
+      <data key="d0">0.906</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04541" target="Vitvi16g01474">
+      <data key="d0">0.667</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04541" target="Vitvi16g01477">
+      <data key="d0">0.816</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04541" target="Vitvi16g01478">
+      <data key="d0">0.663</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04541" target="Vitvi16g01479">
+      <data key="d0">0.796</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04541" target="Vitvi16g01480">
+      <data key="d0">0.684</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04541" target="Vitvi16g01481">
+      <data key="d0">0.792</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04541" target="Vitvi16g01482">
+      <data key="d0">0.814</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04541" target="Vitvi16g01483">
+      <data key="d0">0.735</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04541" target="Vitvi16g01484">
+      <data key="d0">0.805</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04541" target="Vitvi16g01485">
+      <data key="d0">0.744</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04541" target="Vitvi16g01486">
+      <data key="d0">0.771</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04541" target="Vitvi16g04528">
+      <data key="d0">0.852</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04541" target="Vitvi16g04534">
+      <data key="d0">0.616</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04541" target="Vitvi16g04536">
+      <data key="d0">0.646</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04541" target="Vitvi16g04537">
+      <data key="d0">0.671</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi00g04888" target="Vitvi00g04885">
+      <data key="d0">0.648</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi00g04888" target="Vitvi00g04887">
+      <data key="d0">0.81</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi00g04888" target="Vitvi10g01391">
+      <data key="d0">0.815</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi00g04888" target="Vitvi10g01598">
+      <data key="d0">0.783</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi00g04888" target="Vitvi10g01599">
+      <data key="d0">0.784</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi00g04888" target="Vitvi10g04624">
+      <data key="d0">0.674</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi00g04888" target="Vitvi10g04741">
+      <data key="d0">0.795</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi00g04888" target="Vitvi10g04742">
+      <data key="d0">0.816</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi00g04888" target="Vitvi16g00991">
+      <data key="d0">0.823</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi00g04888" target="Vitvi16g00995">
+      <data key="d0">0.885</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi00g04888" target="Vitvi16g01458">
+      <data key="d0">0.869</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi00g04888" target="Vitvi16g01459">
+      <data key="d0">0.808</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi00g04888" target="Vitvi16g01460">
+      <data key="d0">0.728</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi00g04888" target="Vitvi16g01462">
+      <data key="d0">0.844</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi00g04888" target="Vitvi16g01463">
+      <data key="d0">0.629</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi00g04888" target="Vitvi16g01464">
+      <data key="d0">0.872</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi00g04888" target="Vitvi16g01465">
+      <data key="d0">0.872</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi00g04888" target="Vitvi16g01466">
+      <data key="d0">0.79</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi00g04888" target="Vitvi16g01467">
+      <data key="d0">0.853</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi00g04888" target="Vitvi16g01468">
+      <data key="d0">0.887</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi00g04888" target="Vitvi16g01470">
+      <data key="d0">0.908</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi00g04888" target="Vitvi16g01471">
+      <data key="d0">0.921</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi00g04888" target="Vitvi16g01474">
+      <data key="d0">0.692</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi00g04888" target="Vitvi16g01475">
+      <data key="d0">0.602</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi00g04888" target="Vitvi16g01477">
+      <data key="d0">0.827</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi00g04888" target="Vitvi16g01478">
+      <data key="d0">0.658</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi00g04888" target="Vitvi16g01479">
+      <data key="d0">0.811</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi00g04888" target="Vitvi16g01480">
+      <data key="d0">0.701</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi00g04888" target="Vitvi16g01481">
+      <data key="d0">0.776</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi00g04888" target="Vitvi16g01482">
+      <data key="d0">0.84</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi00g04888" target="Vitvi16g01483">
+      <data key="d0">0.769</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi00g04888" target="Vitvi16g01484">
+      <data key="d0">0.795</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi00g04888" target="Vitvi16g01485">
+      <data key="d0">0.764</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi00g04888" target="Vitvi16g01486">
+      <data key="d0">0.779</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi00g04888" target="Vitvi16g04528">
+      <data key="d0">0.844</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi00g04888" target="Vitvi16g04534">
+      <data key="d0">0.65</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi00g04888" target="Vitvi16g04536">
+      <data key="d0">0.666</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi00g04888" target="Vitvi16g04537">
+      <data key="d0">0.677</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi00g04888" target="Vitvi16g04541">
+      <data key="d0">0.923</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00991" target="Vitvi00g04885">
+      <data key="d0">0.664</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00991" target="Vitvi00g04887">
+      <data key="d0">0.769</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00991" target="Vitvi00g04888">
+      <data key="d0">0.823</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00991" target="Vitvi10g01391">
+      <data key="d0">0.773</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00991" target="Vitvi10g01598">
+      <data key="d0">0.705</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00991" target="Vitvi10g01599">
+      <data key="d0">0.715</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00991" target="Vitvi10g04624">
+      <data key="d0">0.635</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00991" target="Vitvi10g04741">
+      <data key="d0">0.698</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00991" target="Vitvi10g04742">
+      <data key="d0">0.727</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00991" target="Vitvi16g00995">
+      <data key="d0">0.814</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00991" target="Vitvi16g01458">
+      <data key="d0">0.815</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00991" target="Vitvi16g01459">
+      <data key="d0">0.71</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00991" target="Vitvi16g01460">
+      <data key="d0">0.683</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00991" target="Vitvi16g01462">
+      <data key="d0">0.802</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00991" target="Vitvi16g01463">
+      <data key="d0">0.622</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00991" target="Vitvi16g01464">
+      <data key="d0">0.864</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00991" target="Vitvi16g01465">
+      <data key="d0">0.824</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00991" target="Vitvi16g01466">
+      <data key="d0">0.74</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00991" target="Vitvi16g01467">
+      <data key="d0">0.815</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00991" target="Vitvi16g01468">
+      <data key="d0">0.819</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00991" target="Vitvi16g01469">
+      <data key="d0">0.607</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00991" target="Vitvi16g01470">
+      <data key="d0">0.89</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00991" target="Vitvi16g01471">
+      <data key="d0">0.853</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00991" target="Vitvi16g01474">
+      <data key="d0">0.773</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00991" target="Vitvi16g01475">
+      <data key="d0">0.687</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00991" target="Vitvi16g01477">
+      <data key="d0">0.844</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00991" target="Vitvi16g01478">
+      <data key="d0">0.715</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00991" target="Vitvi16g01479">
+      <data key="d0">0.848</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00991" target="Vitvi16g01480">
+      <data key="d0">0.715</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00991" target="Vitvi16g01481">
+      <data key="d0">0.794</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00991" target="Vitvi16g01482">
+      <data key="d0">0.872</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00991" target="Vitvi16g01483">
+      <data key="d0">0.77</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00991" target="Vitvi16g01484">
+      <data key="d0">0.838</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00991" target="Vitvi16g01485">
+      <data key="d0">0.82</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00991" target="Vitvi16g01486">
+      <data key="d0">0.879</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00991" target="Vitvi16g04528">
+      <data key="d0">0.803</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00991" target="Vitvi16g04534">
+      <data key="d0">0.617</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00991" target="Vitvi16g04536">
+      <data key="d0">0.706</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00991" target="Vitvi16g04537">
+      <data key="d0">0.714</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00991" target="Vitvi16g04541">
+      <data key="d0">0.833</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00995" target="Vitvi00g04885">
+      <data key="d0">0.637</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00995" target="Vitvi00g04887">
+      <data key="d0">0.768</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00995" target="Vitvi00g04888">
+      <data key="d0">0.885</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00995" target="Vitvi10g01391">
+      <data key="d0">0.795</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00995" target="Vitvi10g01598">
+      <data key="d0">0.785</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00995" target="Vitvi10g01599">
+      <data key="d0">0.76</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00995" target="Vitvi10g04624">
+      <data key="d0">0.676</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00995" target="Vitvi10g04741">
+      <data key="d0">0.753</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00995" target="Vitvi10g04742">
+      <data key="d0">0.824</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00995" target="Vitvi16g00991">
+      <data key="d0">0.814</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00995" target="Vitvi16g01458">
+      <data key="d0">0.821</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00995" target="Vitvi16g01459">
+      <data key="d0">0.782</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00995" target="Vitvi16g01460">
+      <data key="d0">0.715</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00995" target="Vitvi16g01462">
+      <data key="d0">0.82</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00995" target="Vitvi16g01463">
+      <data key="d0">0.668</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00995" target="Vitvi16g01464">
+      <data key="d0">0.829</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00995" target="Vitvi16g01465">
+      <data key="d0">0.845</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00995" target="Vitvi16g01466">
+      <data key="d0">0.755</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00995" target="Vitvi16g01467">
+      <data key="d0">0.844</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00995" target="Vitvi16g01468">
+      <data key="d0">0.86</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00995" target="Vitvi16g01469">
+      <data key="d0">0.626</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00995" target="Vitvi16g01470">
+      <data key="d0">0.882</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00995" target="Vitvi16g01471">
+      <data key="d0">0.891</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00995" target="Vitvi16g01474">
+      <data key="d0">0.714</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00995" target="Vitvi16g01475">
+      <data key="d0">0.613</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00995" target="Vitvi16g01477">
+      <data key="d0">0.835</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00995" target="Vitvi16g01478">
+      <data key="d0">0.658</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00995" target="Vitvi16g01479">
+      <data key="d0">0.811</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00995" target="Vitvi16g01480">
+      <data key="d0">0.734</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00995" target="Vitvi16g01481">
+      <data key="d0">0.769</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00995" target="Vitvi16g01482">
+      <data key="d0">0.846</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00995" target="Vitvi16g01483">
+      <data key="d0">0.798</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00995" target="Vitvi16g01484">
+      <data key="d0">0.752</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00995" target="Vitvi16g01485">
+      <data key="d0">0.796</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00995" target="Vitvi16g01486">
+      <data key="d0">0.79</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00995" target="Vitvi16g04528">
+      <data key="d0">0.819</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00995" target="Vitvi16g04534">
+      <data key="d0">0.703</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00995" target="Vitvi16g04536">
+      <data key="d0">0.706</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00995" target="Vitvi16g04537">
+      <data key="d0">0.665</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g00995" target="Vitvi16g04541">
+      <data key="d0">0.863</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01458" target="Vitvi00g04885">
+      <data key="d0">0.632</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01458" target="Vitvi00g04887">
+      <data key="d0">0.795</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01458" target="Vitvi00g04888">
+      <data key="d0">0.869</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01458" target="Vitvi10g01391">
+      <data key="d0">0.844</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01458" target="Vitvi10g01598">
+      <data key="d0">0.79</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01458" target="Vitvi10g01599">
+      <data key="d0">0.814</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01458" target="Vitvi10g04624">
+      <data key="d0">0.696</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01458" target="Vitvi10g04741">
+      <data key="d0">0.815</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01458" target="Vitvi10g04742">
+      <data key="d0">0.833</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01458" target="Vitvi16g00991">
+      <data key="d0">0.815</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01458" target="Vitvi16g00995">
+      <data key="d0">0.821</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01458" target="Vitvi16g01459">
+      <data key="d0">0.785</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01458" target="Vitvi16g01460">
+      <data key="d0">0.761</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01458" target="Vitvi16g01462">
+      <data key="d0">0.839</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01458" target="Vitvi16g01463">
+      <data key="d0">0.605</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01458" target="Vitvi16g01464">
+      <data key="d0">0.845</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01458" target="Vitvi16g01465">
+      <data key="d0">0.868</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01458" target="Vitvi16g01466">
+      <data key="d0">0.856</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01458" target="Vitvi16g01467">
+      <data key="d0">0.842</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01458" target="Vitvi16g01468">
+      <data key="d0">0.847</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01458" target="Vitvi16g01470">
+      <data key="d0">0.874</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01458" target="Vitvi16g01471">
+      <data key="d0">0.89</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01458" target="Vitvi16g01474">
+      <data key="d0">0.714</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01458" target="Vitvi16g01475">
+      <data key="d0">0.608</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01458" target="Vitvi16g01477">
+      <data key="d0">0.826</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01458" target="Vitvi16g01478">
+      <data key="d0">0.718</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01458" target="Vitvi16g01479">
+      <data key="d0">0.799</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01458" target="Vitvi16g01480">
+      <data key="d0">0.725</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01458" target="Vitvi16g01481">
+      <data key="d0">0.789</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01458" target="Vitvi16g01482">
+      <data key="d0">0.77</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01458" target="Vitvi16g01483">
+      <data key="d0">0.767</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01458" target="Vitvi16g01484">
+      <data key="d0">0.81</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01458" target="Vitvi16g01485">
+      <data key="d0">0.758</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01458" target="Vitvi16g01486">
+      <data key="d0">0.787</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01458" target="Vitvi16g04528">
+      <data key="d0">0.881</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01458" target="Vitvi16g04534">
+      <data key="d0">0.662</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01458" target="Vitvi16g04536">
+      <data key="d0">0.671</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01458" target="Vitvi16g04537">
+      <data key="d0">0.67</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01458" target="Vitvi16g04541">
+      <data key="d0">0.918</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01464" target="Vitvi00g04885">
+      <data key="d0">0.69</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01464" target="Vitvi00g04887">
+      <data key="d0">0.79</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01464" target="Vitvi00g04888">
+      <data key="d0">0.872</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01464" target="Vitvi10g01391">
+      <data key="d0">0.777</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01464" target="Vitvi10g01598">
+      <data key="d0">0.758</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01464" target="Vitvi10g01599">
+      <data key="d0">0.737</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01464" target="Vitvi10g04624">
+      <data key="d0">0.632</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01464" target="Vitvi10g04741">
+      <data key="d0">0.735</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01464" target="Vitvi10g04742">
+      <data key="d0">0.759</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01464" target="Vitvi16g00991">
+      <data key="d0">0.864</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01464" target="Vitvi16g00995">
+      <data key="d0">0.829</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01464" target="Vitvi16g01458">
+      <data key="d0">0.845</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01464" target="Vitvi16g01459">
+      <data key="d0">0.75</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01464" target="Vitvi16g01460">
+      <data key="d0">0.704</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01464" target="Vitvi16g01462">
+      <data key="d0">0.833</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01464" target="Vitvi16g01463">
+      <data key="d0">0.625</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01464" target="Vitvi16g01465">
+      <data key="d0">0.844</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01464" target="Vitvi16g01466">
+      <data key="d0">0.754</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01464" target="Vitvi16g01467">
+      <data key="d0">0.823</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01464" target="Vitvi16g01468">
+      <data key="d0">0.867</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01464" target="Vitvi16g01469">
+      <data key="d0">0.619</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01464" target="Vitvi16g01470">
+      <data key="d0">0.917</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01464" target="Vitvi16g01471">
+      <data key="d0">0.887</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01464" target="Vitvi16g01474">
+      <data key="d0">0.796</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01464" target="Vitvi16g01475">
+      <data key="d0">0.704</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01464" target="Vitvi16g01476">
+      <data key="d0">0.621</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01464" target="Vitvi16g01477">
+      <data key="d0">0.852</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01464" target="Vitvi16g01478">
+      <data key="d0">0.707</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01464" target="Vitvi16g01479">
+      <data key="d0">0.874</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01464" target="Vitvi16g01480">
+      <data key="d0">0.707</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01464" target="Vitvi16g01481">
+      <data key="d0">0.832</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01464" target="Vitvi16g01482">
+      <data key="d0">0.862</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01464" target="Vitvi16g01483">
+      <data key="d0">0.821</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01464" target="Vitvi16g01484">
+      <data key="d0">0.877</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01464" target="Vitvi16g01485">
+      <data key="d0">0.834</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01464" target="Vitvi16g01486">
+      <data key="d0">0.88</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01464" target="Vitvi16g04528">
+      <data key="d0">0.838</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01464" target="Vitvi16g04534">
+      <data key="d0">0.668</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01464" target="Vitvi16g04536">
+      <data key="d0">0.698</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01464" target="Vitvi16g04537">
+      <data key="d0">0.728</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01464" target="Vitvi16g04541">
+      <data key="d0">0.875</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01468" target="Vitvi00g04885">
+      <data key="d0">0.634</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01468" target="Vitvi00g04887">
+      <data key="d0">0.791</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01468" target="Vitvi00g04888">
+      <data key="d0">0.887</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01468" target="Vitvi10g01391">
+      <data key="d0">0.814</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01468" target="Vitvi10g01598">
+      <data key="d0">0.759</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01468" target="Vitvi10g01599">
+      <data key="d0">0.748</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01468" target="Vitvi10g04624">
+      <data key="d0">0.649</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01468" target="Vitvi10g04741">
+      <data key="d0">0.759</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01468" target="Vitvi10g04742">
+      <data key="d0">0.78</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01468" target="Vitvi16g00991">
+      <data key="d0">0.819</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01468" target="Vitvi16g00995">
+      <data key="d0">0.86</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01468" target="Vitvi16g01458">
+      <data key="d0">0.847</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01468" target="Vitvi16g01459">
+      <data key="d0">0.75</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01468" target="Vitvi16g01460">
+      <data key="d0">0.705</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01468" target="Vitvi16g01462">
+      <data key="d0">0.83</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01468" target="Vitvi16g01463">
+      <data key="d0">0.625</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01468" target="Vitvi16g01464">
+      <data key="d0">0.867</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01468" target="Vitvi16g01465">
+      <data key="d0">0.844</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01468" target="Vitvi16g01466">
+      <data key="d0">0.773</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01468" target="Vitvi16g01467">
+      <data key="d0">0.824</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01468" target="Vitvi16g01470">
+      <data key="d0">0.888</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01468" target="Vitvi16g01471">
+      <data key="d0">0.89</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01468" target="Vitvi16g01474">
+      <data key="d0">0.684</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01468" target="Vitvi16g01475">
+      <data key="d0">0.612</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01468" target="Vitvi16g01476">
+      <data key="d0">0.631</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01468" target="Vitvi16g01477">
+      <data key="d0">0.841</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01468" target="Vitvi16g01478">
+      <data key="d0">0.665</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01468" target="Vitvi16g01479">
+      <data key="d0">0.818</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01468" target="Vitvi16g01480">
+      <data key="d0">0.699</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01468" target="Vitvi16g01481">
+      <data key="d0">0.794</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01468" target="Vitvi16g01482">
+      <data key="d0">0.841</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01468" target="Vitvi16g01483">
+      <data key="d0">0.812</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01468" target="Vitvi16g01484">
+      <data key="d0">0.795</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01468" target="Vitvi16g01485">
+      <data key="d0">0.833</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01468" target="Vitvi16g01486">
+      <data key="d0">0.812</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01468" target="Vitvi16g04528">
+      <data key="d0">0.815</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01468" target="Vitvi16g04534">
+      <data key="d0">0.608</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01468" target="Vitvi16g04536">
+      <data key="d0">0.768</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01468" target="Vitvi16g04537">
+      <data key="d0">0.667</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01468" target="Vitvi16g04541">
+      <data key="d0">0.888</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01470" target="Vitvi00g04885">
+      <data key="d0">0.703</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01470" target="Vitvi00g04887">
+      <data key="d0">0.807</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01470" target="Vitvi00g04888">
+      <data key="d0">0.908</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01470" target="Vitvi10g01391">
+      <data key="d0">0.815</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01470" target="Vitvi10g01598">
+      <data key="d0">0.775</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01470" target="Vitvi10g01599">
+      <data key="d0">0.794</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01470" target="Vitvi10g04624">
+      <data key="d0">0.677</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01470" target="Vitvi10g04741">
+      <data key="d0">0.782</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01470" target="Vitvi10g04742">
+      <data key="d0">0.816</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01470" target="Vitvi16g00991">
+      <data key="d0">0.89</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01470" target="Vitvi16g00995">
+      <data key="d0">0.882</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01470" target="Vitvi16g01458">
+      <data key="d0">0.874</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01470" target="Vitvi16g01459">
+      <data key="d0">0.778</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01470" target="Vitvi16g01460">
+      <data key="d0">0.741</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01470" target="Vitvi16g01462">
+      <data key="d0">0.854</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01470" target="Vitvi16g01463">
+      <data key="d0">0.648</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01470" target="Vitvi16g01464">
+      <data key="d0">0.917</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01470" target="Vitvi16g01465">
+      <data key="d0">0.871</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01470" target="Vitvi16g01466">
+      <data key="d0">0.79</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01470" target="Vitvi16g01467">
+      <data key="d0">0.88</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01470" target="Vitvi16g01468">
+      <data key="d0">0.888</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01470" target="Vitvi16g01469">
+      <data key="d0">0.631</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01470" target="Vitvi16g01471">
+      <data key="d0">0.914</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01470" target="Vitvi16g01474">
+      <data key="d0">0.803</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01470" target="Vitvi16g01475">
+      <data key="d0">0.675</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01470" target="Vitvi16g01477">
+      <data key="d0">0.882</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01470" target="Vitvi16g01478">
+      <data key="d0">0.701</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01470" target="Vitvi16g01479">
+      <data key="d0">0.871</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01470" target="Vitvi16g01480">
+      <data key="d0">0.751</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01470" target="Vitvi16g01481">
+      <data key="d0">0.828</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01470" target="Vitvi16g01482">
+      <data key="d0">0.876</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01470" target="Vitvi16g01483">
+      <data key="d0">0.816</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01470" target="Vitvi16g01484">
+      <data key="d0">0.845</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01470" target="Vitvi16g01485">
+      <data key="d0">0.831</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01470" target="Vitvi16g01486">
+      <data key="d0">0.861</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01470" target="Vitvi16g04528">
+      <data key="d0">0.862</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01470" target="Vitvi16g04534">
+      <data key="d0">0.705</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01470" target="Vitvi16g04536">
+      <data key="d0">0.716</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01470" target="Vitvi16g04537">
+      <data key="d0">0.707</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01470" target="Vitvi16g04541">
+      <data key="d0">0.902</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01471" target="Vitvi00g04885">
+      <data key="d0">0.663</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01471" target="Vitvi00g04887">
+      <data key="d0">0.843</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01471" target="Vitvi00g04888">
+      <data key="d0">0.921</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01471" target="Vitvi10g01391">
+      <data key="d0">0.825</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01471" target="Vitvi10g01598">
+      <data key="d0">0.812</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01471" target="Vitvi10g01599">
+      <data key="d0">0.775</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01471" target="Vitvi10g04624">
+      <data key="d0">0.693</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01471" target="Vitvi10g04741">
+      <data key="d0">0.787</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01471" target="Vitvi10g04742">
+      <data key="d0">0.821</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01471" target="Vitvi16g00991">
+      <data key="d0">0.853</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01471" target="Vitvi16g00995">
+      <data key="d0">0.891</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01471" target="Vitvi16g01458">
+      <data key="d0">0.89</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01471" target="Vitvi16g01459">
+      <data key="d0">0.803</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01471" target="Vitvi16g01460">
+      <data key="d0">0.748</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01471" target="Vitvi16g01462">
+      <data key="d0">0.871</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01471" target="Vitvi16g01463">
+      <data key="d0">0.622</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01471" target="Vitvi16g01464">
+      <data key="d0">0.887</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01471" target="Vitvi16g01465">
+      <data key="d0">0.898</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01471" target="Vitvi16g01466">
+      <data key="d0">0.794</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01471" target="Vitvi16g01467">
+      <data key="d0">0.883</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01471" target="Vitvi16g01468">
+      <data key="d0">0.89</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01471" target="Vitvi16g01469">
+      <data key="d0">0.625</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01471" target="Vitvi16g01470">
+      <data key="d0">0.914</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01471" target="Vitvi16g01474">
+      <data key="d0">0.742</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01471" target="Vitvi16g01475">
+      <data key="d0">0.633</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01471" target="Vitvi16g01477">
+      <data key="d0">0.865</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01471" target="Vitvi16g01478">
+      <data key="d0">0.716</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01471" target="Vitvi16g01479">
+      <data key="d0">0.841</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01471" target="Vitvi16g01480">
+      <data key="d0">0.742</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01471" target="Vitvi16g01481">
+      <data key="d0">0.801</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01471" target="Vitvi16g01482">
+      <data key="d0">0.85</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01471" target="Vitvi16g01483">
+      <data key="d0">0.812</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01471" target="Vitvi16g01484">
+      <data key="d0">0.815</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01471" target="Vitvi16g01485">
+      <data key="d0">0.807</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01471" target="Vitvi16g01486">
+      <data key="d0">0.823</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01471" target="Vitvi16g04528">
+      <data key="d0">0.882</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01471" target="Vitvi16g04534">
+      <data key="d0">0.693</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01471" target="Vitvi16g04536">
+      <data key="d0">0.712</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01471" target="Vitvi16g04537">
+      <data key="d0">0.698</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01471" target="Vitvi16g04541">
+      <data key="d0">0.906</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01479" target="Vitvi00g04885">
+      <data key="d0">0.667</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01479" target="Vitvi00g04887">
+      <data key="d0">0.769</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01479" target="Vitvi00g04888">
+      <data key="d0">0.811</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01479" target="Vitvi10g01391">
+      <data key="d0">0.727</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01479" target="Vitvi10g01598">
+      <data key="d0">0.72</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01479" target="Vitvi10g01599">
+      <data key="d0">0.685</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01479" target="Vitvi10g04624">
+      <data key="d0">0.629</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01479" target="Vitvi10g04741">
+      <data key="d0">0.666</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01479" target="Vitvi10g04742">
+      <data key="d0">0.752</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01479" target="Vitvi16g00991">
+      <data key="d0">0.848</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01479" target="Vitvi16g00995">
+      <data key="d0">0.811</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01479" target="Vitvi16g01458">
+      <data key="d0">0.799</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01479" target="Vitvi16g01459">
+      <data key="d0">0.707</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01479" target="Vitvi16g01460">
+      <data key="d0">0.666</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01479" target="Vitvi16g01462">
+      <data key="d0">0.812</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01479" target="Vitvi16g01463">
+      <data key="d0">0.605</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01479" target="Vitvi16g01464">
+      <data key="d0">0.874</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01479" target="Vitvi16g01465">
+      <data key="d0">0.785</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01479" target="Vitvi16g01466">
+      <data key="d0">0.716</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01479" target="Vitvi16g01467">
+      <data key="d0">0.789</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01479" target="Vitvi16g01468">
+      <data key="d0">0.818</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01479" target="Vitvi16g01469">
+      <data key="d0">0.601</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01479" target="Vitvi16g01470">
+      <data key="d0">0.871</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01479" target="Vitvi16g01471">
+      <data key="d0">0.841</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01479" target="Vitvi16g01474">
+      <data key="d0">0.781</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01479" target="Vitvi16g01475">
+      <data key="d0">0.743</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01479" target="Vitvi16g01476">
+      <data key="d0">0.683</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01479" target="Vitvi16g01477">
+      <data key="d0">0.866</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01479" target="Vitvi16g01478">
+      <data key="d0">0.757</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01479" target="Vitvi16g01480">
+      <data key="d0">0.708</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01479" target="Vitvi16g01481">
+      <data key="d0">0.859</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01479" target="Vitvi16g01482">
+      <data key="d0">0.833</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01479" target="Vitvi16g01483">
+      <data key="d0">0.833</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01479" target="Vitvi16g01484">
+      <data key="d0">0.837</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01479" target="Vitvi16g01485">
+      <data key="d0">0.851</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01479" target="Vitvi16g01486">
+      <data key="d0">0.901</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01479" target="Vitvi16g04528">
+      <data key="d0">0.781</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01479" target="Vitvi16g04534">
+      <data key="d0">0.634</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01479" target="Vitvi16g04536">
+      <data key="d0">0.749</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01479" target="Vitvi16g04537">
+      <data key="d0">0.734</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01479" target="Vitvi16g04541">
+      <data key="d0">0.796</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01484" target="Vitvi00g04885">
+      <data key="d0">0.675</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01484" target="Vitvi00g04887">
+      <data key="d0">0.737</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01484" target="Vitvi00g04888">
+      <data key="d0">0.795</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01484" target="Vitvi10g01391">
+      <data key="d0">0.701</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01484" target="Vitvi10g01598">
+      <data key="d0">0.66</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01484" target="Vitvi10g01599">
+      <data key="d0">0.648</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01484" target="Vitvi10g04741">
+      <data key="d0">0.632</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01484" target="Vitvi10g04742">
+      <data key="d0">0.67</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01484" target="Vitvi16g00991">
+      <data key="d0">0.838</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01484" target="Vitvi16g00995">
+      <data key="d0">0.752</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01484" target="Vitvi16g01458">
+      <data key="d0">0.81</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01484" target="Vitvi16g01459">
+      <data key="d0">0.679</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01484" target="Vitvi16g01460">
+      <data key="d0">0.654</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01484" target="Vitvi16g01462">
+      <data key="d0">0.747</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01484" target="Vitvi16g01464">
+      <data key="d0">0.877</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01484" target="Vitvi16g01465">
+      <data key="d0">0.795</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01484" target="Vitvi16g01466">
+      <data key="d0">0.747</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01484" target="Vitvi16g01467">
+      <data key="d0">0.733</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01484" target="Vitvi16g01468">
+      <data key="d0">0.795</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01484" target="Vitvi16g01470">
+      <data key="d0">0.845</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01484" target="Vitvi16g01471">
+      <data key="d0">0.815</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01484" target="Vitvi16g01474">
+      <data key="d0">0.825</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01484" target="Vitvi16g01475">
+      <data key="d0">0.756</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01484" target="Vitvi16g01476">
+      <data key="d0">0.645</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01484" target="Vitvi16g01477">
+      <data key="d0">0.793</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01484" target="Vitvi16g01478">
+      <data key="d0">0.776</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01484" target="Vitvi16g01479">
+      <data key="d0">0.837</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01484" target="Vitvi16g01480">
+      <data key="d0">0.703</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01484" target="Vitvi16g01481">
+      <data key="d0">0.807</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01484" target="Vitvi16g01482">
+      <data key="d0">0.813</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01484" target="Vitvi16g01483">
+      <data key="d0">0.757</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01484" target="Vitvi16g01485">
+      <data key="d0">0.855</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01484" target="Vitvi16g01486">
+      <data key="d0">0.863</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01484" target="Vitvi16g04528">
+      <data key="d0">0.806</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01484" target="Vitvi16g04536">
+      <data key="d0">0.7</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01484" target="Vitvi16g04537">
+      <data key="d0">0.689</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01484" target="Vitvi16g04541">
+      <data key="d0">0.805</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01485" target="Vitvi00g04885">
+      <data key="d0">0.65</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01485" target="Vitvi00g04887">
+      <data key="d0">0.715</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01485" target="Vitvi00g04888">
+      <data key="d0">0.764</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01485" target="Vitvi10g01391">
+      <data key="d0">0.697</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01485" target="Vitvi10g01598">
+      <data key="d0">0.686</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01485" target="Vitvi10g01599">
+      <data key="d0">0.666</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01485" target="Vitvi10g04741">
+      <data key="d0">0.642</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01485" target="Vitvi10g04742">
+      <data key="d0">0.72</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01485" target="Vitvi16g00991">
+      <data key="d0">0.82</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01485" target="Vitvi16g00995">
+      <data key="d0">0.796</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01485" target="Vitvi16g01458">
+      <data key="d0">0.758</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01485" target="Vitvi16g01459">
+      <data key="d0">0.7</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01485" target="Vitvi16g01460">
+      <data key="d0">0.664</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01485" target="Vitvi16g01462">
+      <data key="d0">0.768</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01485" target="Vitvi16g01463">
+      <data key="d0">0.604</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01485" target="Vitvi16g01464">
+      <data key="d0">0.834</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01485" target="Vitvi16g01465">
+      <data key="d0">0.758</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01485" target="Vitvi16g01466">
+      <data key="d0">0.693</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01485" target="Vitvi16g01467">
+      <data key="d0">0.738</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01485" target="Vitvi16g01468">
+      <data key="d0">0.833</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01485" target="Vitvi16g01470">
+      <data key="d0">0.831</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01485" target="Vitvi16g01471">
+      <data key="d0">0.807</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01485" target="Vitvi16g01474">
+      <data key="d0">0.836</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01485" target="Vitvi16g01475">
+      <data key="d0">0.748</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01485" target="Vitvi16g01476">
+      <data key="d0">0.68</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01485" target="Vitvi16g01477">
+      <data key="d0">0.835</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01485" target="Vitvi16g01478">
+      <data key="d0">0.759</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01485" target="Vitvi16g01479">
+      <data key="d0">0.851</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01485" target="Vitvi16g01480">
+      <data key="d0">0.76</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01485" target="Vitvi16g01481">
+      <data key="d0">0.782</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01485" target="Vitvi16g01482">
+      <data key="d0">0.838</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01485" target="Vitvi16g01483">
+      <data key="d0">0.866</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01485" target="Vitvi16g01484">
+      <data key="d0">0.855</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01485" target="Vitvi16g01486">
+      <data key="d0">0.872</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01485" target="Vitvi16g04528">
+      <data key="d0">0.779</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01485" target="Vitvi16g04534">
+      <data key="d0">0.627</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01485" target="Vitvi16g04536">
+      <data key="d0">0.841</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01485" target="Vitvi16g04537">
+      <data key="d0">0.671</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01485" target="Vitvi16g04541">
+      <data key="d0">0.744</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01486" target="Vitvi00g04885">
+      <data key="d0">0.708</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01486" target="Vitvi00g04887">
+      <data key="d0">0.773</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01486" target="Vitvi00g04888">
+      <data key="d0">0.779</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01486" target="Vitvi10g01391">
+      <data key="d0">0.715</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01486" target="Vitvi10g01598">
+      <data key="d0">0.691</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01486" target="Vitvi10g01599">
+      <data key="d0">0.674</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01486" target="Vitvi10g04624">
+      <data key="d0">0.613</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01486" target="Vitvi10g04741">
+      <data key="d0">0.641</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01486" target="Vitvi10g04742">
+      <data key="d0">0.705</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01486" target="Vitvi16g00991">
+      <data key="d0">0.879</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01486" target="Vitvi16g00995">
+      <data key="d0">0.79</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01486" target="Vitvi16g01458">
+      <data key="d0">0.787</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01486" target="Vitvi16g01459">
+      <data key="d0">0.685</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01486" target="Vitvi16g01460">
+      <data key="d0">0.669</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01486" target="Vitvi16g01462">
+      <data key="d0">0.769</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01486" target="Vitvi16g01464">
+      <data key="d0">0.88</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01486" target="Vitvi16g01465">
+      <data key="d0">0.794</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01486" target="Vitvi16g01466">
+      <data key="d0">0.695</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01486" target="Vitvi16g01467">
+      <data key="d0">0.764</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01486" target="Vitvi16g01468">
+      <data key="d0">0.812</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01486" target="Vitvi16g01469">
+      <data key="d0">0.62</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01486" target="Vitvi16g01470">
+      <data key="d0">0.861</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01486" target="Vitvi16g01471">
+      <data key="d0">0.823</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01486" target="Vitvi16g01474">
+      <data key="d0">0.832</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01486" target="Vitvi16g01475">
+      <data key="d0">0.775</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01486" target="Vitvi16g01476">
+      <data key="d0">0.628</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01486" target="Vitvi16g01477">
+      <data key="d0">0.847</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01486" target="Vitvi16g01478">
+      <data key="d0">0.765</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01486" target="Vitvi16g01479">
+      <data key="d0">0.901</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01486" target="Vitvi16g01480">
+      <data key="d0">0.702</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01486" target="Vitvi16g01481">
+      <data key="d0">0.85</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01486" target="Vitvi16g01482">
+      <data key="d0">0.855</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01486" target="Vitvi16g01483">
+      <data key="d0">0.843</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01486" target="Vitvi16g01484">
+      <data key="d0">0.863</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01486" target="Vitvi16g01485">
+      <data key="d0">0.872</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01486" target="Vitvi16g04528">
+      <data key="d0">0.796</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01486" target="Vitvi16g04534">
+      <data key="d0">0.613</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01486" target="Vitvi16g04536">
+      <data key="d0">0.756</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01486" target="Vitvi16g04537">
+      <data key="d0">0.73</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g01486" target="Vitvi16g04541">
+      <data key="d0">0.771</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01601" target="Vitvi16g00991">
+      <data key="d0">0.628</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01601" target="Vitvi16g01458">
+      <data key="d0">0.642</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01601" target="Vitvi16g01464">
+      <data key="d0">0.613</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01601" target="Vitvi16g01466">
+      <data key="d0">0.609</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01601" target="Vitvi16g01470">
+      <data key="d0">0.635</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01601" target="Vitvi16g01471">
+      <data key="d0">0.634</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01601" target="Vitvi16g01477">
+      <data key="d0">0.622</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01601" target="Vitvi16g01484">
+      <data key="d0">0.705</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01601" target="Vitvi16g01485">
+      <data key="d0">0.621</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01601" target="Vitvi16g04541">
+      <data key="d0">0.622</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04349" target="Vitvi00g04885">
+      <data key="d0">0.664</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04349" target="Vitvi00g04887">
+      <data key="d0">0.807</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04349" target="Vitvi00g04888">
+      <data key="d0">0.891</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04349" target="Vitvi10g01391">
+      <data key="d0">0.814</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04349" target="Vitvi10g01598">
+      <data key="d0">0.795</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04349" target="Vitvi10g01599">
+      <data key="d0">0.779</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04349" target="Vitvi10g04624">
+      <data key="d0">0.712</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04349" target="Vitvi10g04741">
+      <data key="d0">0.772</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04349" target="Vitvi10g04742">
+      <data key="d0">0.818</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04349" target="Vitvi16g00991">
+      <data key="d0">0.871</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04349" target="Vitvi16g00995">
+      <data key="d0">0.891</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04349" target="Vitvi16g01458">
+      <data key="d0">0.876</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04349" target="Vitvi16g01459">
+      <data key="d0">0.792</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04349" target="Vitvi16g01460">
+      <data key="d0">0.752</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04349" target="Vitvi16g01462">
+      <data key="d0">0.848</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04349" target="Vitvi16g01463">
+      <data key="d0">0.666</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04349" target="Vitvi16g01464">
+      <data key="d0">0.892</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04349" target="Vitvi16g01465">
+      <data key="d0">0.872</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04349" target="Vitvi16g01466">
+      <data key="d0">0.794</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04349" target="Vitvi16g01467">
+      <data key="d0">0.867</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04349" target="Vitvi16g01468">
+      <data key="d0">0.89</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04349" target="Vitvi16g01469">
+      <data key="d0">0.648</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04349" target="Vitvi16g01470">
+      <data key="d0">0.929</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04349" target="Vitvi16g01471">
+      <data key="d0">0.92</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04349" target="Vitvi16g01474">
+      <data key="d0">0.801</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04349" target="Vitvi16g01475">
+      <data key="d0">0.696</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04349" target="Vitvi16g01477">
+      <data key="d0">0.891</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04349" target="Vitvi16g01478">
+      <data key="d0">0.744</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04349" target="Vitvi16g01479">
+      <data key="d0">0.86</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04349" target="Vitvi16g01480">
+      <data key="d0">0.761</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04349" target="Vitvi16g01481">
+      <data key="d0">0.819</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04349" target="Vitvi16g01482">
+      <data key="d0">0.867</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04349" target="Vitvi16g01483">
+      <data key="d0">0.825</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04349" target="Vitvi16g01484">
+      <data key="d0">0.856</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04349" target="Vitvi16g01485">
+      <data key="d0">0.848</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04349" target="Vitvi16g01486">
+      <data key="d0">0.861</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04349" target="Vitvi16g04528">
+      <data key="d0">0.865</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04349" target="Vitvi16g04534">
+      <data key="d0">0.704</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04349" target="Vitvi16g04536">
+      <data key="d0">0.775</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04349" target="Vitvi16g04537">
+      <data key="d0">0.751</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi16g04349" target="Vitvi16g04541">
+      <data key="d0">0.882</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g04066" target="Vitvi16g01475">
+      <data key="d0">0.623</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g04066" target="Vitvi16g01484">
+      <data key="d0">0.634</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01603" target="Vitvi00g04887">
+      <data key="d0">0.624</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01603" target="Vitvi00g04888">
+      <data key="d0">0.684</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01603" target="Vitvi10g01391">
+      <data key="d0">0.635</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01603" target="Vitvi10g04742">
+      <data key="d0">0.618</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01603" target="Vitvi16g00991">
+      <data key="d0">0.71</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01603" target="Vitvi16g00995">
+      <data key="d0">0.645</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01603" target="Vitvi16g01458">
+      <data key="d0">0.724</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01603" target="Vitvi16g01462">
+      <data key="d0">0.663</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01603" target="Vitvi16g01464">
+      <data key="d0">0.714</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01603" target="Vitvi16g01465">
+      <data key="d0">0.677</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01603" target="Vitvi16g01466">
+      <data key="d0">0.666</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01603" target="Vitvi16g01467">
+      <data key="d0">0.668</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01603" target="Vitvi16g01468">
+      <data key="d0">0.66</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01603" target="Vitvi16g01470">
+      <data key="d0">0.724</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01603" target="Vitvi16g01471">
+      <data key="d0">0.72</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01603" target="Vitvi16g01474">
+      <data key="d0">0.654</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01603" target="Vitvi16g01475">
+      <data key="d0">0.642</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01603" target="Vitvi16g01477">
+      <data key="d0">0.714</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01603" target="Vitvi16g01478">
+      <data key="d0">0.615</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01603" target="Vitvi16g01479">
+      <data key="d0">0.695</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01603" target="Vitvi16g01480">
+      <data key="d0">0.612</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01603" target="Vitvi16g01481">
+      <data key="d0">0.672</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01603" target="Vitvi16g01482">
+      <data key="d0">0.679</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01603" target="Vitvi16g01483">
+      <data key="d0">0.61</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01603" target="Vitvi16g01484">
+      <data key="d0">0.762</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01603" target="Vitvi16g01485">
+      <data key="d0">0.672</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01603" target="Vitvi16g01486">
+      <data key="d0">0.68</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01603" target="Vitvi16g04528">
+      <data key="d0">0.679</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01603" target="Vitvi16g04537">
+      <data key="d0">0.607</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01603" target="Vitvi16g04541">
+      <data key="d0">0.702</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g01757" target="Vitvi00g04888">
+      <data key="d0">0.629</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g01757" target="Vitvi16g00991">
+      <data key="d0">0.603</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g01757" target="Vitvi16g01458">
+      <data key="d0">0.623</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g01757" target="Vitvi16g01464">
+      <data key="d0">0.647</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g01757" target="Vitvi16g01465">
+      <data key="d0">0.62</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g01757" target="Vitvi16g01468">
+      <data key="d0">0.611</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g01757" target="Vitvi16g01470">
+      <data key="d0">0.618</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g01757" target="Vitvi16g01471">
+      <data key="d0">0.636</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g01757" target="Vitvi16g01484">
+      <data key="d0">0.706</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g01757" target="Vitvi16g04528">
+      <data key="d0">0.609</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g01757" target="Vitvi16g04541">
+      <data key="d0">0.643</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g00072" target="Vitvi00g04888">
+      <data key="d0">0.646</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g00072" target="Vitvi16g00991">
+      <data key="d0">0.669</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g00072" target="Vitvi16g01458">
+      <data key="d0">0.667</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g00072" target="Vitvi16g01464">
+      <data key="d0">0.667</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g00072" target="Vitvi16g01465">
+      <data key="d0">0.637</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g00072" target="Vitvi16g01466">
+      <data key="d0">0.612</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g00072" target="Vitvi16g01468">
+      <data key="d0">0.619</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g00072" target="Vitvi16g01470">
+      <data key="d0">0.655</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g00072" target="Vitvi16g01471">
+      <data key="d0">0.663</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g00072" target="Vitvi16g01477">
+      <data key="d0">0.62</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g00072" target="Vitvi16g01479">
+      <data key="d0">0.635</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g00072" target="Vitvi16g01481">
+      <data key="d0">0.652</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g00072" target="Vitvi16g01482">
+      <data key="d0">0.618</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g00072" target="Vitvi16g01484">
+      <data key="d0">0.741</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g00072" target="Vitvi16g01485">
+      <data key="d0">0.608</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g00072" target="Vitvi16g01486">
+      <data key="d0">0.63</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g00072" target="Vitvi16g04528">
+      <data key="d0">0.625</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g00072" target="Vitvi16g04541">
+      <data key="d0">0.675</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01605" target="Vitvi00g04887">
+      <data key="d0">0.609</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01605" target="Vitvi00g04888">
+      <data key="d0">0.663</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01605" target="Vitvi16g00991">
+      <data key="d0">0.673</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01605" target="Vitvi16g00995">
+      <data key="d0">0.62</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01605" target="Vitvi16g01458">
+      <data key="d0">0.676</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01605" target="Vitvi16g01462">
+      <data key="d0">0.631</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01605" target="Vitvi16g01464">
+      <data key="d0">0.706</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01605" target="Vitvi16g01465">
+      <data key="d0">0.637</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01605" target="Vitvi16g01466">
+      <data key="d0">0.645</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01605" target="Vitvi16g01467">
+      <data key="d0">0.644</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01605" target="Vitvi16g01468">
+      <data key="d0">0.655</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01605" target="Vitvi16g01470">
+      <data key="d0">0.708</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01605" target="Vitvi16g01471">
+      <data key="d0">0.697</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01605" target="Vitvi16g01474">
+      <data key="d0">0.647</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01605" target="Vitvi16g01475">
+      <data key="d0">0.621</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01605" target="Vitvi16g01477">
+      <data key="d0">0.681</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01605" target="Vitvi16g01479">
+      <data key="d0">0.675</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01605" target="Vitvi16g01481">
+      <data key="d0">0.681</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01605" target="Vitvi16g01482">
+      <data key="d0">0.664</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01605" target="Vitvi16g01484">
+      <data key="d0">0.734</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01605" target="Vitvi16g01485">
+      <data key="d0">0.644</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01605" target="Vitvi16g01486">
+      <data key="d0">0.672</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01605" target="Vitvi16g04528">
+      <data key="d0">0.632</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01605" target="Vitvi16g04541">
+      <data key="d0">0.664</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi13g01250" target="Vitvi00g04888">
+      <data key="d0">0.622</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi13g01250" target="Vitvi16g00991">
+      <data key="d0">0.632</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi13g01250" target="Vitvi16g01458">
+      <data key="d0">0.626</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi13g01250" target="Vitvi16g01462">
+      <data key="d0">0.615</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi13g01250" target="Vitvi16g01464">
+      <data key="d0">0.608</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi13g01250" target="Vitvi16g01470">
+      <data key="d0">0.635</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi13g01250" target="Vitvi16g01471">
+      <data key="d0">0.638</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi13g01250" target="Vitvi16g01477">
+      <data key="d0">0.63</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi13g01250" target="Vitvi16g01479">
+      <data key="d0">0.615</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi13g01250" target="Vitvi16g01482">
+      <data key="d0">0.606</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi13g01250" target="Vitvi16g01484">
+      <data key="d0">0.622</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi13g01250" target="Vitvi16g04541">
+      <data key="d0">0.642</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g04030" target="Vitvi16g00991">
+      <data key="d0">0.626</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g04030" target="Vitvi16g01458">
+      <data key="d0">0.617</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g04030" target="Vitvi16g01464">
+      <data key="d0">0.621</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g04030" target="Vitvi16g01468">
+      <data key="d0">0.602</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g04030" target="Vitvi16g01470">
+      <data key="d0">0.642</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g04030" target="Vitvi16g01471">
+      <data key="d0">0.617</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g04030" target="Vitvi16g01477">
+      <data key="d0">0.604</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g04030" target="Vitvi16g01484">
+      <data key="d0">0.662</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g04030" target="Vitvi16g04541">
+      <data key="d0">0.629</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi09g01664" target="Vitvi00g04888">
+      <data key="d0">0.609</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi09g01664" target="Vitvi16g01464">
+      <data key="d0">0.608</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi09g01664" target="Vitvi16g01470">
+      <data key="d0">0.602</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi09g01664" target="Vitvi16g01484">
+      <data key="d0">0.619</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi09g01664" target="Vitvi16g04541">
+      <data key="d0">0.623</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g01942" target="Vitvi16g01479">
+      <data key="d0">0.614</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g01942" target="Vitvi16g01481">
+      <data key="d0">0.623</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g01942" target="Vitvi16g01484">
+      <data key="d0">0.603</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g00483" target="Vitvi00g04888">
+      <data key="d0">0.605</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g00483" target="Vitvi16g00991">
+      <data key="d0">0.668</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g00483" target="Vitvi16g01464">
+      <data key="d0">0.667</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g00483" target="Vitvi16g01470">
+      <data key="d0">0.653</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g00483" target="Vitvi16g01471">
+      <data key="d0">0.619</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g00483" target="Vitvi16g01475">
+      <data key="d0">0.673</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g00483" target="Vitvi16g01476">
+      <data key="d0">0.612</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g00483" target="Vitvi16g01477">
+      <data key="d0">0.637</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g00483" target="Vitvi16g01479">
+      <data key="d0">0.661</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g00483" target="Vitvi16g01482">
+      <data key="d0">0.667</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g00483" target="Vitvi16g01484">
+      <data key="d0">0.69</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g00483" target="Vitvi16g01485">
+      <data key="d0">0.605</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g00483" target="Vitvi16g01486">
+      <data key="d0">0.626</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g01583" target="Vitvi16g01464">
+      <data key="d0">0.632</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g01583" target="Vitvi16g01484">
+      <data key="d0">0.664</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g01801" target="Vitvi00g04887">
+      <data key="d0">0.659</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g01801" target="Vitvi00g04888">
+      <data key="d0">0.724</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g01801" target="Vitvi10g01391">
+      <data key="d0">0.68</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g01801" target="Vitvi10g01598">
+      <data key="d0">0.636</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g01801" target="Vitvi10g01599">
+      <data key="d0">0.622</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g01801" target="Vitvi10g04741">
+      <data key="d0">0.633</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g01801" target="Vitvi10g04742">
+      <data key="d0">0.626</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g01801" target="Vitvi16g00991">
+      <data key="d0">0.74</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g01801" target="Vitvi16g00995">
+      <data key="d0">0.671</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g01801" target="Vitvi16g01458">
+      <data key="d0">0.708</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g01801" target="Vitvi16g01462">
+      <data key="d0">0.686</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g01801" target="Vitvi16g01464">
+      <data key="d0">0.765</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g01801" target="Vitvi16g01465">
+      <data key="d0">0.697</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g01801" target="Vitvi16g01466">
+      <data key="d0">0.62</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g01801" target="Vitvi16g01467">
+      <data key="d0">0.684</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g01801" target="Vitvi16g01468">
+      <data key="d0">0.683</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g01801" target="Vitvi16g01470">
+      <data key="d0">0.754</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g01801" target="Vitvi16g01471">
+      <data key="d0">0.737</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g01801" target="Vitvi16g01474">
+      <data key="d0">0.634</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g01801" target="Vitvi16g01477">
+      <data key="d0">0.698</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g01801" target="Vitvi16g01479">
+      <data key="d0">0.712</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g01801" target="Vitvi16g01481">
+      <data key="d0">0.683</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g01801" target="Vitvi16g01482">
+      <data key="d0">0.722</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g01801" target="Vitvi16g01484">
+      <data key="d0">0.736</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g01801" target="Vitvi16g01485">
+      <data key="d0">0.622</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g01801" target="Vitvi16g01486">
+      <data key="d0">0.704</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g01801" target="Vitvi16g04528">
+      <data key="d0">0.676</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g01801" target="Vitvi16g04537">
+      <data key="d0">0.68</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g01801" target="Vitvi16g04541">
+      <data key="d0">0.75</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01917" target="Vitvi16g01464">
+      <data key="d0">0.615</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi06g01917" target="Vitvi16g01484">
+      <data key="d0">0.646</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi02g01406" target="Vitvi16g00991">
+      <data key="d0">0.623</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi02g01406" target="Vitvi16g01464">
+      <data key="d0">0.653</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi02g01406" target="Vitvi16g01470">
+      <data key="d0">0.612</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi02g01406" target="Vitvi16g01479">
+      <data key="d0">0.603</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi02g01406" target="Vitvi16g01484">
+      <data key="d0">0.675</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g00071" target="Vitvi16g01458">
+      <data key="d0">0.613</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g00071" target="Vitvi16g01464">
+      <data key="d0">0.601</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g00071" target="Vitvi16g01471">
+      <data key="d0">0.604</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g00071" target="Vitvi16g01484">
+      <data key="d0">0.645</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g00071" target="Vitvi16g04541">
+      <data key="d0">0.623</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi09g01665" target="Vitvi16g01468">
+      <data key="d0">0.657</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi09g01665" target="Vitvi16g01471">
+      <data key="d0">0.602</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi09g01665" target="Vitvi16g04541">
+      <data key="d0">0.612</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi05g01759" target="Vitvi16g01484">
+      <data key="d0">0.656</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi18g00202" target="Vitvi16g01464">
+      <data key="d0">0.606</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi18g00202" target="Vitvi16g01470">
+      <data key="d0">0.603</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi04g01412" target="Vitvi16g00991">
+      <data key="d0">0.616</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi04g01412" target="Vitvi16g01464">
+      <data key="d0">0.635</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi04g01412" target="Vitvi16g01470">
+      <data key="d0">0.621</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi04g01412" target="Vitvi16g01471">
+      <data key="d0">0.604</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi04g01412" target="Vitvi16g01479">
+      <data key="d0">0.607</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi04g01412" target="Vitvi16g01484">
+      <data key="d0">0.684</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi04g01412" target="Vitvi16g04541">
+      <data key="d0">0.602</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi08g01744" target="Vitvi00g04888">
+      <data key="d0">0.619</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi08g01744" target="Vitvi16g00991">
+      <data key="d0">0.632</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi08g01744" target="Vitvi16g01464">
+      <data key="d0">0.637</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi08g01744" target="Vitvi16g01470">
+      <data key="d0">0.634</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi08g01744" target="Vitvi16g01471">
+      <data key="d0">0.628</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi08g01744" target="Vitvi16g01477">
+      <data key="d0">0.606</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi08g01744" target="Vitvi16g01479">
+      <data key="d0">0.627</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi08g01744" target="Vitvi16g01482">
+      <data key="d0">0.61</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi08g01744" target="Vitvi16g01484">
+      <data key="d0">0.632</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi08g01744" target="Vitvi16g04541">
+      <data key="d0">0.636</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi13g00578" target="Vitvi00g04887">
+      <data key="d0">0.621</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi13g00578" target="Vitvi00g04888">
+      <data key="d0">0.723</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi13g00578" target="Vitvi10g01391">
+      <data key="d0">0.654</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi13g00578" target="Vitvi10g04742">
+      <data key="d0">0.621</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi13g00578" target="Vitvi16g00991">
+      <data key="d0">0.688</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi13g00578" target="Vitvi16g00995">
+      <data key="d0">0.653</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi13g00578" target="Vitvi16g01458">
+      <data key="d0">0.686</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi13g00578" target="Vitvi16g01462">
+      <data key="d0">0.674</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi13g00578" target="Vitvi16g01464">
+      <data key="d0">0.7</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi13g00578" target="Vitvi16g01465">
+      <data key="d0">0.666</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi13g00578" target="Vitvi16g01466">
+      <data key="d0">0.627</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi13g00578" target="Vitvi16g01467">
+      <data key="d0">0.665</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi13g00578" target="Vitvi16g01468">
+      <data key="d0">0.653</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi13g00578" target="Vitvi16g01470">
+      <data key="d0">0.713</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi13g00578" target="Vitvi16g01471">
+      <data key="d0">0.714</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi13g00578" target="Vitvi16g01477">
+      <data key="d0">0.642</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi13g00578" target="Vitvi16g01479">
+      <data key="d0">0.666</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi13g00578" target="Vitvi16g01481">
+      <data key="d0">0.654</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi13g00578" target="Vitvi16g01482">
+      <data key="d0">0.645</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi13g00578" target="Vitvi16g01484">
+      <data key="d0">0.669</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi13g00578" target="Vitvi16g01486">
+      <data key="d0">0.6</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi13g00578" target="Vitvi16g04528">
+      <data key="d0">0.625</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi13g00578" target="Vitvi16g04541">
+      <data key="d0">0.752</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi11g01045" target="Vitvi16g01477">
+      <data key="d0">0.606</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi11g01045" target="Vitvi16g01483">
+      <data key="d0">0.614</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi11g01045" target="Vitvi16g01486">
+      <data key="d0">0.621</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi11g01045" target="Vitvi16g04528">
+      <data key="d0">0.604</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi02g00263" target="Vitvi00g04888">
+      <data key="d0">0.624</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi02g00263" target="Vitvi16g00991">
+      <data key="d0">0.649</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi02g00263" target="Vitvi16g00995">
+      <data key="d0">0.608</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi02g00263" target="Vitvi16g01462">
+      <data key="d0">0.611</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi02g00263" target="Vitvi16g01464">
+      <data key="d0">0.667</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi02g00263" target="Vitvi16g01467">
+      <data key="d0">0.604</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi02g00263" target="Vitvi16g01470">
+      <data key="d0">0.66</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi02g00263" target="Vitvi16g01471">
+      <data key="d0">0.65</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi02g00263" target="Vitvi16g01474">
+      <data key="d0">0.62</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi02g00263" target="Vitvi16g01477">
+      <data key="d0">0.643</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi02g00263" target="Vitvi16g01479">
+      <data key="d0">0.646</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi02g00263" target="Vitvi16g01482">
+      <data key="d0">0.63</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi02g00263" target="Vitvi16g01484">
+      <data key="d0">0.644</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi02g00263" target="Vitvi16g01486">
+      <data key="d0">0.634</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi02g00263" target="Vitvi16g04528">
+      <data key="d0">0.614</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi02g00263" target="Vitvi16g04541">
+      <data key="d0">0.615</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi14g00500" target="Vitvi00g04888">
+      <data key="d0">0.61</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi14g00500" target="Vitvi16g01458">
+      <data key="d0">0.659</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi14g00500" target="Vitvi16g01464">
+      <data key="d0">0.624</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi14g00500" target="Vitvi16g01466">
+      <data key="d0">0.625</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi14g00500" target="Vitvi16g01470">
+      <data key="d0">0.606</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi14g00500" target="Vitvi16g01471">
+      <data key="d0">0.615</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi14g00500" target="Vitvi16g01479">
+      <data key="d0">0.625</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi14g00500" target="Vitvi16g01481">
+      <data key="d0">0.621</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi14g00500" target="Vitvi16g01484">
+      <data key="d0">0.655</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi14g00500" target="Vitvi16g04541">
+      <data key="d0">0.634</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi12g00076" target="Vitvi00g04888">
+      <data key="d0">0.603</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi12g00076" target="Vitvi16g01464">
+      <data key="d0">0.608</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi12g00076" target="Vitvi16g01484">
+      <data key="d0">0.62</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi12g00076" target="Vitvi16g04541">
+      <data key="d0">0.601</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi04g00510" target="Vitvi00g04888">
+      <data key="d0">0.616</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi04g00510" target="Vitvi16g01468">
+      <data key="d0">0.666</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi04g00510" target="Vitvi16g01471">
+      <data key="d0">0.615</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi04g00510" target="Vitvi16g04541">
+      <data key="d0">0.639</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi12g00220" target="Vitvi16g01476">
+      <data key="d0">0.615</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi08g01377" target="Vitvi00g04888">
+      <data key="d0">0.611</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi08g01377" target="Vitvi16g00991">
+      <data key="d0">0.612</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi08g01377" target="Vitvi16g01464">
+      <data key="d0">0.647</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi08g01377" target="Vitvi16g01470">
+      <data key="d0">0.644</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi08g01377" target="Vitvi16g01471">
+      <data key="d0">0.615</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi08g01377" target="Vitvi16g01484">
+      <data key="d0">0.644</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi08g01377" target="Vitvi16g04541">
+      <data key="d0">0.633</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi11g00261" target="Vitvi00g04887">
+      <data key="d0">0.675</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi11g00261" target="Vitvi00g04888">
+      <data key="d0">0.745</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi11g00261" target="Vitvi10g01391">
+      <data key="d0">0.676</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi11g00261" target="Vitvi10g01598">
+      <data key="d0">0.624</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi11g00261" target="Vitvi10g01599">
+      <data key="d0">0.612</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi11g00261" target="Vitvi10g04741">
+      <data key="d0">0.616</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi11g00261" target="Vitvi10g04742">
+      <data key="d0">0.617</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi11g00261" target="Vitvi16g00991">
+      <data key="d0">0.699</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi11g00261" target="Vitvi16g00995">
+      <data key="d0">0.661</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi11g00261" target="Vitvi16g01458">
+      <data key="d0">0.697</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi11g00261" target="Vitvi16g01462">
+      <data key="d0">0.694</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi11g00261" target="Vitvi16g01464">
+      <data key="d0">0.754</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi11g00261" target="Vitvi16g01465">
+      <data key="d0">0.676</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi11g00261" target="Vitvi16g01466">
+      <data key="d0">0.649</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi11g00261" target="Vitvi16g01467">
+      <data key="d0">0.659</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi11g00261" target="Vitvi16g01468">
+      <data key="d0">0.71</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi11g00261" target="Vitvi16g01470">
+      <data key="d0">0.739</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi11g00261" target="Vitvi16g01471">
+      <data key="d0">0.727</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi11g00261" target="Vitvi16g01477">
+      <data key="d0">0.665</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi11g00261" target="Vitvi16g01479">
+      <data key="d0">0.691</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi11g00261" target="Vitvi16g01481">
+      <data key="d0">0.668</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi11g00261" target="Vitvi16g01482">
+      <data key="d0">0.698</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi11g00261" target="Vitvi16g01484">
+      <data key="d0">0.729</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi11g00261" target="Vitvi16g01486">
+      <data key="d0">0.644</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi11g00261" target="Vitvi16g04528">
+      <data key="d0">0.646</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi11g00261" target="Vitvi16g04537">
+      <data key="d0">0.627</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi11g00261" target="Vitvi16g04541">
+      <data key="d0">0.772</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g00525" target="Vitvi00g04888">
+      <data key="d0">0.661</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g00525" target="Vitvi16g00991">
+      <data key="d0">0.656</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g00525" target="Vitvi16g00995">
+      <data key="d0">0.605</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g00525" target="Vitvi16g01458">
+      <data key="d0">0.616</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g00525" target="Vitvi16g01462">
+      <data key="d0">0.612</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g00525" target="Vitvi16g01464">
+      <data key="d0">0.668</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g00525" target="Vitvi16g01467">
+      <data key="d0">0.601</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g00525" target="Vitvi16g01468">
+      <data key="d0">0.619</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g00525" target="Vitvi16g01470">
+      <data key="d0">0.665</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g00525" target="Vitvi16g01471">
+      <data key="d0">0.654</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g00525" target="Vitvi16g01477">
+      <data key="d0">0.617</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g00525" target="Vitvi16g01479">
+      <data key="d0">0.638</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g00525" target="Vitvi16g01482">
+      <data key="d0">0.65</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g00525" target="Vitvi16g01484">
+      <data key="d0">0.635</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi01g00525" target="Vitvi16g04541">
+      <data key="d0">0.677</data>
+      <data key="d1">coexpression</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi00g04362">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi00g04885">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi00g04886">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi00g04887">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi00g04888">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi10g01391">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi10g01598">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi10g01599">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi10g04624">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi10g04741">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi10g04742">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi16g00991">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi16g00995">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi16g01458">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi16g01459">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi16g01460">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi16g01462">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi16g01463">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi16g01464">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi16g01465">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi16g01466">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi16g01467">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi16g01468">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi16g01469">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi16g01470">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi16g01471">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi16g01473">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi16g01474">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi16g01475">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi16g01476">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi16g01477">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi16g01478">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi16g01479">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi16g01480">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi16g01481">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi16g01482">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi16g01483">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi16g01484">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi16g01485">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi16g01486">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi16g04528">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi16g04533">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi16g04534">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi16g04535">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi16g04536">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi16g04537">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi07g00598" target="Vitvi16g04541">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB14_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi00g04362">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi00g04885">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi00g04886">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi00g04887">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi00g04888">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi10g01391">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi10g01598">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi10g01599">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi10g04624">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi10g04741">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi10g04742">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi16g00991">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi16g00995">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi16g01458">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi16g01459">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi16g01460">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi16g01462">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi16g01463">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi16g01464">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi16g01465">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi16g01466">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi16g01467">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi16g01468">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi16g01469">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi16g01470">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi16g01471">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi16g01473">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi16g01474">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi16g01475">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi16g01476">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi16g01477">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi16g01478">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi16g01479">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi16g01480">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi16g01481">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi16g01482">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi16g01483">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi16g01484">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi16g01485">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi16g01486">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi16g04528">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi16g04533">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi16g04534">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi16g04535">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi16g04536">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi16g04537">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi05g01733" target="Vitvi16g04541">
+      <data key="d2">+</data>
+      <data key="d3">Holl2013_MYB15_activates_STS_promoters</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi00g04362">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi00g04885">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi00g04886">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi00g04887">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi00g04888">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi10g01391">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi10g01598">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi10g01599">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi10g04624">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi10g04741">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi10g04742">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi16g00991">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi16g00995">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi16g01458">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi16g01459">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi16g01460">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi16g01462">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi16g01463">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi16g01464">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi16g01465">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi16g01466">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi16g01467">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi16g01468">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi16g01469">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi16g01470">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi16g01471">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi16g01473">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi16g01474">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi16g01475">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi16g01476">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi16g01477">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi16g01478">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi16g01479">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi16g01480">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi16g01481">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi16g01482">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi16g01483">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi16g01484">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi16g01485">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi16g01486">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi16g04528">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi16g04533">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi16g04534">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi16g04535">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi16g04536">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi16g04537">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi08g00793" target="Vitvi16g04541">
+      <data key="d2">+</data>
+      <data key="d3">Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi00g04362">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi00g04885">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi00g04886">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi00g04887">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi00g04888">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi10g01391">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi10g01598">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi10g01599">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi10g04624">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi10g04741">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi10g04742">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi16g00991">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi16g00995">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi16g01458">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi16g01459">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi16g01460">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi16g01462">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi16g01463">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi16g01464">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi16g01465">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi16g01466">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi16g01467">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi16g01468">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi16g01469">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi16g01470">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi16g01471">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi16g01473">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi16g01474">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi16g01475">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi16g01476">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi16g01477">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi16g01478">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi16g01479">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi16g01480">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi16g01481">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi16g01482">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi16g01483">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi16g01484">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi16g01485">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi16g01486">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi16g04528">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi16g04533">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi16g04534">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi16g04535">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi16g04536">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi16g04537">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi01g01680" target="Vitvi16g04541">
+      <data key="d2">-</data>
+      <data key="d3">Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi00g04362">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi00g04885">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi00g04886">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi00g04887">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi00g04888">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi10g01391">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi10g01598">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi10g01599">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi10g04624">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi10g04741">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi10g04742">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi16g00991">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi16g00995">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi16g01458">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi16g01459">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi16g01460">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi16g01462">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi16g01463">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi16g01464">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi16g01465">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi16g01466">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi16g01467">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi16g01468">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi16g01469">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi16g01470">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi16g01471">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi16g01473">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi16g01474">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi16g01475">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi16g01476">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi16g01477">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi16g01478">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi16g01479">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi16g01480">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi16g01481">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi16g01482">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi16g01483">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi16g01484">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi16g01485">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi16g01486">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi16g04528">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi16g04533">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi16g04534">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi16g04535">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi16g04536">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi16g04537">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi17g00581" target="Vitvi16g04541">
+      <data key="d2">-</data>
+      <data key="d3">Mu2026_VviTCP14_RNAi_raises_STS</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi04g00464" target="Vitvi07g00598">
+      <data key="d2">+</data>
+      <data key="d3">HY5_upstream_of_MYB14_light_UV</data>
+      <data key="d1">literature</data>
+    </edge>
+    <edge source="Vitvi04g00464" target="Vitvi05g01733">
+      <data key="d2">+</data>
+      <data key="d3">HY5_upstream_of_MYB15_light_UV</data>
+      <data key="d1">literature</data>
+    </edge>
+  </graph>
+</graphml>

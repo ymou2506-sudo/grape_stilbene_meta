@@ -1,0 +1,499 @@
+# SOFT GSE182149: 18 samples
+# SOFT GSE206244: 24 samples
+
+===== GSE182149 (18 runs) =====
+SRR15462093	GSM5519230	S24h3	source:fresh leaf discs | cultivars: V. vinifera cv.‘Zitian Seedless’ | infected timepoint: 24 hour | pathogen strain: Plasmopara viticola BS-4-MW
+SRR15462094	GSM5519231	R0h1	source:fresh leaf discs | cultivars: Vitis rootstocks‘Kober 5BB’ | infected timepoint: 0 hour | pathogen strain: Plasmopara viticola BS-4-MW
+SRR15462102	GSM5519239	S72h3	source:fresh leaf discs | cultivars: V. vinifera cv.‘Zitian Seedless’ | infected timepoint: 72 hour | pathogen strain: Plasmopara viticola BS-4-MW
+SRR15462089	GSM5519226	S0h2	source:fresh leaf discs | cultivars: V. vinifera cv.‘Zitian Seedless’ | infected timepoint: 0 hour | pathogen strain: Plasmopara viticola BS-4-MW
+SRR15462091	GSM5519228	S24h1	source:fresh leaf discs | cultivars: V. vinifera cv.‘Zitian Seedless’ | infected timepoint: 24 hour | pathogen strain: Plasmopara viticola BS-4-MW
+SRR15462098	GSM5519235	R24h2	source:fresh leaf discs | cultivars: Vitis rootstocks‘Kober 5BB’ | infected timepoint: 24 hour | pathogen strain: Plasmopara viticola BS-4-MW
+SRR15462088	GSM5519225	S0h1	source:fresh leaf discs | cultivars: V. vinifera cv.‘Zitian Seedless’ | infected timepoint: 0 hour | pathogen strain: Plasmopara viticola BS-4-MW
+SRR15462090	GSM5519227	S0h3	source:fresh leaf discs | cultivars: V. vinifera cv.‘Zitian Seedless’ | infected timepoint: 0 hour | pathogen strain: Plasmopara viticola BS-4-MW
+SRR15462092	GSM5519229	S24h2	source:fresh leaf discs | cultivars: V. vinifera cv.‘Zitian Seedless’ | infected timepoint: 24 hour | pathogen strain: Plasmopara viticola BS-4-MW
+SRR15462095	GSM5519232	R0h2	source:fresh leaf discs | cultivars: Vitis rootstocks‘Kober 5BB’ | infected timepoint: 0 hour | pathogen strain: Plasmopara viticola BS-4-MW
+SRR15462096	GSM5519233	R0h3	source:fresh leaf discs | cultivars: Vitis rootstocks‘Kober 5BB’ | infected timepoint: 0 hour | pathogen strain: Plasmopara viticola BS-4-MW
+SRR15462097	GSM5519234	R24h1	source:fresh leaf discs | cultivars: Vitis rootstocks‘Kober 5BB’ | infected timepoint: 24 hour | pathogen strain: Plasmopara viticola BS-4-MW
+SRR15462103	GSM5519240	R72h1	source:fresh leaf discs | cultivars: Vitis rootstocks‘Kober 5BB’ | infected timepoint: 72 hour | pathogen strain: Plasmopara viticola BS-4-MW
+SRR15462104	GSM5519241	R72h2	source:fresh leaf discs | cultivars: Vitis rootstocks‘Kober 5BB’ | infected timepoint: 72 hour | pathogen strain: Plasmopara viticola BS-4-MW
+SRR15462105	GSM5519242	R72h3	source:fresh leaf discs | cultivars: Vitis rootstocks‘Kober 5BB’ | infected timepoint: 72 hour | pathogen strain: Plasmopara viticola BS-4-MW
+SRR15462100	GSM5519237	S72h1	source:fresh leaf discs | cultivars: V. vinifera cv.‘Zitian Seedless’ | infected timepoint: 72 hour | pathogen strain: Plasmopara viticola BS-4-MW
+SRR15462099	GSM5519236	R24h3	source:fresh leaf discs | cultivars: Vitis rootstocks‘Kober 5BB’ | infected timepoint: 24 hour | pathogen strain: Plasmopara viticola BS-4-MW
+SRR15462101	GSM5519238	S72h2	source:fresh leaf discs | cultivars: V. vinifera cv.‘Zitian Seedless’ | infected timepoint: 72 hour | pathogen strain: Plasmopara viticola BS-4-MW
+
+===== PRJNA1295527 (39 runs) =====
+SRR34726557	Sample6_infected_5dpi		
+SRR34726571	Sample5_control_5dpi		
+SRR34726577	Sample1B_control_1dpi		
+SRR34883869	Sample 3 Control leaf 10dpi		
+SRR34883875	Sample 3 Control leaf 1dpi		
+SRR34883880	Sample 2 Infected leaf 5dpi		
+SRR34883884	Sample 2 Control leaf 1dpi		
+SRR34726561	Sample12_infected_5dpi		
+SRR34726564	Sample2A_infected_1dpi		
+SRR34726566	Sample1_infected_1dpi		
+SRR34726567	Sample2_infected_1dpi		
+SRR34726576	Sample3_control_1dpi		
+SRR34883871	Sample 1 Control leaf 10dpi		
+SRR34883874	Sample 1 Control leaf 5dpi		
+SRR34883877	Sample 2 Infected leaf 10dpi		
+SRR34726565	Sample1_infected_1dpi		
+SRR34726568	Sample2_infected_1dpi		
+SRR34726569	Sample3B_infected_5dpi		
+SRR34726570	Sample9_control_5dpi		
+SRR34726573	Sample4_control_5dpi		
+SRR34726574	Sample4_control_5dpi		
+SRR34883868	Sample 1 Infected leaf 1dpi		
+SRR34883872	Sample 3 Control leaf 5dpi		
+SRR34883878	Sample 1 Infected leaf 10dpi		
+SRR34883882	Sample 3 Infected leaf 1dpi		
+SRR34883883	Sample 2 Infected leaf 1dpi		
+SRR34883885	Sample 1 Control leaf 1dpi		
+SRR34726558	Sample6_infected_5dpi		
+SRR34726560	Sample3_control_1dpi		
+SRR34726562	Sample7_control_1dpi		
+SRR34726563	Sample11_control_1dpi		
+SRR34726572	Sample5_control_5dpi		
+SRR34883870	Sample 2 Control leaf 10dpi		
+SRR34883881	Sample 1 Infected leaf 5dpi		
+SRR34726559	Sample10_infected_5dpi		
+SRR34726575	Sample8_infected_1dpi		
+SRR34883873	Sample 2 Control leaf 5dpi		
+SRR34883876	Sample 3 Infected leaf 10dpi		
+SRR34883879	Sample 3 Infected leaf 5dpi		
+
+===== PRJNA1398830 (18 runs) =====
+SRR36864324	Grapevine leaf transcriptome		
+SRR36864315	Grapevine leaf transcriptome		
+SRR36864316	Grapevine leaf transcriptome		
+SRR36864318	Grapevine leaf transcriptome		
+SRR36864321	Grapevine leaf transcriptome		
+SRR36864330	Grapevine leaf transcriptome		
+SRR36864314	Grapevine leaf transcriptome		
+SRR36864317	Grapevine leaf transcriptome		
+SRR36864322	Grapevine leaf transcriptome		
+SRR36864326	Grapevine leaf transcriptome		
+SRR36864313	Grapevine leaf transcriptome		
+SRR36864320	Grapevine leaf transcriptome		
+SRR36864328	Grapevine leaf transcriptome		
+SRR36864319	Grapevine leaf transcriptome		
+SRR36864323	Grapevine leaf transcriptome		
+SRR36864325	Grapevine leaf transcriptome		
+SRR36864327	Grapevine leaf transcriptome		
+SRR36864329	Grapevine leaf transcriptome		
+
+===== PRJNA187271 (4 runs) =====
+SRR653087	Va		
+SRR653089	Vv CT		
+SRR653090	Vv NCT		
+SRR653088	Va NCT		
+
+===== PRJNA279229 (96 runs) =====
+SRR1926217	GSM1641582		
+SRR1926227	GSM1641592		
+SRR1926232	GSM1641597		
+SRR1926242	GSM1641607		
+SRR1926244	GSM1641609		
+SRR1926248	GSM1641613		
+SRR1926257	GSM1641622		
+SRR1926261	GSM1641626		
+SRR1926266	GSM1641631		
+SRR1926267	GSM1641632		
+SRR1926278	GSM1641643		
+SRR1926279	GSM1641644		
+SRR1926289	GSM1641654		
+SRR1926291	GSM1641656		
+SRR1926293	GSM1641658		
+SRR1926294	GSM1641659		
+SRR1926298	GSM1641663		
+SRR1926300	GSM1641665		
+SRR1926215	GSM1641580		
+SRR1926218	GSM1641583		
+SRR1926225	GSM1641590		
+SRR1926226	GSM1641591		
+SRR1926231	GSM1641596		
+SRR1926237	GSM1641602		
+SRR1926238	GSM1641603		
+SRR1926252	GSM1641617		
+SRR1926259	GSM1641624		
+SRR1926264	GSM1641629		
+SRR1926268	GSM1641633		
+SRR1926270	GSM1641635		
+SRR1926273	GSM1641638		
+SRR1926276	GSM1641641		
+SRR1926281	GSM1641646		
+SRR1926283	GSM1641648		
+SRR1926296	GSM1641661		
+SRR1926299	GSM1641664		
+SRR1926307	GSM1641672		
+SRR1926220	GSM1641585		
+SRR1926223	GSM1641588		
+SRR1926230	GSM1641595		
+SRR1926234	GSM1641599		
+SRR1926236	GSM1641601		
+SRR1926240	GSM1641605		
+SRR1926241	GSM1641606		
+SRR1926247	GSM1641612		
+SRR1926254	GSM1641619		
+SRR1926258	GSM1641623		
+SRR1926260	GSM1641625		
+SRR1926262	GSM1641627		
+SRR1926272	GSM1641637		
+SRR1926287	GSM1641652		
+SRR1926292	GSM1641657		
+SRR1926308	GSM1641673		
+SRR1926309	GSM1641674		
+SRR1926310	GSM1641675		
+SRR1926216	GSM1641581		
+SRR1926221	GSM1641586		
+SRR1926224	GSM1641589		
+SRR1926235	GSM1641600		
+SRR1926239	GSM1641604		
+SRR1926243	GSM1641608		
+SRR1926249	GSM1641614		
+SRR1926250	GSM1641615		
+SRR1926251	GSM1641616		
+SRR1926253	GSM1641618		
+SRR1926255	GSM1641620		
+SRR1926256	GSM1641621		
+SRR1926263	GSM1641628		
+SRR1926265	GSM1641630		
+SRR1926280	GSM1641645		
+SRR1926286	GSM1641651		
+SRR1926297	GSM1641662		
+SRR1926302	GSM1641667		
+SRR1926303	GSM1641668		
+SRR1926304	GSM1641669		
+SRR1926305	GSM1641670		
+SRR1926219	GSM1641584		
+SRR1926222	GSM1641587		
+SRR1926228	GSM1641593		
+SRR1926229	GSM1641594		
+SRR1926233	GSM1641598		
+SRR1926245	GSM1641610		
+SRR1926246	GSM1641611		
+SRR1926269	GSM1641634		
+SRR1926271	GSM1641636		
+SRR1926274	GSM1641639		
+SRR1926275	GSM1641640		
+SRR1926277	GSM1641642		
+SRR1926282	GSM1641647		
+SRR1926284	GSM1641649		
+SRR1926285	GSM1641650		
+SRR1926288	GSM1641653		
+SRR1926290	GSM1641655		
+SRR1926295	GSM1641660		
+SRR1926301	GSM1641666		
+SRR1926306	GSM1641671		
+
+===== PRJNA402079 (60 runs) =====
+SRR6026703	rep1_Chardonnay_control		
+SRR6026713	rep2_TocaiFruliano_acclimation_freeze		
+SRR6026718	rep1_Riesling_freeze		
+SRR6026728	rep3_Sangiovese_acclimation		
+SRR6026734	rep2_Sangiovese_acclimation_freeze		
+SRR6026743	rep2_Chardonnay_acclimation_freeze		
+SRR6026745	rep2_Riesling_acclimation_freeze		
+SRR6026746	rep3_CabernetFranc_acclimation		
+SRR6026748	rep3_CabernetFranc_freeze		
+SRR6026752	rep3_Chardonnay_freeze		
+SRR6026754	rep3_Riesling_acclimation		
+SRR6026698	rep1_CabernetFranc_acclimation		
+SRR6026700	rep1_CabernetFranc_freeze		
+SRR6026709	rep1_TocaiFruliano_control		
+SRR6026710	rep1_TocaiFruliano_freeze		
+SRR6026712	rep2_Sangiovese_freeze		
+SRR6026715	rep1_Sangiovese_acclimation_freeze		
+SRR6026724	rep3_TocaiFruliano_acclimation		
+SRR6026729	rep3_Riesling_control		
+SRR6026731	rep3_Chardonnay_acclimation		
+SRR6026740	rep2_Chardonnay_freeze		
+SRR6026742	rep2_Chardonnay_acclimation		
+SRR6026747	rep3_CabernetFranc_acclimation_freeze		
+SRR6026705	rep1_Riesling_acclimation_freeze		
+SRR6026707	rep2_Riesling_control		
+SRR6026716	rep1_Sangiovese_acclimation		
+SRR6026717	rep1_Riesling_control		
+SRR6026723	rep3_TocaiFruliano_acclimation_freeze		
+SRR6026727	rep3_Sangiovese_acclimation_freeze		
+SRR6026730	rep3_Riesling_freeze		
+SRR6026744	rep2_Riesling_acclimation		
+SRR6026749	rep3_CabernetFranc_control		
+SRR6026750	rep2_TocaiFruliano_control		
+SRR6026756	rep2_TocaiFruliano_freeze		
+SRR6026697	rep1_CabernetFranc_acclimation_freeze		
+SRR6026704	rep1_Chardonnay_freeze		
+SRR6026714	rep2_TocaiFruliano_acclimation		
+SRR6026720	rep1_TocaiFruliano_acclimation		
+SRR6026722	rep1_Sangiovese_freeze		
+SRR6026732	rep3_TocaiFruliano_control		
+SRR6026737	rep2_CabernetFranc_control		
+SRR6026739	rep2_CabernetFranc_acclimation_freeze		
+SRR6026741	rep2_Chardonnay_control		
+SRR6026751	rep3_Chardonnay_acclimation_freeze		
+SRR6026699	rep1_CabernetFranc_control		
+SRR6026701	rep1_Chardonnay_acclimation_freeze		
+SRR6026702	rep1_Chardonnay_acclimation		
+SRR6026706	rep1_Riesling_acclimation		
+SRR6026708	rep2_Riesling_freeze		
+SRR6026711	rep2_Sangiovese_control		
+SRR6026719	rep1_TocaiFruliano_acclimation_freeze		
+SRR6026721	rep1_Sangiovese_control		
+SRR6026725	rep3_Sangiovese_control		
+SRR6026726	rep3_Sangiovese_freeze		
+SRR6026733	rep3_TocaiFruliano_freeze		
+SRR6026735	rep2_Sangiovese_acclimation		
+SRR6026736	rep2_CabernetFranc_freeze		
+SRR6026738	rep2_CabernetFranc_acclimation		
+SRR6026753	rep3_Chardonnay_control		
+SRR6026755	rep3_Riesling_acclimation_freeze		
+
+===== PRJNA607103 (18 runs) =====
+SRR11103283	S_C_24h		
+SRR11103286	S_T_96h		
+SRR11103290	S_T_24h		
+SRR11103284	S_C_24h		
+SRR11103287	S_T_96h		
+SRR11103292	S_T_6h		
+SRR11103295	S_C_6h		
+SRR11103278	S_T_6h		
+SRR11103279	S_C_96h		
+SRR11103280	S_C_96h		
+SRR11103281	S_C_96h		
+SRR11103288	S_T_96h		
+SRR11103289	S_T_24h		
+SRR11103293	S_T_6h		
+SRR11103294	S_C_6h		
+SRR11103285	S_C_6h		
+SRR11103282	S_C_24h		
+SRR11103291	S_T_24h		
+
+===== PRJNA607105 (18 runs) =====
+SRR11101997	H_C_96h		
+SRR11101999	H_C_96h		
+SRR11102006	H_T_96h		
+SRR11102010	H_T_6h		
+SRR11101996	H_T_6h		
+SRR11102009	H_T_24h		
+SRR11102003	H_C_6h		
+SRR11102004	H_T_96h		
+SRR11102011	H_T_6h		
+SRR11102013	H_C_6h		
+SRR11102000	H_C_24h		
+SRR11102005	H_T_96h		
+SRR11102012	H_C_6h		
+SRR11101998	H_C_96h		
+SRR11102001	H_C_24h		
+SRR11102002	H_C_24h		
+SRR11102007	H_T_24h		
+SRR11102008	H_T_24h		
+
+===== PRJNA787359 (12 runs) =====
+SRR17207991	SY0_3		
+SRR17207993	SY0_1		
+SRR17207995	RG60_ 2		
+SRR17208001	RG0_1		
+SRR17207996	RG60_ 1		
+SRR17207997	RG0_3		
+SRR17207998	SY60_3		
+SRR17207990	SY60_1		
+SRR17207992	SY0_2		
+SRR17208000	RG0_2		
+SRR17207994	RG60_ 3		
+SRR17207999	SY60_2		
+
+===== PRJNA849799 (0 runs) =====
+
+===== PRJNA879269 (46 runs) =====
+SRR21865075	Treated inoculated 72h replicate 3		
+SRR21865079	Primed treated inoculated 72h replicate 2		
+SRR21865080	Primed treated inoculated 72h replicate 1		
+SRR21865082	Primed inoculated 72h replicate 3		
+SRR21865083	Primed inoculated 72h replicate 2		
+SRR21865089	Control 72h replicate 3		
+SRR21865090	Control 72h replicate 2		
+SRR21865096	Primed treated inoculated 48h replicate 2		
+SRR21865102	Control inoculated 48h replicate 2		
+SRR21865106	Control 48h replicate 2		
+SRR21865114	Control 24h replicate 2		
+SRR21865092	Control 24h replicate 4		
+SRR21865098	Primed inoculated 48h replicate 3		
+SRR21865101	Control inoculated 48h replicate 3		
+SRR21865103	Control 24h replicate 3		
+SRR21865108	Treated inoculated 24h replicate 3		
+SRR21865073	Control inoculated 24h replicate 3		
+SRR21865091	Treated inoculated 48h replicate 3		
+SRR21865105	Control 48h replicate 3		
+SRR21865107	Control 48h replicate 1		
+SRR21865111	Primed treated inoculated 24h replicate 3		
+SRR21865070	Primed inoculated 24h replicate 3		
+SRR21865074	Control inoculated 24h replicate 2		
+SRR21865076	Treated inoculated 72h replicate 2		
+SRR21865077	Treated inoculated 72h replicate 1		
+SRR21865078	Primed treated inoculated 72h replicate 3		
+SRR21865081	Control inoculated 24h replicate 1		
+SRR21865084	Primed inoculated 72h replicate 1		
+SRR21865094	Treated inoculated 48h replicate 1		
+SRR21865095	Primed treated inoculated 48h replicate 3		
+SRR21865097	Primed treated inoculated 48h replicate 1		
+SRR21865109	Treated inoculated 24h replicate 2		
+SRR21865110	Treated inoculated 24h replicate 1		
+SRR21865112	Primed treated inoculated 24h replicate 2		
+SRR21865115	Control 24h replicate 1		
+SRR21865071	Primed inoculated 24h replicate 2		
+SRR21865072	Primed inoculated 24h replicate 1		
+SRR21865085	Control inoculated 72h replicate 3		
+SRR21865086	Control inoculated 72h replicate 2		
+SRR21865087	Control inoculated 72h replicate 1		
+SRR21865088	Control 72h replicate 4		
+SRR21865093	Treated inoculated 48h replicate 2		
+SRR21865099	Primed inoculated 48h replicate 2		
+SRR21865100	Primed inoculated 48h replicate 1		
+SRR21865104	Control inoculated 48h replicate 1		
+SRR21865113	Primed treated inoculated 24h replicate 1		
+
+===== PRJNA897013 (144 runs) =====
+SRR22162924	nan		
+SRR22162942	nan		
+SRR22162947	nan		
+SRR22162950	nan		
+SRR22162958	nan		
+SRR22162973	nan		
+SRR22162976	nan		
+SRR22162983	nan		
+SRR22162986	nan		
+SRR22162989	nan		
+SRR22162993	nan		
+SRR22162997	nan		
+SRR22163001	nan		
+SRR22163002	nan		
+SRR22163007	nan		
+SRR22163009	nan		
+SRR22163016	nan		
+SRR22163021	nan		
+SRR22163029	nan		
+SRR22163033	nan		
+SRR22163034	nan		
+SRR22163043	nan		
+SRR22163046	nan		
+SRR22163050	nan		
+SRR22163056	nan		
+SRR22163060	nan		
+SRR22163063	nan		
+SRR22163064	nan		
+SRR22163065	nan		
+SRR22163066	nan		
+SRR22162935	nan		
+SRR22162939	nan		
+SRR22162944	nan		
+SRR22162959	nan		
+SRR22162961	nan		
+SRR22162966	nan		
+SRR22162975	nan		
+SRR22162977	nan		
+SRR22162979	nan		
+SRR22162984	nan		
+SRR22162992	nan		
+SRR22162995	nan		
+SRR22163010	nan		
+SRR22163011	nan		
+SRR22163012	nan		
+SRR22163018	nan		
+SRR22163025	nan		
+SRR22163035	nan		
+SRR22163049	nan		
+SRR22163051	nan		
+SRR22163052	nan		
+SRR22163062	nan		
+SRR22163067	nan		
+SRR22162929	nan		
+SRR22162930	nan		
+SRR22162931	nan		
+SRR22162932	nan		
+SRR22162940	nan		
+SRR22162941	nan		
+SRR22162943	nan		
+SRR22162953	nan		
+SRR22162956	nan		
+SRR22162962	nan		
+SRR22162963	nan		
+SRR22162964	nan		
+SRR22162967	nan		
+SRR22162985	nan		
+SRR22162987	nan		
+SRR22163013	nan		
+SRR22163014	nan		
+SRR22163019	nan		
+SRR22163024	nan		
+SRR22163031	nan		
+SRR22163042	nan		
+SRR22163044	nan		
+SRR22163045	nan		
+SRR22163054	nan		
+SRR22163057	nan		
+SRR22163059	nan		
+SRR22162925	nan		
+SRR22162926	nan		
+SRR22162928	nan		
+SRR22162934	nan		
+SRR22162937	nan		
+SRR22162938	nan		
+SRR22162948	nan		
+SRR22162951	nan		
+SRR22162952	nan		
+SRR22162955	nan		
+SRR22162957	nan		
+SRR22162960	nan		
+SRR22162965	nan		
+SRR22162968	nan		
+SRR22162970	nan		
+SRR22162978	nan		
+SRR22162980	nan		
+SRR22162981	nan		
+SRR22162982	nan		
+SRR22162991	nan		
+SRR22162994	nan		
+SRR22163000	nan		
+SRR22163003	nan		
+SRR22163005	nan		
+SRR22163006	nan		
+SRR22163015	nan		
+SRR22163020	nan		
+SRR22163022	nan		
+SRR22163023	nan		
+SRR22163030	nan		
+SRR22163032	nan		
+SRR22163038	nan		
+SRR22163039	nan		
+SRR22163047	nan		
+SRR22163048	nan		
+SRR22163053	nan		
+SRR22163055	nan		
+SRR22162927	nan		
+SRR22162933	nan		
+SRR22162936	nan		
+SRR22162945	nan		
+SRR22162946	nan		
+SRR22162949	nan		
+SRR22162954	nan		
+SRR22162969	nan		
+SRR22162971	nan		
+SRR22162972	nan		
+SRR22162974	nan		
+SRR22162988	nan		
+SRR22162990	nan		
+SRR22162996	nan		
+SRR22162998	nan		
+SRR22162999	nan		
+SRR22163004	nan		
+SRR22163008	nan		
+SRR22163017	nan		
+SRR22163026	nan		
+SRR22163027	nan		
+SRR22163028	nan		
+SRR22163036	nan		
+SRR22163037	nan		
+SRR22163040	nan		
+SRR22163041	nan		
+SRR22163058	nan		
+SRR22163061	nan		

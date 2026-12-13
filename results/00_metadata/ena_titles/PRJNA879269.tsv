@@ -1,0 +1,47 @@
+run_accession	sample_accession	sample_alias	sample_title	experiment_title
+SRR21865073	SAMN30802382	Control inoculated 24h replicate 3	CI3-24h	Illumina NovaSeq 6000 sequencing: Control inoculated 24h replicate 3
+SRR21865091	SAMN30802406	Treated inoculated 48h replicate 3	T3-48h	Illumina NovaSeq 6000 sequencing: Treated inoculated 48h replicate 3
+SRR21865105	SAMN30802394	Control 48h replicate 3	C3-48h	Illumina NovaSeq 6000 sequencing: Control 48h replicate 3
+SRR21865107	SAMN30802392	Control 48h replicate 1	C1-48h	Illumina NovaSeq 6000 sequencing: Control 48h replicate 1
+SRR21865111	SAMN30802388	Primed treated inoculated 24h replicate 3	PT3-24h	Illumina NovaSeq 6000 sequencing: Primed treated inoculated 24h replicate 3
+SRR21865071	SAMN30802384	Primed inoculated 24h replicate 2	P2-24h	Illumina NovaSeq 6000 sequencing: Primed inoculated 24h replicate 2
+SRR21865072	SAMN30802383	Primed inoculated 24h replicate 1	P1-24h	Illumina NovaSeq 6000 sequencing: Primed inoculated 24h replicate 1
+SRR21865085	SAMN30802412	Control inoculated 72h replicate 3	CI3-72h	Illumina NovaSeq 6000 sequencing: Control inoculated 72h replicate 3
+SRR21865086	SAMN30802411	Control inoculated 72h replicate 2	CI2-72h	Illumina NovaSeq 6000 sequencing: Control inoculated 72h replicate 2
+SRR21865087	SAMN30802410	Control inoculated 72h replicate 1	CI1-72h	Illumina NovaSeq 6000 sequencing: Control inoculated 72h replicate 1
+SRR21865088	SAMN30802409	Control 72h replicate 4	C4-72h	Illumina NovaSeq 6000 sequencing: Control 72h replicate 4
+SRR21865093	SAMN30802405	Treated inoculated 48h replicate 2	T2-48h	Illumina NovaSeq 6000 sequencing: Treated inoculated 48h replicate 2
+SRR21865099	SAMN30802399	Primed inoculated 48h replicate 2	P2-48h	Illumina NovaSeq 6000 sequencing: Primed inoculated 48h replicate 2
+SRR21865100	SAMN30802398	Primed inoculated 48h replicate 1	P1-48h	Illumina NovaSeq 6000 sequencing: Primed inoculated 48h replicate 1
+SRR21865104	SAMN30802395	Control inoculated 48h replicate 1	CI1-48h	Illumina NovaSeq 6000 sequencing: Control inoculated 48h replicate 1
+SRR21865113	SAMN30802386	Primed treated inoculated 24h replicate 1	PT1-24h	Illumina NovaSeq 6000 sequencing: Primed treated inoculated 24h replicate 1
+SRR21865075	SAMN30802421	Treated inoculated 72h replicate 3	T3-72h	Illumina NovaSeq 6000 sequencing: Treated inoculated 72h replicate 3
+SRR21865079	SAMN30802417	Primed treated inoculated 72h replicate 2	PT2-72h	Illumina NovaSeq 6000 sequencing: Primed treated inoculated 72h replicate 2
+SRR21865080	SAMN30802416	Primed treated inoculated 72h replicate 1	PT1-72h	Illumina NovaSeq 6000 sequencing: Primed treated inoculated 72h replicate 1
+SRR21865082	SAMN30802415	Primed inoculated 72h replicate 3	P3-72h	Illumina NovaSeq 6000 sequencing: Primed inoculated 72h replicate 3
+SRR21865083	SAMN30802414	Primed inoculated 72h replicate 2	P2-72h	Illumina NovaSeq 6000 sequencing: Primed inoculated 72h replicate 2
+SRR21865089	SAMN30802408	Control 72h replicate 3	C3-72h	Illumina NovaSeq 6000 sequencing: Control 72h replicate 3
+SRR21865090	SAMN30802407	Control 72h replicate 2	C2-72h	Illumina NovaSeq 6000 sequencing: Control 72h replicate 2
+SRR21865096	SAMN30802402	Primed treated inoculated 48h replicate 2	PT2-48h	Illumina NovaSeq 6000 sequencing: Primed treated inoculated 48h replicate 2
+SRR21865102	SAMN30802396	Control inoculated 48h replicate 2	CI2-48h	Illumina NovaSeq 6000 sequencing: Control inoculated 48h replicate 2
+SRR21865106	SAMN30802393	Control 48h replicate 2	C2-48h	Illumina NovaSeq 6000 sequencing: Control 48h replicate 2
+SRR21865114	SAMN30802377	Control 24h replicate 2	C2-24h	Illumina NovaSeq 6000 sequencing: Control 24h replicate 2
+SRR21865092	SAMN30802379	Control 24h replicate 4	C4-24h	Illumina NovaSeq 6000 sequencing: Control 24h replicate 4
+SRR21865098	SAMN30802400	Primed inoculated 48h replicate 3	P3-48h	Illumina NovaSeq 6000 sequencing: Primed inoculated 48h replicate 3
+SRR21865101	SAMN30802397	Control inoculated 48h replicate 3	CI3-48h	Illumina NovaSeq 6000 sequencing: Control inoculated 48h replicate 3
+SRR21865103	SAMN30802378	Control 24h replicate 3	C3-24h	Illumina NovaSeq 6000 sequencing: Control 24h replicate 3
+SRR21865108	SAMN30802391	Treated inoculated 24h replicate 3	T3-24h	Illumina NovaSeq 6000 sequencing: Treated inoculated 24h replicate 3
+SRR21865070	SAMN30802385	Primed inoculated 24h replicate 3	P3-24h	Illumina NovaSeq 6000 sequencing: Primed inoculated 24h replicate 3
+SRR21865074	SAMN30802381	Control inoculated 24h replicate 2	CI2-24h	Illumina NovaSeq 6000 sequencing: Control inoculated 24h replicate 2
+SRR21865076	SAMN30802420	Treated inoculated 72h replicate 2	T2-72h	Illumina NovaSeq 6000 sequencing: Treated inoculated 72h replicate 2
+SRR21865077	SAMN30802419	Treated inoculated 72h replicate 1	T1-72h	Illumina NovaSeq 6000 sequencing: Treated inoculated 72h replicate 1
+SRR21865078	SAMN30802418	Primed treated inoculated 72h replicate 3	PT3-72h	Illumina NovaSeq 6000 sequencing: Primed treated inoculated 72h replicate 3
+SRR21865081	SAMN30802380	Control inoculated 24h replicate 1	CI1-24h	Illumina NovaSeq 6000 sequencing: Control inoculated 24h replicate 1
+SRR21865084	SAMN30802413	Primed inoculated 72h replicate 1	P1-72h	Illumina NovaSeq 6000 sequencing: Primed inoculated 72h replicate 1
+SRR21865094	SAMN30802404	Treated inoculated 48h replicate 1	T1-48h	Illumina NovaSeq 6000 sequencing: Treated inoculated 48h replicate 1
+SRR21865095	SAMN30802403	Primed treated inoculated 48h replicate 3	PT3-48h	Illumina NovaSeq 6000 sequencing: Primed treated inoculated 48h replicate 3
+SRR21865097	SAMN30802401	Primed treated inoculated 48h replicate 1	PT1-48h	Illumina NovaSeq 6000 sequencing: Primed treated inoculated 48h replicate 1
+SRR21865109	SAMN30802390	Treated inoculated 24h replicate 2	T2-24h	Illumina NovaSeq 6000 sequencing: Treated inoculated 24h replicate 2
+SRR21865110	SAMN30802389	Treated inoculated 24h replicate 1	T1-24h	Illumina NovaSeq 6000 sequencing: Treated inoculated 24h replicate 1
+SRR21865112	SAMN30802387	Primed treated inoculated 24h replicate 2	PT2-24h	Illumina NovaSeq 6000 sequencing: Primed treated inoculated 24h replicate 2
+SRR21865115	SAMN30802376	Control 24h replicate 1	C1-24h	Illumina NovaSeq 6000 sequencing: Control 24h replicate 1

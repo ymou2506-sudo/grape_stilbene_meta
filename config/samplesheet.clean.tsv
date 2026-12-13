@@ -1,0 +1,468 @@
+study_id	accession	run	sample_name	group	timepoint	genotype	layout	fastq_ftp	tissue	treatment
+S07	GSE182149	SRR15462093	GSM5519230	treatment	24h	ZitianSeedless_S	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR154/093/SRR15462093/SRR15462093_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR154/093/SRR15462093/SRR15462093_2.fastq.gz	leaf	downy_mildew
+S07	GSE182149	SRR15462094	GSM5519231	control	0h	Kober5BB_R	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR154/094/SRR15462094/SRR15462094_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR154/094/SRR15462094/SRR15462094_2.fastq.gz	leaf	downy_mildew
+S07	GSE182149	SRR15462102	GSM5519239	treatment	72h	ZitianSeedless_S	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR154/002/SRR15462102/SRR15462102_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR154/002/SRR15462102/SRR15462102_2.fastq.gz	leaf	downy_mildew
+S07	GSE182149	SRR15462089	GSM5519226	control	0h	ZitianSeedless_S	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR154/089/SRR15462089/SRR15462089_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR154/089/SRR15462089/SRR15462089_2.fastq.gz	leaf	downy_mildew
+S07	GSE182149	SRR15462091	GSM5519228	treatment	24h	ZitianSeedless_S	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR154/091/SRR15462091/SRR15462091_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR154/091/SRR15462091/SRR15462091_2.fastq.gz	leaf	downy_mildew
+S07	GSE182149	SRR15462098	GSM5519235	treatment	24h	Kober5BB_R	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR154/098/SRR15462098/SRR15462098_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR154/098/SRR15462098/SRR15462098_2.fastq.gz	leaf	downy_mildew
+S07	GSE182149	SRR15462088	GSM5519225	control	0h	ZitianSeedless_S	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR154/088/SRR15462088/SRR15462088_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR154/088/SRR15462088/SRR15462088_2.fastq.gz	leaf	downy_mildew
+S07	GSE182149	SRR15462090	GSM5519227	control	0h	ZitianSeedless_S	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR154/090/SRR15462090/SRR15462090_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR154/090/SRR15462090/SRR15462090_2.fastq.gz	leaf	downy_mildew
+S07	GSE182149	SRR15462092	GSM5519229	treatment	24h	ZitianSeedless_S	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR154/092/SRR15462092/SRR15462092_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR154/092/SRR15462092/SRR15462092_2.fastq.gz	leaf	downy_mildew
+S07	GSE182149	SRR15462095	GSM5519232	control	0h	Kober5BB_R	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR154/095/SRR15462095/SRR15462095_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR154/095/SRR15462095/SRR15462095_2.fastq.gz	leaf	downy_mildew
+S07	GSE182149	SRR15462096	GSM5519233	control	0h	Kober5BB_R	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR154/096/SRR15462096/SRR15462096_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR154/096/SRR15462096/SRR15462096_2.fastq.gz	leaf	downy_mildew
+S07	GSE182149	SRR15462097	GSM5519234	treatment	24h	Kober5BB_R	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR154/097/SRR15462097/SRR15462097_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR154/097/SRR15462097/SRR15462097_2.fastq.gz	leaf	downy_mildew
+S07	GSE182149	SRR15462103	GSM5519240	treatment	72h	Kober5BB_R	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR154/003/SRR15462103/SRR15462103_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR154/003/SRR15462103/SRR15462103_2.fastq.gz	leaf	downy_mildew
+S07	GSE182149	SRR15462104	GSM5519241	treatment	72h	Kober5BB_R	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR154/004/SRR15462104/SRR15462104_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR154/004/SRR15462104/SRR15462104_2.fastq.gz	leaf	downy_mildew
+S07	GSE182149	SRR15462105	GSM5519242	treatment	72h	Kober5BB_R	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR154/005/SRR15462105/SRR15462105_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR154/005/SRR15462105/SRR15462105_2.fastq.gz	leaf	downy_mildew
+S07	GSE182149	SRR15462100	GSM5519237	treatment	72h	ZitianSeedless_S	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR154/000/SRR15462100/SRR15462100_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR154/000/SRR15462100/SRR15462100_2.fastq.gz	leaf	downy_mildew
+S07	GSE182149	SRR15462099	GSM5519236	treatment	24h	Kober5BB_R	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR154/099/SRR15462099/SRR15462099_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR154/099/SRR15462099/SRR15462099_2.fastq.gz	leaf	downy_mildew
+S07	GSE182149	SRR15462101	GSM5519238	treatment	72h	ZitianSeedless_S	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR154/001/SRR15462101/SRR15462101_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR154/001/SRR15462101/SRR15462101_2.fastq.gz	leaf	downy_mildew
+S02	PRJNA1295527	SRR34726557	Sample6_infected_5dpi	treatment	5dpi	ThompsonSeedless_snRNA	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR347/057/SRR34726557/SRR34726557_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR347/057/SRR34726557/SRR34726557_2.fastq.gz	leaf	powdery_mildew_E.necator
+S02	PRJNA1295527	SRR34726571	Sample5_control_5dpi	control	5dpi	ThompsonSeedless_snRNA	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR347/071/SRR34726571/SRR34726571_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR347/071/SRR34726571/SRR34726571_2.fastq.gz	leaf	powdery_mildew_E.necator
+S02	PRJNA1295527	SRR34726577	Sample1B_control_1dpi	control	1dpi	ThompsonSeedless_snRNA	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR347/077/SRR34726577/SRR34726577_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR347/077/SRR34726577/SRR34726577_2.fastq.gz	leaf	powdery_mildew_E.necator
+S02	PRJNA1295527	SRR34883869	Sample 3 Control leaf 10dpi	control	10dpi	ThompsonSeedless_snRNA	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/069/SRR34883869/SRR34883869_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/069/SRR34883869/SRR34883869_2.fastq.gz	leaf	powdery_mildew_E.necator
+S02	PRJNA1295527	SRR34883875	Sample 3 Control leaf 1dpi	control	1dpi	ThompsonSeedless_snRNA	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/075/SRR34883875/SRR34883875_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/075/SRR34883875/SRR34883875_2.fastq.gz	leaf	powdery_mildew_E.necator
+S02	PRJNA1295527	SRR34883880	Sample 2 Infected leaf 5dpi	treatment	5dpi	ThompsonSeedless_snRNA	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/080/SRR34883880/SRR34883880_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/080/SRR34883880/SRR34883880_2.fastq.gz	leaf	powdery_mildew_E.necator
+S02	PRJNA1295527	SRR34883884	Sample 2 Control leaf 1dpi	control	1dpi	ThompsonSeedless_snRNA	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/084/SRR34883884/SRR34883884_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/084/SRR34883884/SRR34883884_2.fastq.gz	leaf	powdery_mildew_E.necator
+S02	PRJNA1295527	SRR34726564	Sample2A_infected_1dpi	treatment	1dpi	ThompsonSeedless_snRNA	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR347/064/SRR34726564/SRR34726564_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR347/064/SRR34726564/SRR34726564_2.fastq.gz	leaf	powdery_mildew_E.necator
+S02	PRJNA1295527	SRR34726566	Sample1_infected_1dpi	treatment	1dpi	ThompsonSeedless_snRNA	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR347/066/SRR34726566/SRR34726566_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR347/066/SRR34726566/SRR34726566_2.fastq.gz	leaf	powdery_mildew_E.necator
+S02	PRJNA1295527	SRR34726567	Sample2_infected_1dpi	treatment	1dpi	ThompsonSeedless_snRNA	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR347/067/SRR34726567/SRR34726567_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR347/067/SRR34726567/SRR34726567_2.fastq.gz	leaf	powdery_mildew_E.necator
+S02	PRJNA1295527	SRR34726576	Sample3_control_1dpi	control	1dpi	ThompsonSeedless_snRNA	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR347/076/SRR34726576/SRR34726576_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR347/076/SRR34726576/SRR34726576_2.fastq.gz	leaf	powdery_mildew_E.necator
+S02	PRJNA1295527	SRR34883871	Sample 1 Control leaf 10dpi	control	10dpi	ThompsonSeedless_snRNA	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/071/SRR34883871/SRR34883871_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/071/SRR34883871/SRR34883871_2.fastq.gz	leaf	powdery_mildew_E.necator
+S02	PRJNA1295527	SRR34883874	Sample 1 Control leaf 5dpi	control	5dpi	ThompsonSeedless_snRNA	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/074/SRR34883874/SRR34883874_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/074/SRR34883874/SRR34883874_2.fastq.gz	leaf	powdery_mildew_E.necator
+S02	PRJNA1295527	SRR34883877	Sample 2 Infected leaf 10dpi	treatment	10dpi	ThompsonSeedless_snRNA	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/077/SRR34883877/SRR34883877_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/077/SRR34883877/SRR34883877_2.fastq.gz	leaf	powdery_mildew_E.necator
+S02	PRJNA1295527	SRR34726565	Sample1_infected_1dpi	treatment	1dpi	ThompsonSeedless_snRNA	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR347/065/SRR34726565/SRR34726565_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR347/065/SRR34726565/SRR34726565_2.fastq.gz	leaf	powdery_mildew_E.necator
+S02	PRJNA1295527	SRR34726568	Sample2_infected_1dpi	treatment	1dpi	ThompsonSeedless_snRNA	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR347/068/SRR34726568/SRR34726568_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR347/068/SRR34726568/SRR34726568_2.fastq.gz	leaf	powdery_mildew_E.necator
+S02	PRJNA1295527	SRR34726569	Sample3B_infected_5dpi	treatment	5dpi	ThompsonSeedless_snRNA	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR347/069/SRR34726569/SRR34726569_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR347/069/SRR34726569/SRR34726569_2.fastq.gz	leaf	powdery_mildew_E.necator
+S02	PRJNA1295527	SRR34726570	Sample9_control_5dpi	control	5dpi	ThompsonSeedless_snRNA	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR347/070/SRR34726570/SRR34726570_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR347/070/SRR34726570/SRR34726570_2.fastq.gz	leaf	powdery_mildew_E.necator
+S02	PRJNA1295527	SRR34726573	Sample4_control_5dpi	control	5dpi	ThompsonSeedless_snRNA	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR347/073/SRR34726573/SRR34726573_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR347/073/SRR34726573/SRR34726573_2.fastq.gz	leaf	powdery_mildew_E.necator
+S02	PRJNA1295527	SRR34726574	Sample4_control_5dpi	control	5dpi	ThompsonSeedless_snRNA	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR347/074/SRR34726574/SRR34726574_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR347/074/SRR34726574/SRR34726574_2.fastq.gz	leaf	powdery_mildew_E.necator
+S02	PRJNA1295527	SRR34883868	Sample 1 Infected leaf 1dpi	treatment	1dpi	ThompsonSeedless_snRNA	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/068/SRR34883868/SRR34883868_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/068/SRR34883868/SRR34883868_2.fastq.gz	leaf	powdery_mildew_E.necator
+S02	PRJNA1295527	SRR34883872	Sample 3 Control leaf 5dpi	control	5dpi	ThompsonSeedless_snRNA	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/072/SRR34883872/SRR34883872_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/072/SRR34883872/SRR34883872_2.fastq.gz	leaf	powdery_mildew_E.necator
+S02	PRJNA1295527	SRR34883878	Sample 1 Infected leaf 10dpi	treatment	10dpi	ThompsonSeedless_snRNA	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/078/SRR34883878/SRR34883878_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/078/SRR34883878/SRR34883878_2.fastq.gz	leaf	powdery_mildew_E.necator
+S02	PRJNA1295527	SRR34883882	Sample 3 Infected leaf 1dpi	treatment	1dpi	ThompsonSeedless_snRNA	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/082/SRR34883882/SRR34883882_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/082/SRR34883882/SRR34883882_2.fastq.gz	leaf	powdery_mildew_E.necator
+S02	PRJNA1295527	SRR34883883	Sample 2 Infected leaf 1dpi	treatment	1dpi	ThompsonSeedless_snRNA	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/083/SRR34883883/SRR34883883_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/083/SRR34883883/SRR34883883_2.fastq.gz	leaf	powdery_mildew_E.necator
+S02	PRJNA1295527	SRR34883885	Sample 1 Control leaf 1dpi	control	1dpi	ThompsonSeedless_snRNA	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/085/SRR34883885/SRR34883885_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/085/SRR34883885/SRR34883885_2.fastq.gz	leaf	powdery_mildew_E.necator
+S02	PRJNA1295527	SRR34726558	Sample6_infected_5dpi	treatment	5dpi	ThompsonSeedless_snRNA	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR347/058/SRR34726558/SRR34726558_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR347/058/SRR34726558/SRR34726558_2.fastq.gz	leaf	powdery_mildew_E.necator
+S02	PRJNA1295527	SRR34726560	Sample3_control_1dpi	control	1dpi	ThompsonSeedless_snRNA	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR347/060/SRR34726560/SRR34726560_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR347/060/SRR34726560/SRR34726560_2.fastq.gz	leaf	powdery_mildew_E.necator
+S02	PRJNA1295527	SRR34726562	Sample7_control_1dpi	control	1dpi	ThompsonSeedless_snRNA	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR347/062/SRR34726562/SRR34726562_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR347/062/SRR34726562/SRR34726562_2.fastq.gz	leaf	powdery_mildew_E.necator
+S02	PRJNA1295527	SRR34726572	Sample5_control_5dpi	control	5dpi	ThompsonSeedless_snRNA	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR347/072/SRR34726572/SRR34726572_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR347/072/SRR34726572/SRR34726572_2.fastq.gz	leaf	powdery_mildew_E.necator
+S02	PRJNA1295527	SRR34883870	Sample 2 Control leaf 10dpi	control	10dpi	ThompsonSeedless_snRNA	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/070/SRR34883870/SRR34883870_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/070/SRR34883870/SRR34883870_2.fastq.gz	leaf	powdery_mildew_E.necator
+S02	PRJNA1295527	SRR34883881	Sample 1 Infected leaf 5dpi	treatment	5dpi	ThompsonSeedless_snRNA	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/081/SRR34883881/SRR34883881_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/081/SRR34883881/SRR34883881_2.fastq.gz	leaf	powdery_mildew_E.necator
+S02	PRJNA1295527	SRR34726559	Sample10_infected_5dpi	treatment	5dpi	ThompsonSeedless_snRNA	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR347/059/SRR34726559/SRR34726559_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR347/059/SRR34726559/SRR34726559_2.fastq.gz	leaf	powdery_mildew_E.necator
+S02	PRJNA1295527	SRR34726575	Sample8_infected_1dpi	treatment	1dpi	ThompsonSeedless_snRNA	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR347/075/SRR34726575/SRR34726575_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR347/075/SRR34726575/SRR34726575_2.fastq.gz	leaf	powdery_mildew_E.necator
+S02	PRJNA1295527	SRR34883873	Sample 2 Control leaf 5dpi	control	5dpi	ThompsonSeedless_snRNA	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/073/SRR34883873/SRR34883873_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/073/SRR34883873/SRR34883873_2.fastq.gz	leaf	powdery_mildew_E.necator
+S02	PRJNA1295527	SRR34883876	Sample 3 Infected leaf 10dpi	treatment	10dpi	ThompsonSeedless_snRNA	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/076/SRR34883876/SRR34883876_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/076/SRR34883876/SRR34883876_2.fastq.gz	leaf	powdery_mildew_E.necator
+S02	PRJNA1295527	SRR34883879	Sample 3 Infected leaf 5dpi	treatment	5dpi	ThompsonSeedless_snRNA	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/079/SRR34883879/SRR34883879_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/079/SRR34883879/SRR34883879_2.fastq.gz	leaf	powdery_mildew_E.necator
+S10	PRJNA1398830	SRR36864324	Grapevine leaf transcriptome	treatment	1dpi	Moldova	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR368/024/SRR36864324/SRR36864324_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR368/024/SRR36864324/SRR36864324_2.fastq.gz	leaf	downy_mildew
+S10	PRJNA1398830	SRR36864315	Grapevine leaf transcriptome	treatment	5dpi	RedGlobe	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR368/015/SRR36864315/SRR36864315_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR368/015/SRR36864315/SRR36864315_2.fastq.gz	leaf	downy_mildew
+S10	PRJNA1398830	SRR36864316	Grapevine leaf transcriptome	treatment	5dpi	RedGlobe	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR368/016/SRR36864316/SRR36864316_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR368/016/SRR36864316/SRR36864316_2.fastq.gz	leaf	downy_mildew
+S10	PRJNA1398830	SRR36864318	Grapevine leaf transcriptome	treatment	1dpi	RedGlobe	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR368/018/SRR36864318/SRR36864318_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR368/018/SRR36864318/SRR36864318_2.fastq.gz	leaf	downy_mildew
+S10	PRJNA1398830	SRR36864321	Grapevine leaf transcriptome	treatment	5dpi	Moldova	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR368/021/SRR36864321/SRR36864321_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR368/021/SRR36864321/SRR36864321_2.fastq.gz	leaf	downy_mildew
+S10	PRJNA1398830	SRR36864330	Grapevine leaf transcriptome	control	0h	RedGlobe	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR368/030/SRR36864330/SRR36864330_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR368/030/SRR36864330/SRR36864330_2.fastq.gz	leaf	downy_mildew
+S10	PRJNA1398830	SRR36864314	Grapevine leaf transcriptome	treatment	5dpi	RedGlobe	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR368/014/SRR36864314/SRR36864314_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR368/014/SRR36864314/SRR36864314_2.fastq.gz	leaf	downy_mildew
+S10	PRJNA1398830	SRR36864317	Grapevine leaf transcriptome	treatment	1dpi	RedGlobe	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR368/017/SRR36864317/SRR36864317_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR368/017/SRR36864317/SRR36864317_2.fastq.gz	leaf	downy_mildew
+S10	PRJNA1398830	SRR36864322	Grapevine leaf transcriptome	treatment	5dpi	Moldova	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR368/022/SRR36864322/SRR36864322_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR368/022/SRR36864322/SRR36864322_2.fastq.gz	leaf	downy_mildew
+S10	PRJNA1398830	SRR36864326	Grapevine leaf transcriptome	treatment	1dpi	Moldova	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR368/026/SRR36864326/SRR36864326_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR368/026/SRR36864326/SRR36864326_2.fastq.gz	leaf	downy_mildew
+S10	PRJNA1398830	SRR36864313	Grapevine leaf transcriptome	control	0h	Moldova	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR368/013/SRR36864313/SRR36864313_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR368/013/SRR36864313/SRR36864313_2.fastq.gz	leaf	downy_mildew
+S10	PRJNA1398830	SRR36864320	Grapevine leaf transcriptome	control	0h	RedGlobe	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR368/020/SRR36864320/SRR36864320_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR368/020/SRR36864320/SRR36864320_2.fastq.gz	leaf	downy_mildew
+S10	PRJNA1398830	SRR36864328	Grapevine leaf transcriptome	control	0h	Moldova	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR368/028/SRR36864328/SRR36864328_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR368/028/SRR36864328/SRR36864328_2.fastq.gz	leaf	downy_mildew
+S10	PRJNA1398830	SRR36864319	Grapevine leaf transcriptome	treatment	1dpi	RedGlobe	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR368/019/SRR36864319/SRR36864319_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR368/019/SRR36864319/SRR36864319_2.fastq.gz	leaf	downy_mildew
+S10	PRJNA1398830	SRR36864323	Grapevine leaf transcriptome	treatment	5dpi	Moldova	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR368/023/SRR36864323/SRR36864323_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR368/023/SRR36864323/SRR36864323_2.fastq.gz	leaf	downy_mildew
+S10	PRJNA1398830	SRR36864325	Grapevine leaf transcriptome	treatment	1dpi	Moldova	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR368/025/SRR36864325/SRR36864325_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR368/025/SRR36864325/SRR36864325_2.fastq.gz	leaf	downy_mildew
+S10	PRJNA1398830	SRR36864327	Grapevine leaf transcriptome	control	0h	Moldova	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR368/027/SRR36864327/SRR36864327_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR368/027/SRR36864327/SRR36864327_2.fastq.gz	leaf	downy_mildew
+S10	PRJNA1398830	SRR36864329	Grapevine leaf transcriptome	control	0h	RedGlobe	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR368/029/SRR36864329/SRR36864329_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR368/029/SRR36864329/SRR36864329_2.fastq.gz	leaf	downy_mildew
+S05	PRJNA279229	SRR1926217	GSM1641582	treatment	1dpi	O34-16	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/007/SRR1926217/SRR1926217.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926227	GSM1641592	treatment	1dpi	Carignane	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/007/SRR1926227/SRR1926227.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926232	GSM1641597	treatment	5dpi	Carignane	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/002/SRR1926232/SRR1926232.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926242	GSM1641607	treatment	5dpi	Husseine	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/002/SRR1926242/SRR1926242.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926244	GSM1641609	treatment	5dpi	Husseine	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/004/SRR1926244/SRR1926244.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926248	GSM1641613	control	5dpi	Husseine	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/008/SRR1926248/SRR1926248.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926257	GSM1641622	control	1dpi	Karadzhandal	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/007/SRR1926257/SRR1926257.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926261	GSM1641626	control	1dpi	Karadzhandal	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/001/SRR1926261/SRR1926261.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926266	GSM1641631	treatment	5dpi	Khalchili	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/006/SRR1926266/SRR1926266.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926267	GSM1641632	treatment	1dpi	Khalchili	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/007/SRR1926267/SRR1926267.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926278	GSM1641643	treatment	5dpi	Late Vavilov	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/008/SRR1926278/SRR1926278.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926279	GSM1641644	treatment	1dpi	Late Vavilov	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/009/SRR1926279/SRR1926279.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926289	GSM1641654	treatment	5dpi	Sochal	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/009/SRR1926289/SRR1926289.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926291	GSM1641656	treatment	1dpi	Sochal	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/001/SRR1926291/SRR1926291.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926293	GSM1641658	control	1dpi	Sochal	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/003/SRR1926293/SRR1926293.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926294	GSM1641659	control	5dpi	Sochal	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/004/SRR1926294/SRR1926294.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926298	GSM1641663	control	1dpi	Sochal	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/008/SRR1926298/SRR1926298.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926300	GSM1641665	treatment	5dpi	DVIT3351.27	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/000/SRR1926300/SRR1926300.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926215	GSM1641580	treatment	1dpi	O34-16	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/005/SRR1926215/SRR1926215.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926218	GSM1641583	treatment	5dpi	O34-16	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/008/SRR1926218/SRR1926218.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926225	GSM1641590	control	1dpi	O34-16	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/005/SRR1926225/SRR1926225.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926226	GSM1641591	control	5dpi	O34-16	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/006/SRR1926226/SRR1926226.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926231	GSM1641596	treatment	1dpi	Carignane	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/001/SRR1926231/SRR1926231.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926237	GSM1641602	control	1dpi	Carignane	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/007/SRR1926237/SRR1926237.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926238	GSM1641603	control	5dpi	Carignane	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/008/SRR1926238/SRR1926238.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926252	GSM1641617	treatment	5dpi	Karadzhandal	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/002/SRR1926252/SRR1926252.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926259	GSM1641624	control	1dpi	Karadzhandal	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/009/SRR1926259/SRR1926259.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926264	GSM1641629	treatment	5dpi	Khalchili	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/004/SRR1926264/SRR1926264.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926268	GSM1641633	treatment	5dpi	Khalchili	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/008/SRR1926268/SRR1926268.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926270	GSM1641635	control	5dpi	Khalchili	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/000/SRR1926270/SRR1926270.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926273	GSM1641638	control	1dpi	Khalchili	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/003/SRR1926273/SRR1926273.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926276	GSM1641641	treatment	5dpi	Late Vavilov	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/006/SRR1926276/SRR1926276.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926281	GSM1641646	control	1dpi	Late Vavilov	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/001/SRR1926281/SRR1926281.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926283	GSM1641648	control	1dpi	Late Vavilov	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/003/SRR1926283/SRR1926283.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926296	GSM1641661	control	1dpi	Sochal	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/006/SRR1926296/SRR1926296.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926299	GSM1641664	treatment	1dpi	DVIT3351.27	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/009/SRR1926299/SRR1926299.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926307	GSM1641672	control	1dpi	DVIT3351.27	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/007/SRR1926307/SRR1926307.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926220	GSM1641585	treatment	5dpi	O34-16	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/000/SRR1926220/SRR1926220.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926223	GSM1641588	control	1dpi	O34-16	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/003/SRR1926223/SRR1926223.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926230	GSM1641595	treatment	5dpi	Carignane	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/000/SRR1926230/SRR1926230.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926234	GSM1641599	control	5dpi	Carignane	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/004/SRR1926234/SRR1926234.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926236	GSM1641601	control	5dpi	Carignane	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/006/SRR1926236/SRR1926236.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926240	GSM1641605	treatment	5dpi	Husseine	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/000/SRR1926240/SRR1926240.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926241	GSM1641606	treatment	1dpi	Husseine	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/001/SRR1926241/SRR1926241.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926247	GSM1641612	control	1dpi	Husseine	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/007/SRR1926247/SRR1926247.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926254	GSM1641619	treatment	5dpi	Karadzhandal	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/004/SRR1926254/SRR1926254.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926258	GSM1641623	control	5dpi	Karadzhandal	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/008/SRR1926258/SRR1926258.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926260	GSM1641625	control	5dpi	Karadzhandal	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/000/SRR1926260/SRR1926260.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926262	GSM1641627	control	5dpi	Karadzhandal	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/002/SRR1926262/SRR1926262.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926272	GSM1641637	control	5dpi	Khalchili	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/002/SRR1926272/SRR1926272.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926287	GSM1641652	treatment	1dpi	Sochal	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/007/SRR1926287/SRR1926287.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926292	GSM1641657	treatment	1dpi	Sochal	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/002/SRR1926292/SRR1926292.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926308	GSM1641673	control	5dpi	DVIT3351.27	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/008/SRR1926308/SRR1926308.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926309	GSM1641674	control	1dpi	DVIT3351.27	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/009/SRR1926309/SRR1926309.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926310	GSM1641675	control	5dpi	DVIT3351.27	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/000/SRR1926310/SRR1926310.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926216	GSM1641581	treatment	5dpi	O34-16	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/006/SRR1926216/SRR1926216.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926221	GSM1641586	control	1dpi	O34-16	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/001/SRR1926221/SRR1926221.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926224	GSM1641589	control	5dpi	O34-16	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/004/SRR1926224/SRR1926224.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926235	GSM1641600	control	1dpi	Carignane	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/005/SRR1926235/SRR1926235.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926239	GSM1641604	treatment	1dpi	Husseine	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/009/SRR1926239/SRR1926239.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926243	GSM1641608	treatment	1dpi	Husseine	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/003/SRR1926243/SRR1926243.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926249	GSM1641614	control	1dpi	Husseine	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/009/SRR1926249/SRR1926249.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926250	GSM1641615	control	5dpi	Husseine	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/000/SRR1926250/SRR1926250.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926251	GSM1641616	treatment	1dpi	Karadzhandal	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/001/SRR1926251/SRR1926251.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926253	GSM1641618	treatment	1dpi	Karadzhandal	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/003/SRR1926253/SRR1926253.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926255	GSM1641620	treatment	1dpi	Karadzhandal	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/005/SRR1926255/SRR1926255.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926256	GSM1641621	treatment	5dpi	Karadzhandal	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/006/SRR1926256/SRR1926256.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926263	GSM1641628	treatment	1dpi	Khalchili	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/003/SRR1926263/SRR1926263.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926265	GSM1641630	treatment	1dpi	Khalchili	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/005/SRR1926265/SRR1926265.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926280	GSM1641645	treatment	5dpi	Late Vavilov	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/000/SRR1926280/SRR1926280.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926286	GSM1641651	control	5dpi	Late Vavilov	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/006/SRR1926286/SRR1926286.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926297	GSM1641662	control	5dpi	Sochal	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/007/SRR1926297/SRR1926297.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926302	GSM1641667	treatment	5dpi	DVIT3351.27	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/002/SRR1926302/SRR1926302.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926303	GSM1641668	treatment	1dpi	DVIT3351.27	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/003/SRR1926303/SRR1926303.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926304	GSM1641669	treatment	5dpi	DVIT3351.27	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/004/SRR1926304/SRR1926304.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926305	GSM1641670	control	1dpi	DVIT3351.27	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/005/SRR1926305/SRR1926305.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926219	GSM1641584	treatment	1dpi	O34-16	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/009/SRR1926219/SRR1926219.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926222	GSM1641587	control	5dpi	O34-16	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/002/SRR1926222/SRR1926222.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926228	GSM1641593	treatment	5dpi	Carignane	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/008/SRR1926228/SRR1926228.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926229	GSM1641594	treatment	1dpi	Carignane	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/009/SRR1926229/SRR1926229.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926233	GSM1641598	control	1dpi	Carignane	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/003/SRR1926233/SRR1926233.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926245	GSM1641610	control	1dpi	Husseine	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/005/SRR1926245/SRR1926245.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926246	GSM1641611	control	5dpi	Husseine	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/006/SRR1926246/SRR1926246.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926269	GSM1641634	control	1dpi	Khalchili	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/009/SRR1926269/SRR1926269.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926271	GSM1641636	control	1dpi	Khalchili	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/001/SRR1926271/SRR1926271.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926274	GSM1641639	control	5dpi	Khalchili	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/004/SRR1926274/SRR1926274.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926275	GSM1641640	treatment	1dpi	Late Vavilov	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/005/SRR1926275/SRR1926275.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926277	GSM1641642	treatment	1dpi	Late Vavilov	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/007/SRR1926277/SRR1926277.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926282	GSM1641647	control	5dpi	Late Vavilov	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/002/SRR1926282/SRR1926282.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926284	GSM1641649	control	5dpi	Late Vavilov	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/004/SRR1926284/SRR1926284.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926285	GSM1641650	control	1dpi	Late Vavilov	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/005/SRR1926285/SRR1926285.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926288	GSM1641653	treatment	5dpi	Sochal	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/008/SRR1926288/SRR1926288.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926290	GSM1641655	treatment	5dpi	Sochal	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/000/SRR1926290/SRR1926290.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926295	GSM1641660	control	5dpi	Sochal	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/005/SRR1926295/SRR1926295.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926301	GSM1641666	treatment	1dpi	DVIT3351.27	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/001/SRR1926301/SRR1926301.fastq.gz	leaf	powdery_mildew
+S05	PRJNA279229	SRR1926306	GSM1641671	control	5dpi	DVIT3351.27	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR192/006/SRR1926306/SRR1926306.fastq.gz	leaf	powdery_mildew
+S13	PRJNA402079	SRR6026703	rep1_Chardonnay_control	control	control	Chardonnay	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/003/SRR6026703/SRR6026703.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026713	rep2_TocaiFruliano_acclimation_freeze	treatment	acclimation	TocaiFruliano	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/003/SRR6026713/SRR6026713.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026718	rep1_Riesling_freeze	treatment	freeze	Riesling	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/008/SRR6026718/SRR6026718.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026728	rep3_Sangiovese_acclimation	treatment	acclimation	Sangiovese	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/008/SRR6026728/SRR6026728.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026734	rep2_Sangiovese_acclimation_freeze	treatment	acclimation	Sangiovese	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/004/SRR6026734/SRR6026734.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026743	rep2_Chardonnay_acclimation_freeze	treatment	acclimation	Chardonnay	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/003/SRR6026743/SRR6026743.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026745	rep2_Riesling_acclimation_freeze	treatment	acclimation	Riesling	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/005/SRR6026745/SRR6026745.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026746	rep3_CabernetFranc_acclimation	treatment	acclimation	CabernetFranc	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/006/SRR6026746/SRR6026746.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026748	rep3_CabernetFranc_freeze	treatment	freeze	CabernetFranc	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/008/SRR6026748/SRR6026748.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026752	rep3_Chardonnay_freeze	treatment	freeze	Chardonnay	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/002/SRR6026752/SRR6026752.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026754	rep3_Riesling_acclimation	treatment	acclimation	Riesling	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/004/SRR6026754/SRR6026754.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026698	rep1_CabernetFranc_acclimation	treatment	acclimation	CabernetFranc	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/008/SRR6026698/SRR6026698.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026700	rep1_CabernetFranc_freeze	treatment	freeze	CabernetFranc	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/000/SRR6026700/SRR6026700.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026709	rep1_TocaiFruliano_control	control	control	TocaiFruliano	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/009/SRR6026709/SRR6026709.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026710	rep1_TocaiFruliano_freeze	treatment	freeze	TocaiFruliano	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/000/SRR6026710/SRR6026710.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026712	rep2_Sangiovese_freeze	treatment	freeze	Sangiovese	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/002/SRR6026712/SRR6026712.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026715	rep1_Sangiovese_acclimation_freeze	treatment	acclimation	Sangiovese	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/005/SRR6026715/SRR6026715.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026724	rep3_TocaiFruliano_acclimation	treatment	acclimation	TocaiFruliano	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/004/SRR6026724/SRR6026724.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026729	rep3_Riesling_control	control	control	Riesling	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/009/SRR6026729/SRR6026729.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026731	rep3_Chardonnay_acclimation	treatment	acclimation	Chardonnay	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/001/SRR6026731/SRR6026731.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026740	rep2_Chardonnay_freeze	treatment	freeze	Chardonnay	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/000/SRR6026740/SRR6026740.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026742	rep2_Chardonnay_acclimation	treatment	acclimation	Chardonnay	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/002/SRR6026742/SRR6026742.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026747	rep3_CabernetFranc_acclimation_freeze	treatment	acclimation	CabernetFranc	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/007/SRR6026747/SRR6026747.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026705	rep1_Riesling_acclimation_freeze	treatment	acclimation	Riesling	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/005/SRR6026705/SRR6026705.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026707	rep2_Riesling_control	control	control	Riesling	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/007/SRR6026707/SRR6026707.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026716	rep1_Sangiovese_acclimation	treatment	acclimation	Sangiovese	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/006/SRR6026716/SRR6026716.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026717	rep1_Riesling_control	control	control	Riesling	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/007/SRR6026717/SRR6026717.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026723	rep3_TocaiFruliano_acclimation_freeze	treatment	acclimation	TocaiFruliano	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/003/SRR6026723/SRR6026723.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026727	rep3_Sangiovese_acclimation_freeze	treatment	acclimation	Sangiovese	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/007/SRR6026727/SRR6026727.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026730	rep3_Riesling_freeze	treatment	freeze	Riesling	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/000/SRR6026730/SRR6026730.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026744	rep2_Riesling_acclimation	treatment	acclimation	Riesling	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/004/SRR6026744/SRR6026744.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026749	rep3_CabernetFranc_control	control	control	CabernetFranc	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/009/SRR6026749/SRR6026749.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026750	rep2_TocaiFruliano_control	control	control	TocaiFruliano	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/000/SRR6026750/SRR6026750.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026756	rep2_TocaiFruliano_freeze	treatment	freeze	TocaiFruliano	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/006/SRR6026756/SRR6026756.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026697	rep1_CabernetFranc_acclimation_freeze	treatment	acclimation	CabernetFranc	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/007/SRR6026697/SRR6026697.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026704	rep1_Chardonnay_freeze	treatment	freeze	Chardonnay	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/004/SRR6026704/SRR6026704.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026714	rep2_TocaiFruliano_acclimation	treatment	acclimation	TocaiFruliano	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/004/SRR6026714/SRR6026714.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026720	rep1_TocaiFruliano_acclimation	treatment	acclimation	TocaiFruliano	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/000/SRR6026720/SRR6026720.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026722	rep1_Sangiovese_freeze	treatment	freeze	Sangiovese	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/002/SRR6026722/SRR6026722.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026732	rep3_TocaiFruliano_control	control	control	TocaiFruliano	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/002/SRR6026732/SRR6026732.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026737	rep2_CabernetFranc_control	control	control	CabernetFranc	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/007/SRR6026737/SRR6026737.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026739	rep2_CabernetFranc_acclimation_freeze	treatment	acclimation	CabernetFranc	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/009/SRR6026739/SRR6026739.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026741	rep2_Chardonnay_control	control	control	Chardonnay	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/001/SRR6026741/SRR6026741.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026751	rep3_Chardonnay_acclimation_freeze	treatment	acclimation	Chardonnay	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/001/SRR6026751/SRR6026751.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026699	rep1_CabernetFranc_control	control	control	CabernetFranc	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/009/SRR6026699/SRR6026699.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026701	rep1_Chardonnay_acclimation_freeze	treatment	acclimation	Chardonnay	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/001/SRR6026701/SRR6026701.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026702	rep1_Chardonnay_acclimation	treatment	acclimation	Chardonnay	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/002/SRR6026702/SRR6026702.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026706	rep1_Riesling_acclimation	treatment	acclimation	Riesling	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/006/SRR6026706/SRR6026706.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026708	rep2_Riesling_freeze	treatment	freeze	Riesling	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/008/SRR6026708/SRR6026708.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026711	rep2_Sangiovese_control	control	control	Sangiovese	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/001/SRR6026711/SRR6026711.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026719	rep1_TocaiFruliano_acclimation_freeze	treatment	acclimation	TocaiFruliano	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/009/SRR6026719/SRR6026719.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026721	rep1_Sangiovese_control	control	control	Sangiovese	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/001/SRR6026721/SRR6026721.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026725	rep3_Sangiovese_control	control	control	Sangiovese	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/005/SRR6026725/SRR6026725.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026726	rep3_Sangiovese_freeze	treatment	freeze	Sangiovese	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/006/SRR6026726/SRR6026726.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026733	rep3_TocaiFruliano_freeze	treatment	freeze	TocaiFruliano	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/003/SRR6026733/SRR6026733.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026735	rep2_Sangiovese_acclimation	treatment	acclimation	Sangiovese	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/005/SRR6026735/SRR6026735.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026736	rep2_CabernetFranc_freeze	treatment	freeze	CabernetFranc	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/006/SRR6026736/SRR6026736.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026738	rep2_CabernetFranc_acclimation	treatment	acclimation	CabernetFranc	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/008/SRR6026738/SRR6026738.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026753	rep3_Chardonnay_control	control	control	Chardonnay	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/003/SRR6026753/SRR6026753.fastq.gz	shoot/tissue	cold
+S13	PRJNA402079	SRR6026755	rep3_Riesling_acclimation_freeze	treatment	acclimation	Riesling	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR602/005/SRR6026755/SRR6026755.fastq.gz	shoot/tissue	cold
+S16	PRJNA607103	SRR11103283	S_C_24h	control	24h	Shang-24_resistant	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR111/083/SRR11103283/SRR11103283.fastq.gz	leaf	powdery_mildew
+S16	PRJNA607103	SRR11103286	S_T_96h	treatment	96h	Shang-24_resistant	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR111/086/SRR11103286/SRR11103286.fastq.gz	leaf	powdery_mildew
+S16	PRJNA607103	SRR11103290	S_T_24h	treatment	24h	Shang-24_resistant	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR111/090/SRR11103290/SRR11103290.fastq.gz	leaf	powdery_mildew
+S16	PRJNA607103	SRR11103284	S_C_24h	control	24h	Shang-24_resistant	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR111/084/SRR11103284/SRR11103284.fastq.gz	leaf	powdery_mildew
+S16	PRJNA607103	SRR11103287	S_T_96h	treatment	96h	Shang-24_resistant	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR111/087/SRR11103287/SRR11103287.fastq.gz	leaf	powdery_mildew
+S16	PRJNA607103	SRR11103292	S_T_6h	treatment	6h	Shang-24_resistant	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR111/092/SRR11103292/SRR11103292.fastq.gz	leaf	powdery_mildew
+S16	PRJNA607103	SRR11103295	S_C_6h	control	6h	Shang-24_resistant	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR111/095/SRR11103295/SRR11103295.fastq.gz	leaf	powdery_mildew
+S16	PRJNA607103	SRR11103278	S_T_6h	treatment	6h	Shang-24_resistant	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR111/078/SRR11103278/SRR11103278.fastq.gz	leaf	powdery_mildew
+S16	PRJNA607103	SRR11103279	S_C_96h	control	96h	Shang-24_resistant	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR111/079/SRR11103279/SRR11103279.fastq.gz	leaf	powdery_mildew
+S16	PRJNA607103	SRR11103280	S_C_96h	control	96h	Shang-24_resistant	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR111/080/SRR11103280/SRR11103280.fastq.gz	leaf	powdery_mildew
+S16	PRJNA607103	SRR11103281	S_C_96h	control	96h	Shang-24_resistant	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR111/081/SRR11103281/SRR11103281.fastq.gz	leaf	powdery_mildew
+S16	PRJNA607103	SRR11103288	S_T_96h	treatment	96h	Shang-24_resistant	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR111/088/SRR11103288/SRR11103288.fastq.gz	leaf	powdery_mildew
+S16	PRJNA607103	SRR11103289	S_T_24h	treatment	24h	Shang-24_resistant	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR111/089/SRR11103289/SRR11103289.fastq.gz	leaf	powdery_mildew
+S16	PRJNA607103	SRR11103293	S_T_6h	treatment	6h	Shang-24_resistant	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR111/093/SRR11103293/SRR11103293.fastq.gz	leaf	powdery_mildew
+S16	PRJNA607103	SRR11103294	S_C_6h	control	6h	Shang-24_resistant	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR111/094/SRR11103294/SRR11103294.fastq.gz	leaf	powdery_mildew
+S16	PRJNA607103	SRR11103285	S_C_6h	control	6h	Shang-24_resistant	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR111/085/SRR11103285/SRR11103285.fastq.gz	leaf	powdery_mildew
+S16	PRJNA607103	SRR11103282	S_C_24h	control	24h	Shang-24_resistant	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR111/082/SRR11103282/SRR11103282.fastq.gz	leaf	powdery_mildew
+S16	PRJNA607103	SRR11103291	S_T_24h	treatment	24h	Shang-24_resistant	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR111/091/SRR11103291/SRR11103291.fastq.gz	leaf	powdery_mildew
+S17	PRJNA607105	SRR11101997	H_C_96h	control	96h	Hunan-1_susceptible	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR111/097/SRR11101997/SRR11101997.fastq.gz	leaf	powdery_mildew
+S17	PRJNA607105	SRR11101999	H_C_96h	control	96h	Hunan-1_susceptible	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR111/099/SRR11101999/SRR11101999.fastq.gz	leaf	powdery_mildew
+S17	PRJNA607105	SRR11102006	H_T_96h	treatment	96h	Hunan-1_susceptible	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR111/006/SRR11102006/SRR11102006.fastq.gz	leaf	powdery_mildew
+S17	PRJNA607105	SRR11102010	H_T_6h	treatment	6h	Hunan-1_susceptible	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR111/010/SRR11102010/SRR11102010.fastq.gz	leaf	powdery_mildew
+S17	PRJNA607105	SRR11101996	H_T_6h	treatment	6h	Hunan-1_susceptible	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR111/096/SRR11101996/SRR11101996.fastq.gz	leaf	powdery_mildew
+S17	PRJNA607105	SRR11102009	H_T_24h	treatment	24h	Hunan-1_susceptible	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR111/009/SRR11102009/SRR11102009.fastq.gz	leaf	powdery_mildew
+S17	PRJNA607105	SRR11102003	H_C_6h	control	6h	Hunan-1_susceptible	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR111/003/SRR11102003/SRR11102003.fastq.gz	leaf	powdery_mildew
+S17	PRJNA607105	SRR11102004	H_T_96h	treatment	96h	Hunan-1_susceptible	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR111/004/SRR11102004/SRR11102004.fastq.gz	leaf	powdery_mildew
+S17	PRJNA607105	SRR11102011	H_T_6h	treatment	6h	Hunan-1_susceptible	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR111/011/SRR11102011/SRR11102011.fastq.gz	leaf	powdery_mildew
+S17	PRJNA607105	SRR11102013	H_C_6h	control	6h	Hunan-1_susceptible	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR111/013/SRR11102013/SRR11102013.fastq.gz	leaf	powdery_mildew
+S17	PRJNA607105	SRR11102000	H_C_24h	control	24h	Hunan-1_susceptible	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR111/000/SRR11102000/SRR11102000.fastq.gz	leaf	powdery_mildew
+S17	PRJNA607105	SRR11102005	H_T_96h	treatment	96h	Hunan-1_susceptible	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR111/005/SRR11102005/SRR11102005.fastq.gz	leaf	powdery_mildew
+S17	PRJNA607105	SRR11102012	H_C_6h	control	6h	Hunan-1_susceptible	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR111/012/SRR11102012/SRR11102012.fastq.gz	leaf	powdery_mildew
+S17	PRJNA607105	SRR11101998	H_C_96h	control	96h	Hunan-1_susceptible	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR111/098/SRR11101998/SRR11101998.fastq.gz	leaf	powdery_mildew
+S17	PRJNA607105	SRR11102001	H_C_24h	control	24h	Hunan-1_susceptible	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR111/001/SRR11102001/SRR11102001.fastq.gz	leaf	powdery_mildew
+S17	PRJNA607105	SRR11102002	H_C_24h	control	24h	Hunan-1_susceptible	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR111/002/SRR11102002/SRR11102002.fastq.gz	leaf	powdery_mildew
+S17	PRJNA607105	SRR11102007	H_T_24h	treatment	24h	Hunan-1_susceptible	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR111/007/SRR11102007/SRR11102007.fastq.gz	leaf	powdery_mildew
+S17	PRJNA607105	SRR11102008	H_T_24h	treatment	24h	Hunan-1_susceptible	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR111/008/SRR11102008/SRR11102008.fastq.gz	leaf	powdery_mildew
+S12	PRJNA787359	SRR17207991	SY0_3	control	0d	Shuangyou	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR172/091/SRR17207991/SRR17207991_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR172/091/SRR17207991/SRR17207991_2.fastq.gz	dormant_bud	cold_dormancy
+S12	PRJNA787359	SRR17207993	SY0_1	control	0d	Shuangyou	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR172/093/SRR17207993/SRR17207993_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR172/093/SRR17207993/SRR17207993_2.fastq.gz	dormant_bud	cold_dormancy
+S12	PRJNA787359	SRR17207995	RG60_ 2	treatment	60d	RedGlobe	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR172/095/SRR17207995/SRR17207995_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR172/095/SRR17207995/SRR17207995_2.fastq.gz	dormant_bud	cold_dormancy
+S12	PRJNA787359	SRR17208001	RG0_1	control	0d	RedGlobe	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR172/001/SRR17208001/SRR17208001_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR172/001/SRR17208001/SRR17208001_2.fastq.gz	dormant_bud	cold_dormancy
+S12	PRJNA787359	SRR17207996	RG60_ 1	treatment	60d	RedGlobe	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR172/096/SRR17207996/SRR17207996_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR172/096/SRR17207996/SRR17207996_2.fastq.gz	dormant_bud	cold_dormancy
+S12	PRJNA787359	SRR17207997	RG0_3	control	0d	RedGlobe	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR172/097/SRR17207997/SRR17207997_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR172/097/SRR17207997/SRR17207997_2.fastq.gz	dormant_bud	cold_dormancy
+S12	PRJNA787359	SRR17207998	SY60_3	treatment	60d	Shuangyou	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR172/098/SRR17207998/SRR17207998_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR172/098/SRR17207998/SRR17207998_2.fastq.gz	dormant_bud	cold_dormancy
+S12	PRJNA787359	SRR17207990	SY60_1	treatment	60d	Shuangyou	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR172/090/SRR17207990/SRR17207990_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR172/090/SRR17207990/SRR17207990_2.fastq.gz	dormant_bud	cold_dormancy
+S12	PRJNA787359	SRR17207992	SY0_2	control	0d	Shuangyou	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR172/092/SRR17207992/SRR17207992_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR172/092/SRR17207992/SRR17207992_2.fastq.gz	dormant_bud	cold_dormancy
+S12	PRJNA787359	SRR17208000	RG0_2	control	0d	RedGlobe	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR172/000/SRR17208000/SRR17208000_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR172/000/SRR17208000/SRR17208000_2.fastq.gz	dormant_bud	cold_dormancy
+S12	PRJNA787359	SRR17207994	RG60_ 3	treatment	60d	RedGlobe	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR172/094/SRR17207994/SRR17207994_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR172/094/SRR17207994/SRR17207994_2.fastq.gz	dormant_bud	cold_dormancy
+S12	PRJNA787359	SRR17207999	SY60_2	treatment	60d	Shuangyou	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR172/099/SRR17207999/SRR17207999_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR172/099/SRR17207999/SRR17207999_2.fastq.gz	dormant_bud	cold_dormancy
+S09	PRJNA879269	SRR21865075	Treated inoculated 72h replicate 3	treatment	72h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/075/SRR21865075/SRR21865075_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/075/SRR21865075/SRR21865075_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865079	Primed treated inoculated 72h replicate 2	treatment	72h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/079/SRR21865079/SRR21865079_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/079/SRR21865079/SRR21865079_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865080	Primed treated inoculated 72h replicate 1	treatment	72h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/080/SRR21865080/SRR21865080_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/080/SRR21865080/SRR21865080_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865082	Primed inoculated 72h replicate 3	treatment	72h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/082/SRR21865082/SRR21865082_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/082/SRR21865082/SRR21865082_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865083	Primed inoculated 72h replicate 2	treatment	72h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/083/SRR21865083/SRR21865083_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/083/SRR21865083/SRR21865083_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865089	Control 72h replicate 3	control	72h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/089/SRR21865089/SRR21865089_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/089/SRR21865089/SRR21865089_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865090	Control 72h replicate 2	control	72h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/090/SRR21865090/SRR21865090_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/090/SRR21865090/SRR21865090_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865096	Primed treated inoculated 48h replicate 2	treatment	48h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/096/SRR21865096/SRR21865096_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/096/SRR21865096/SRR21865096_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865102	Control inoculated 48h replicate 2	treatment	48h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/002/SRR21865102/SRR21865102_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/002/SRR21865102/SRR21865102_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865106	Control 48h replicate 2	control	48h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/006/SRR21865106/SRR21865106_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/006/SRR21865106/SRR21865106_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865114	Control 24h replicate 2	control	24h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/014/SRR21865114/SRR21865114_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/014/SRR21865114/SRR21865114_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865092	Control 24h replicate 4	control	24h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/092/SRR21865092/SRR21865092_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/092/SRR21865092/SRR21865092_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865098	Primed inoculated 48h replicate 3	treatment	48h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/098/SRR21865098/SRR21865098_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/098/SRR21865098/SRR21865098_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865101	Control inoculated 48h replicate 3	treatment	48h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/001/SRR21865101/SRR21865101_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/001/SRR21865101/SRR21865101_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865103	Control 24h replicate 3	control	24h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/003/SRR21865103/SRR21865103_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/003/SRR21865103/SRR21865103_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865108	Treated inoculated 24h replicate 3	treatment	24h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/008/SRR21865108/SRR21865108_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/008/SRR21865108/SRR21865108_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865073	Control inoculated 24h replicate 3	treatment	24h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/073/SRR21865073/SRR21865073_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/073/SRR21865073/SRR21865073_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865091	Treated inoculated 48h replicate 3	treatment	48h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/091/SRR21865091/SRR21865091_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/091/SRR21865091/SRR21865091_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865105	Control 48h replicate 3	control	48h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/005/SRR21865105/SRR21865105_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/005/SRR21865105/SRR21865105_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865107	Control 48h replicate 1	control	48h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/007/SRR21865107/SRR21865107_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/007/SRR21865107/SRR21865107_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865111	Primed treated inoculated 24h replicate 3	treatment	24h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/011/SRR21865111/SRR21865111_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/011/SRR21865111/SRR21865111_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865070	Primed inoculated 24h replicate 3	treatment	24h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/070/SRR21865070/SRR21865070_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/070/SRR21865070/SRR21865070_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865074	Control inoculated 24h replicate 2	treatment	24h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/074/SRR21865074/SRR21865074_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/074/SRR21865074/SRR21865074_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865076	Treated inoculated 72h replicate 2	treatment	72h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/076/SRR21865076/SRR21865076_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/076/SRR21865076/SRR21865076_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865077	Treated inoculated 72h replicate 1	treatment	72h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/077/SRR21865077/SRR21865077_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/077/SRR21865077/SRR21865077_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865078	Primed treated inoculated 72h replicate 3	treatment	72h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/078/SRR21865078/SRR21865078_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/078/SRR21865078/SRR21865078_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865081	Control inoculated 24h replicate 1	treatment	24h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/081/SRR21865081/SRR21865081_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/081/SRR21865081/SRR21865081_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865084	Primed inoculated 72h replicate 1	treatment	72h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/084/SRR21865084/SRR21865084_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/084/SRR21865084/SRR21865084_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865094	Treated inoculated 48h replicate 1	treatment	48h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/094/SRR21865094/SRR21865094_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/094/SRR21865094/SRR21865094_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865095	Primed treated inoculated 48h replicate 3	treatment	48h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/095/SRR21865095/SRR21865095_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/095/SRR21865095/SRR21865095_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865097	Primed treated inoculated 48h replicate 1	treatment	48h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/097/SRR21865097/SRR21865097_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/097/SRR21865097/SRR21865097_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865109	Treated inoculated 24h replicate 2	treatment	24h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/009/SRR21865109/SRR21865109_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/009/SRR21865109/SRR21865109_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865110	Treated inoculated 24h replicate 1	treatment	24h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/010/SRR21865110/SRR21865110_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/010/SRR21865110/SRR21865110_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865112	Primed treated inoculated 24h replicate 2	treatment	24h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/012/SRR21865112/SRR21865112_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/012/SRR21865112/SRR21865112_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865115	Control 24h replicate 1	control	24h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/015/SRR21865115/SRR21865115_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/015/SRR21865115/SRR21865115_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865071	Primed inoculated 24h replicate 2	treatment	24h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/071/SRR21865071/SRR21865071_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/071/SRR21865071/SRR21865071_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865072	Primed inoculated 24h replicate 1	treatment	24h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/072/SRR21865072/SRR21865072_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/072/SRR21865072/SRR21865072_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865085	Control inoculated 72h replicate 3	treatment	72h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/085/SRR21865085/SRR21865085_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/085/SRR21865085/SRR21865085_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865086	Control inoculated 72h replicate 2	treatment	72h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/086/SRR21865086/SRR21865086_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/086/SRR21865086/SRR21865086_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865087	Control inoculated 72h replicate 1	treatment	72h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/087/SRR21865087/SRR21865087_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/087/SRR21865087/SRR21865087_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865088	Control 72h replicate 4	control	72h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/088/SRR21865088/SRR21865088_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/088/SRR21865088/SRR21865088_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865093	Treated inoculated 48h replicate 2	treatment	48h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/093/SRR21865093/SRR21865093_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/093/SRR21865093/SRR21865093_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865099	Primed inoculated 48h replicate 2	treatment	48h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/099/SRR21865099/SRR21865099_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/099/SRR21865099/SRR21865099_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865100	Primed inoculated 48h replicate 1	treatment	48h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/000/SRR21865100/SRR21865100_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/000/SRR21865100/SRR21865100_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865104	Control inoculated 48h replicate 1	treatment	48h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/004/SRR21865104/SRR21865104_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/004/SRR21865104/SRR21865104_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S09	PRJNA879269	SRR21865113	Primed treated inoculated 24h replicate 1	treatment	24h	V.vinifera_leafdisc	PAIRED	ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/013/SRR21865113/SRR21865113_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/013/SRR21865113/SRR21865113_2.fastq.gz	leaf_disc	downy_mildew_OEOV_priming
+S04	PRJNA897013	SRR22162924	""	control	5dpi	14305-001	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/024/SRR22162924/SRR22162924.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162942	""	control	1dpi	14305-002	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/042/SRR22162942/SRR22162942.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162947	""	control	5dpi	13353-55	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/047/SRR22162947/SRR22162947.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162950	""	control	1dpi	13353-55	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/050/SRR22162950/SRR22162950.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162958	""	control	5dpi	07712-06	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/058/SRR22162958/SRR22162958.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162973	""	control	5dpi	09390-023	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/073/SRR22162973/SRR22162973.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162976	""	control	1dpi	09390-023	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/076/SRR22162976/SRR22162976.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162983	""	control	5dpi	malaga rosada	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/083/SRR22162983/SRR22162983.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162986	""	treatment	5dpi	14305-002	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/086/SRR22162986/SRR22162986.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162989	""	treatment	1dpi	14305-002	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/089/SRR22162989/SRR22162989.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162993	""	control	5dpi	13353-33	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/093/SRR22162993/SRR22162993.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162997	""	control	1dpi	13353-33	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/097/SRR22162997/SRR22162997.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163001	""	treatment	1dpi	13353-33	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/001/SRR22163001/SRR22163001.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163002	""	treatment	5dpi	08391-028	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/002/SRR22163002/SRR22163002.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163007	""	control	1dpi	malaga rosada	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/007/SRR22163007/SRR22163007.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163009	""	treatment	5dpi	malaga rosada	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/009/SRR22163009/SRR22163009.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163016	""	treatment	1dpi	09390-023	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/016/SRR22163016/SRR22163016.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163021	""	treatment	5dpi	f2-35	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/021/SRR22163021/SRR22163021.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163029	""	treatment	1dpi	14375-063	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/029/SRR22163029/SRR22163029.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163033	""	control	5dpi	14375-059	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/033/SRR22163033/SRR22163033.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163034	""	control	5dpi	14375-059	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/034/SRR22163034/SRR22163034.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163043	""	treatment	1dpi	14375-059	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/043/SRR22163043/SRR22163043.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163046	""	control	1dpi	09705-45	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/046/SRR22163046/SRR22163046.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163050	""	treatment	5dpi	09705-45	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/050/SRR22163050/SRR22163050.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163056	""	treatment	1dpi	09705-45	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/056/SRR22163056/SRR22163056.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163060	""	control	1dpi	14375-063	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/060/SRR22163060/SRR22163060.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163063	""	control	1dpi	14375-063	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/063/SRR22163063/SRR22163063.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163064	""	treatment	5dpi	14375-063	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/064/SRR22163064/SRR22163064.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163065	""	control	5dpi	08391-028	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/065/SRR22163065/SRR22163065.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163066	""	treatment	1dpi	08391-028	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/066/SRR22163066/SRR22163066.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162935	""	treatment	5dpi	14305-001	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/035/SRR22162935/SRR22162935.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162939	""	control	5dpi	14305-002	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/039/SRR22162939/SRR22162939.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162944	""	control	1dpi	14305-002	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/044/SRR22162944/SRR22162944.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162959	""	control	5dpi	07712-06	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/059/SRR22162959/SRR22162959.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162961	""	control	1dpi	07712-06	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/061/SRR22162961/SRR22162961.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162966	""	treatment	5dpi	07712-06	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/066/SRR22162966/SRR22162966.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162975	""	treatment	1dpi	08391-028	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/075/SRR22162975/SRR22162975.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162977	""	treatment	5dpi	09390-023	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/077/SRR22162977/SRR22162977.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162979	""	control	1dpi	09390-023	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/079/SRR22162979/SRR22162979.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162984	""	treatment	1dpi	09390-023	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/084/SRR22162984/SRR22162984.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162992	""	control	5dpi	13353-33	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/092/SRR22162992/SRR22162992.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162995	""	control	1dpi	13353-33	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/095/SRR22162995/SRR22162995.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163010	""	treatment	5dpi	malaga rosada	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/010/SRR22163010/SRR22163010.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163011	""	treatment	1dpi	malaga rosada	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/011/SRR22163011/SRR22163011.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163012	""	treatment	1dpi	malaga rosada	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/012/SRR22163012/SRR22163012.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163018	""	control	1dpi	f2-35	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/018/SRR22163018/SRR22163018.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163025	""	treatment	1dpi	f2-35	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/025/SRR22163025/SRR22163025.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163035	""	control	1dpi	14375-059	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/035/SRR22163035/SRR22163035.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163049	""	control	1dpi	09705-45	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/049/SRR22163049/SRR22163049.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163051	""	treatment	5dpi	09705-45	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/051/SRR22163051/SRR22163051.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163052	""	treatment	1dpi	09705-45	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/052/SRR22163052/SRR22163052.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163062	""	treatment	5dpi	14375-063	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/062/SRR22163062/SRR22163062.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163067	""	treatment	1dpi	08391-028	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/067/SRR22163067/SRR22163067.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162929	""	control	1dpi	08391-028	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/029/SRR22162929/SRR22162929.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162930	""	control	1dpi	14305-001	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/030/SRR22162930/SRR22162930.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162931	""	control	1dpi	14305-001	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/031/SRR22162931/SRR22162931.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162932	""	treatment	5dpi	14305-001	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/032/SRR22162932/SRR22162932.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162940	""	control	5dpi	14305-002	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/040/SRR22162940/SRR22162940.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162941	""	control	1dpi	14305-002	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/041/SRR22162941/SRR22162941.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162943	""	control	1dpi	08391-028	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/043/SRR22162943/SRR22162943.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162953	""	treatment	5dpi	08391-028	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/053/SRR22162953/SRR22162953.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162956	""	treatment	1dpi	13353-55	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/056/SRR22162956/SRR22162956.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162962	""	control	1dpi	07712-06	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/062/SRR22162962/SRR22162962.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162963	""	control	1dpi	07712-06	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/063/SRR22162963/SRR22162963.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162964	""	treatment	5dpi	08391-028	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/064/SRR22162964/SRR22162964.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162967	""	treatment	5dpi	07712-06	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/067/SRR22162967/SRR22162967.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162985	""	control	1dpi	malaga rosada	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/085/SRR22162985/SRR22162985.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162987	""	treatment	5dpi	14305-002	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/087/SRR22162987/SRR22162987.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163013	""	control	5dpi	f2-35	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/013/SRR22163013/SRR22163013.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163014	""	control	5dpi	f2-35	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/014/SRR22163014/SRR22163014.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163019	""	control	1dpi	f2-35	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/019/SRR22163019/SRR22163019.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163024	""	treatment	1dpi	f2-35	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/024/SRR22163024/SRR22163024.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163031	""	treatment	5dpi	14375-063	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/031/SRR22163031/SRR22163031.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163042	""	treatment	1dpi	14375-059	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/042/SRR22163042/SRR22163042.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163044	""	control	5dpi	09705-45	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/044/SRR22163044/SRR22163044.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163045	""	control	5dpi	09705-45	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/045/SRR22163045/SRR22163045.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163054	""	treatment	1dpi	09705-45	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/054/SRR22163054/SRR22163054.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163057	""	control	5dpi	14375-063	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/057/SRR22163057/SRR22163057.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163059	""	control	5dpi	14375-063	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/059/SRR22163059/SRR22163059.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162925	""	control	5dpi	14305-001	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/025/SRR22162925/SRR22162925.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162926	""	control	5dpi	14305-001	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/026/SRR22162926/SRR22162926.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162928	""	control	1dpi	14305-001	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/028/SRR22162928/SRR22162928.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162934	""	treatment	1dpi	14305-001	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/034/SRR22162934/SRR22162934.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162937	""	treatment	1dpi	14305-001	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/037/SRR22162937/SRR22162937.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162938	""	control	5dpi	14305-002	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/038/SRR22162938/SRR22162938.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162948	""	control	1dpi	13353-55	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/048/SRR22162948/SRR22162948.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162951	""	treatment	5dpi	13353-55	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/051/SRR22162951/SRR22162951.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162952	""	treatment	5dpi	13353-55	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/052/SRR22162952/SRR22162952.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162955	""	treatment	1dpi	13353-55	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/055/SRR22162955/SRR22162955.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162957	""	treatment	1dpi	13353-55	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/057/SRR22162957/SRR22162957.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162960	""	control	5dpi	07712-06	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/060/SRR22162960/SRR22162960.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162965	""	treatment	5dpi	07712-06	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/065/SRR22162965/SRR22162965.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162968	""	treatment	1dpi	07712-06	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/068/SRR22162968/SRR22162968.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162970	""	control	5dpi	09390-023	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/070/SRR22162970/SRR22162970.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162978	""	treatment	5dpi	09390-023	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/078/SRR22162978/SRR22162978.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162980	""	treatment	5dpi	09390-023	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/080/SRR22162980/SRR22162980.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162981	""	control	5dpi	malaga rosada	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/081/SRR22162981/SRR22162981.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162982	""	control	5dpi	malaga rosada	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/082/SRR22162982/SRR22162982.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162991	""	control	1dpi	08391-028	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/091/SRR22162991/SRR22162991.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162994	""	control	5dpi	13353-33	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/094/SRR22162994/SRR22162994.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163000	""	treatment	5dpi	13353-33	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/000/SRR22163000/SRR22163000.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163003	""	treatment	1dpi	13353-33	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/003/SRR22163003/SRR22163003.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163005	""	treatment	5dpi	malaga rosada	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/005/SRR22163005/SRR22163005.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163006	""	control	1dpi	malaga rosada	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/006/SRR22163006/SRR22163006.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163015	""	treatment	1dpi	malaga rosada	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/015/SRR22163015/SRR22163015.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163020	""	treatment	5dpi	f2-35	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/020/SRR22163020/SRR22163020.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163022	""	treatment	5dpi	f2-35	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/022/SRR22163022/SRR22163022.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163023	""	control	1dpi	f2-35	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/023/SRR22163023/SRR22163023.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163030	""	treatment	1dpi	14375-063	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/030/SRR22163030/SRR22163030.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163032	""	control	5dpi	14375-059	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/032/SRR22163032/SRR22163032.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163038	""	treatment	5dpi	14375-059	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/038/SRR22163038/SRR22163038.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163039	""	control	1dpi	14375-059	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/039/SRR22163039/SRR22163039.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163047	""	control	5dpi	09705-45	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/047/SRR22163047/SRR22163047.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163048	""	control	1dpi	09705-45	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/048/SRR22163048/SRR22163048.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163053	""	control	5dpi	08391-028	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/053/SRR22163053/SRR22163053.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163055	""	treatment	5dpi	09705-45	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/055/SRR22163055/SRR22163055.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162927	""	treatment	1dpi	14375-059	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/027/SRR22162927/SRR22162927.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162933	""	treatment	5dpi	14305-001	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/033/SRR22162933/SRR22162933.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162936	""	treatment	1dpi	14305-001	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/036/SRR22162936/SRR22162936.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162945	""	treatment	5dpi	14305-002	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/045/SRR22162945/SRR22162945.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162946	""	control	5dpi	13353-55	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/046/SRR22162946/SRR22162946.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162949	""	control	1dpi	13353-55	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/049/SRR22162949/SRR22162949.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162954	""	treatment	5dpi	13353-55	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/054/SRR22162954/SRR22162954.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162969	""	treatment	1dpi	07712-06	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/069/SRR22162969/SRR22162969.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162971	""	treatment	1dpi	07712-06	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/071/SRR22162971/SRR22162971.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162972	""	control	5dpi	09390-023	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/072/SRR22162972/SRR22162972.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162974	""	control	1dpi	09390-023	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/074/SRR22162974/SRR22162974.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162988	""	treatment	1dpi	14305-002	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/088/SRR22162988/SRR22162988.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162990	""	treatment	1dpi	14305-002	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/090/SRR22162990/SRR22162990.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162996	""	control	1dpi	13353-33	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/096/SRR22162996/SRR22162996.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162998	""	treatment	5dpi	13353-33	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/098/SRR22162998/SRR22162998.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22162999	""	treatment	5dpi	13353-33	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/099/SRR22162999/SRR22162999.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163004	""	treatment	1dpi	13353-33	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/004/SRR22163004/SRR22163004.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163008	""	control	5dpi	13353-55	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/008/SRR22163008/SRR22163008.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163017	""	control	5dpi	f2-35	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/017/SRR22163017/SRR22163017.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163026	""	treatment	1dpi	f2-35	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/026/SRR22163026/SRR22163026.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163027	""	treatment	1dpi	09390-023	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/027/SRR22163027/SRR22163027.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163028	""	treatment	1dpi	14375-063	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/028/SRR22163028/SRR22163028.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163036	""	control	1dpi	14375-059	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/036/SRR22163036/SRR22163036.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163037	""	control	5dpi	08391-028	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/037/SRR22163037/SRR22163037.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163040	""	treatment	5dpi	14375-059	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/040/SRR22163040/SRR22163040.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163041	""	treatment	5dpi	14375-059	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/041/SRR22163041/SRR22163041.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163058	""	control	5dpi	14375-063	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/058/SRR22163058/SRR22163058.fastq.gz	leaf	powdery_mildew_RenRun
+S04	PRJNA897013	SRR22163061	""	control	1dpi	14375-063	SINGLE	ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/061/SRR22163061/SRR22163061.fastq.gz	leaf	powdery_mildew_RenRun

@@ -1,0 +1,864 @@
+gene_id	tf_family	evidence_desc
+Vitvi00g00859	AP2/ERF	ERF034_4 | Transcription factor
+Vitvi00g01439	MADS	MADS
+Vitvi00g04143	GATA	GATA transcription factor
+Vitvi00g04284	CAMTA	calmodulin-binding transcription activator
+Vitvi00g04528	AP2/ERF	DREB1D_2 | Dehydration-responsive element-binding protein (CBF1)
+Vitvi00g04603	MADS	MADS
+Vitvi01g00011	MADS	MADS-box protein
+Vitvi01g00126	MADS	FBP24_0 | MADS-box transcription factor
+Vitvi01g00167	PLATZ	PLATZ transcription factor
+Vitvi01g00237	NAC	(NAC) domain-containing protein
+Vitvi01g00244	AP2/ERF	AP2 ERF and B3 domain-containing transcription (RAV1)
+Vitvi01g00288	CO-like	Zinc finger protein CONSTANS-like
+Vitvi01g00302	MYB	MYB163 | MYB62_2 | transcription factor
+Vitvi01g00401	MYB	MYB4_3 | MYBC2-L1 | Myb-related protein
+Vitvi01g00412	HD-ZIP	homeobox-leucine zipper protein
+Vitvi01g00427	WOX	WOX1_0 | Wuschel-related homeobox
+Vitvi01g00446	GRAS	Belongs to the GRAS family (GAI) | GAI1
+Vitvi01g00510	TALE	KNOX1
+Vitvi01g00511	HSF	HSFA8_1 | Heat Stress Transcription Factor
+Vitvi01g00519	PLATZ	PLATZ transcription factor
+Vitvi01g00547	BBR-BPC	Protein BASIC PENTACYSTEINE2-like (BBR/BPC1)
+Vitvi01g00578	MYB	MYB family transcription factor
+Vitvi01g00694	HB-other	Homeobox protein knotted-1-like (KNAT2)
+Vitvi01g00713	ARF	Belongs to the small GTPase superfamily. Arf family; Signal recognition particle receptor beta subunit
+Vitvi01g00737	MYB	MYB155 | Transcription factor WER-like | WER_7
+Vitvi01g00801	MYB	bHLH-MYC and R2R3-MYB transcription factors N-terminal
+Vitvi01g00876	bHLH	BHLH094_0 | transcription factor
+Vitvi01g00918	HD-ZIP	HAT5_4 | Homeobox-leucine zipper protein
+Vitvi01g00934	AP2/ERF	AP2-08 | ethylene-responsive transcription factor
+Vitvi01g00940	WRKY	WRKY72_1
+Vitvi01g00956	MYB	MYB192 | Transcription factor (MYB88)
+Vitvi01g00958	HD-ZIP	homeobox-leucine zipper protein
+Vitvi01g00999	NAC	(NAC) domain-containing protein
+Vitvi01g01026	Dof	CDF2_1 | Cyclic dof factor
+Vitvi01g01028	MYB	MYB165 | transcription factor
+Vitvi01g01038	NAC	NAC transcription factor 29-like (NAP) | NAC029_0
+Vitvi01g01052	MYB	MYB106_2 | MYB140 | Transcription factor
+Vitvi01g01316	bHLH	BHLH49_0 | transcription factor
+Vitvi01g01424	MADS	Agamous-like MADS-box protein
+Vitvi01g01509	GRAS	Belongs to the GRAS family
+Vitvi01g01533	Trihelix	Trihelix transcription factor
+Vitvi01g01671	CAMTA	calmodulin-binding transcription activator
+Vitvi01g01673	MADS	MADS-box protein
+Vitvi01g01677	MADS	Developmental protein SEPALLATA 3-like isoform X1 (MADS4) | MADS4
+Vitvi01g01680	WRKY	WRKY Transcription Factor | WRKY03
+Vitvi01g01722	NAC	NAC transcription factor
+Vitvi01g01729	CO-like	Zinc finger protein CONSTANS-like
+Vitvi01g01759	ARF	Auxin response factors (ARFs) are transcriptional factors that bind specifically to the DNA sequence 5'-TGTCTC-3' found in the auxin-responsive promoter elements (AuxREs)
+Vitvi01g01827	AP2/ERF	ERF118_0 | ethylene-responsive transcription factor
+Vitvi01g01831	MADS	AGL62_13 | Agamous-like MADS-box protein
+Vitvi01g01844	WRKY	WRKY57_1
+Vitvi01g01946	bHLH	BHLH75_0 | Transcription factor bHLH75-like
+Vitvi01g02032	MYB	Myb/SANT-like DNA-binding domain
+Vitvi01g02157	WRKY	WRKY Transcription Factor (WRKY4)
+Vitvi01g02298	MYB	Myb/SANT-like DNA-binding domain
+Vitvi01g04035	MADS	MADS-box transcription factor
+Vitvi01g04194	bHLH	BHLH168_3
+Vitvi01g04249	MADS	MADS-box transcription factor
+Vitvi01g04448	MADS	MADS-box protein
+Vitvi01g04489	YABBY	axial regulator YABBY
+Vitvi01g04490	WRKY	WRKY transcription factor
+Vitvi01g04492	WRKY	WRKY transcription factor 57 (WRKY57)
+Vitvi02g00016	HB-other	Homeobox protein BEL1 homolog
+Vitvi02g00028	MYB	MYB103 | MYB26_0 | transcription factor
+Vitvi02g00039	WRKY	WRKY Transcription Factor (WRKY29)
+Vitvi02g00114	WRKY	WRKY Transcription Factor (WRKY53)
+Vitvi02g00163	ARF	Auxin response factors (ARFs) are transcriptional factors that bind specifically to the DNA sequence 5'-TGTCTC-3' found in the auxin-responsive promoter elements (AuxREs)
+Vitvi02g00195	MYB	transcription factor (MYBPA1)
+Vitvi02g00199	Dof	dof zinc finger protein
+Vitvi02g00206	MADS	FBP24_2 | MADS-box transcription factor
+Vitvi02g00228	HD-ZIP	ATHB-12_0 | homeobox-leucine zipper protein
+Vitvi02g00231	bHLH	BHLH14_2 | transcription factor
+Vitvi02g00242	NAC	NAC domain-containing protein
+Vitvi02g00277	NAC	(NAC) domain-containing protein
+Vitvi02g00291	Trihelix	Trihelix transcription factor
+Vitvi02g00370	GRAS	Belongs to the GRAS family | SCL28_1
+Vitvi02g00387	HSF	HSFB2B_0 | Heat Stress Transcription Factor
+Vitvi02g00407	AP2/ERF	DREB1E_1
+Vitvi02g00425	HB-other	homeobox protein
+Vitvi02g00427	MADS	Agamous-like MADS-box protein
+Vitvi02g00508	NAC	(NAC) domain-containing protein
+Vitvi02g00510	YABBY	YAB1_1 | axial regulator YABBY
+Vitvi02g00536	GRAS	Belongs to the GRAS family
+Vitvi02g00673	NAC	NAC domain-containing protein
+Vitvi02g00704	PLATZ	PLATZ transcription factor family protein
+Vitvi02g00725	MYB	MYB178 | transcription factor
+Vitvi02g00737	ARF	ARF guanine-nucleotide exchange factor GNOM-like
+Vitvi02g00772	HD-ZIP	ROC3_1 | homeobox-leucine zipper protein
+Vitvi02g00974	GRAS	Belongs to the GRAS family
+Vitvi02g00998	NAC	NAC domain-containing protein | NAC047_7
+Vitvi02g01004	MYB	MYB family transcription factor
+Vitvi02g01013	MYB	Transcription factor (MYB113)
+Vitvi02g01015	MYB	MYBA2 | Transcription factor (MYB113) | VvmybA2
+Vitvi02g01019	MYB	Transcription factor (MYB113) | VvmybA1
+Vitvi02g01022	MYB	MYBA11 | RNA polymerase II transcription regulator recruiting activity
+Vitvi02g01024	MYB	MYBA3 | Transcription factor (MYB113) | VvmybA3
+Vitvi02g01306	MADS	AGL80_18 | Agamous-like MADS-box protein
+Vitvi02g01307	MYB	MYBA9 | Transcription factor (MYB113)
+Vitvi02g01308	MYB	MYBA10 | Transcription factor (MYB113)
+Vitvi02g01309	MYB	MYBA12 | Transcription factor (MYB113)
+Vitvi02g01310	MYB	Transcription factor (MYB113)
+Vitvi02g01400	MYB	Myb-related protein
+Vitvi02g01691	PLATZ	PLATZ transcription factor
+Vitvi02g01717	HD-ZIP	Homeobox-leucine zipper protein
+Vitvi02g01729	AP2/ERF	ERF034_5 | Transcription factor
+Vitvi02g01732	MYB	MYBPAL1 | RNA polymerase II transcription regulator recruiting activity | WER_17
+Vitvi02g01823	MYB	MYB190 | myb domain protein
+Vitvi02g01847	WRKY	Plant zinc cluster domain | WRKY21_0
+Vitvi02g04045	MYB	SANT  SWI3, ADA2, N-CoR and TFIIIB'' DNA-binding domains (MYBPA1); SANT  SWI3, ADA2, N-CoR and TFIIIB'' DNA-binding domains
+Vitvi02g04095	AP2/ERF	ERF025_3
+Vitvi03g00037	GATA	GATA5_1 | Transcriptional activator that specifically binds 5'- GATA-3' or 5'-GAT-3' motifs within gene promoters
+Vitvi03g00058	BBR-BPC	BPC4_1 | Protein BASIC PENTACYSTEINE4-like (BBR/BPC4)
+Vitvi03g00078	MYB	Myb/SANT-like DNA-binding domain
+Vitvi03g00136	MYB	MYB4A | Myb-related protein
+Vitvi03g00193	FAR1	protein FAR1-RELATED SEQUENCE
+Vitvi03g00207	NAC	NAC domain-containing protein (NAC6) | NAC035_3
+Vitvi03g00266	FAR1	FAR1-related sequence
+Vitvi03g00292	bZIP	BZIP44_1 | Ocs element-binding factor (bZIP)
+Vitvi03g00360	PLATZ	PLATZ transcription factor
+Vitvi03g00430	Dof	dof zinc finger protein
+Vitvi03g00454	MYB	MYB family transcription factor
+Vitvi03g00500	AP2/ERF	ERF109_1 | ERF117 | transcription factor
+Vitvi03g00559	MYB	MYB171 | MYB44_10 | RNA polymerase II transcription regulator recruiting activity
+Vitvi03g00635	bHLH	BHLH84_1 | Transcription factor
+Vitvi03g00665	ARF	Belongs to the small GTPase superfamily. Arf family
+Vitvi03g00729	MADS	AGL62_20 | Agamous-like MADS-box protein
+Vitvi03g00730	MADS	Agamous-like MADS-box protein
+Vitvi03g00732	MADS	Agamous-like MADS-box protein
+Vitvi03g00733	MADS	Agamous-like MADS-box protein
+Vitvi03g00734	MADS	AGL62_7 | Agamous-like MADS-box protein
+Vitvi03g00791	bHLH	BHLH25_7 | Transcription factor
+Vitvi03g00819	MADS	MADS-box transcription factor
+Vitvi03g01002	GATA	GATA transcription factor
+Vitvi03g01059	MADS	MADS-box protein | VviSVP4
+Vitvi03g01067	MADS	transcription regulatory region sequence-specific DNA binding; MADS
+Vitvi03g01226	GRAS	Belongs to the GRAS family
+Vitvi03g01244	FAR1	Protein FAR1-RELATED SEQUENCE
+Vitvi03g01303	MYB	MYB family transcription factor
+Vitvi03g01317	MADS	transcription regulatory region sequence-specific DNA binding; MADS
+Vitvi03g01318	MADS	MADS
+Vitvi03g01397	MYB	Myb/SANT-like DNA-binding domain
+Vitvi03g01475	FAR1	Protein FAR1-RELATED SEQUENCE
+Vitvi03g01766	GATA	GATA transcription factor
+Vitvi03g04004	FAR1	FAR1-related sequence 4
+Vitvi04g00049	MYB	MYB153 | transcription factor
+Vitvi04g00072	HB-other	homeobox protein
+Vitvi04g00092	HSF	HSF30_0 | heat shock factor protein
+Vitvi04g00111	GATA	GATA transcription factor
+Vitvi04g00133	WRKY	WRKY Transcription Factor (WRKY50)
+Vitvi04g00143	RWP-RK	RWP-RK domain
+Vitvi04g00153	MYB	MYBPA7 | Transcription factor
+Vitvi04g00155	MYB	MYB4_1 | MYBPA8 | transcription factor
+Vitvi04g00156	MYB	C1_2 | MYBPA9 | Transcription factor
+Vitvi04g00157	MYB	MYBPA10 | Transcription factor (TT2)
+Vitvi04g00158	MYB	MYBPA11 | RNA polymerase II transcription regulator recruiting activity | WER_15
+Vitvi04g00160	MYB	MYBPAL2 | WER_3 | transcription factor
+Vitvi04g00171	MADS	MADS
+Vitvi04g00236	NAC	(NAC) domain-containing protein | NAC098_1
+Vitvi04g00250	G2-like	AIG2-like protein
+Vitvi04g00287	HD-ZIP	homeobox-leucine zipper protein
+Vitvi04g00289	GATA	GATA9_1 | Transcriptional activator that specifically binds 5'- GATA-3' or 5'-GAT-3' motifs within gene promoters
+Vitvi04g00300	AP2/ERF	DREB3_0 | transcription factor
+Vitvi04g00331	MYB	Myb-related protein
+Vitvi04g00482	EIL	EIN3-binding F-box protein (EBF2)
+Vitvi04g00504	FAR1	Protein FAR1-RELATED SEQUENCE 6-like
+Vitvi04g00511	WRKY	WRKY Transcription Factor
+Vitvi04g00546	HB-other	Homeobox protein knotted-1-like
+Vitvi04g00592	NAC	NAC domain-containing protein
+Vitvi04g00614	MYB	Myb/SANT-like DNA-binding domain
+Vitvi04g00665	CO-like	Zinc finger protein CONSTANS-like
+Vitvi04g00669	ARF	Belongs to the small GTPase superfamily. Arf family
+Vitvi04g00756	WRKY	WRKY Transcription Factor (WRKY17) | WRKY11_1
+Vitvi04g00760	WRKY	WRKY Transcription Factor
+Vitvi04g00824	ARF	Auxin response factors (ARFs) are transcriptional factors that bind specifically to the DNA sequence 5'-TGTCTC-3' found in the auxin-responsive promoter elements (AuxREs) (ARF8)
+Vitvi04g00837	NAC	NAC domain-containing protein
+Vitvi04g00854	HD-ZIP	homeobox-leucine zipper protein
+Vitvi04g01016	MADS	MADS
+Vitvi04g01163	WRKY	WRKY Transcription Factor
+Vitvi04g01207	AP2/ERF	AP2-05 | AP2-like ethylene-responsive transcription factor
+Vitvi04g01234	BES1	BEH2_1 | BES1 BZR1 homolog protein
+Vitvi04g01244	HD-ZIP	ATHB-40_1 | homeobox-leucine zipper protein
+Vitvi04g01247	GRAS	Belongs to the GRAS family | SCL15_0
+Vitvi04g01262	OFP	OFP7_2 | transcription repressor
+Vitvi04g01281	GRAS	Belongs to the GRAS family
+Vitvi04g01297	ARF	ARL2 | Belongs to the small GTPase superfamily. Arf family
+Vitvi04g01299	GATA	GATA transcription factor
+Vitvi04g01361	bHLH	BHLH110_1 | transcription factor
+Vitvi04g01391	AP2/ERF	CBF2 | Protein RTE1-HOMOLOG-like isoform X1
+Vitvi04g01410	GATA	Transcriptional activator that specifically binds 5'- GATA-3' or 5'-GAT-3' motifs within gene promoters
+Vitvi04g01430	NAC	NAC domain-containing protein
+Vitvi04g01486	MYB	MYB4B | Myb-related protein
+Vitvi04g01490	MYB	Myb/SANT-like DNA-binding domain; Cell cycle checkpoint protein
+Vitvi04g01511	NAC	NAC domain-containing protein
+Vitvi04g01578	WOX	wuschel-related homeobox
+Vitvi04g01579	WOX	wuschel-related homeobox
+Vitvi04g01604	Trihelix	Trihelix transcription factor
+Vitvi04g01622	GRAS	Belongs to the GRAS family
+Vitvi04g01678	TALE	Atxn10 | Spinocerebellar ataxia type 10 protein domain
+Vitvi04g01684	NAC	NAC domain-containing protein
+Vitvi04g01696	GRAS	Belongs to the GRAS family | SCL1_3
+Vitvi04g01697	MYB	MYB166 | transcription factor
+Vitvi04g01714	NAC	NAC transcription factor
+Vitvi04g01750	FAR1	Protein FAR1-RELATED SEQUENCE
+Vitvi04g01808	Trihelix	Trihelix transcription factor
+Vitvi04g01855	MYB	Myb-related protein
+Vitvi04g01985	WRKY	WRKY Transcription Factor
+Vitvi04g02230	MYB	Myb family transcription factor
+Vitvi04g04219	ARF	Auxin response factors (ARFs) are transcriptional factors that bind specifically to the DNA sequence 5'-TGTCTC-3' found in the auxin-responsive promoter elements (AuxREs) (ARF8)
+Vitvi04g04280	AP2/ERF	AP2 domain
+Vitvi04g04326	AP2/ERF	AP2-like ethylene-responsive transcription factor
+Vitvi04g04452	RWP-RK	RKD5_1 | Rab proteins geranylgeranyltransferase component; RWP-RK domain
+Vitvi04g04524	WRKY	WRKY Transcription Factor | WRKY07
+Vitvi04g04525	WRKY	WRKY Transcription Factor | WRKY09
+Vitvi05g00077	GATA	GATA transcription factor | GATA16_1
+Vitvi05g00081	FAR1	Protein FAR1-RELATED SEQUENCE
+Vitvi05g00084	MYB	transcription factor (MYB111)
+Vitvi05g00096	CAMTA	calmodulin-binding transcription activator
+Vitvi05g00108	bZIP	BZIP53_0 | basic region leucin zipper
+Vitvi05g00110	GRAS	Belongs to the GRAS family
+Vitvi05g00143	bHLH	BHLH147_0 | Transcription factor
+Vitvi05g00145	WRKY	Transcription factor | WRKY48_4
+Vitvi05g00166	MYB	MYB108A | MYB108_1 | Transcription factor (MYB108)
+Vitvi05g00219	ARF	Belongs to the small GTPase superfamily. Arf family; Beta-xylosidase alpha-L-arabinofuranosidase
+Vitvi05g00239	CAMTA	calmodulin-binding transcription activator
+Vitvi05g00275	MYB	MYB146 | Transcription factor
+Vitvi05g00334	AP2/ERF	ERF086_0 | ethylene-responsive transcription factor
+Vitvi05g00568	CAMTA	calmodulin-binding transcription activator; Transmembrane emp24 domain-containing protein
+Vitvi05g00611	ARF	Belongs to the small GTPase superfamily. Arf family
+Vitvi05g00861	MYB	MYB188 | MYB2_6 | transcription factor
+Vitvi05g00881	NAC	(NAC) domain-containing protein
+Vitvi05g00938	GATA	GATA transcription factor
+Vitvi05g01066	MYB	Myb family transcription factor
+Vitvi05g01115	MYB	Myb-like protein X
+Vitvi05g01498	FAR1	Protein FAR1-RELATED SEQUENCE
+Vitvi05g01506	FAR1	Protein FAR1-RELATED SEQUENCE
+Vitvi05g01510	FAR1	Protein FAR1-RELATED SEQUENCE
+Vitvi05g01554	GRAS	Belongs to the GRAS family
+Vitvi05g01597	bHLH	BHLH153_1 | Transcription factor
+Vitvi05g01723	AP2/ERF	ERF098_3 | ethylene-responsive transcription factor
+Vitvi05g01727	MADS	Agamous-like MADS-box protein AGL80
+Vitvi05g01728	MADS	Agamous-like MADS-box protein
+Vitvi05g01729	MADS	AGL80_7 | Agamous-like MADS-box protein
+Vitvi05g01732	MYB	Myb-related protein
+Vitvi05g01733	MYB	MYB15_1 | Myb-related protein
+Vitvi05g01846	MYB	Myb/SANT-like DNA-binding domain
+Vitvi05g01873	FAR1	protein FAR1-RELATED SEQUENCE
+Vitvi05g04046	ARF	Belongs to the small GTPase superfamily. Arf family; Beta-xylosidase alpha-L-arabinofuranosidase
+Vitvi05g04081	MADS	AGL80_14 | Agamous-like MADS-box protein
+Vitvi05g04084	HSF	Belongs to the eukaryotic ribosomal protein eS21 family | Heat shock factor-binding protein 1-like
+Vitvi05g04392	WOX	wuschel-related homeobox
+Vitvi06g00007	NAC	(NAC) domain-containing protein
+Vitvi06g00008	GRAS	GAMT2_1 | gibberellic acid methyltransferase
+Vitvi06g00024	MYB	isoform X1; MYB-CC type transfactor, LHEQLE motif
+Vitvi06g00059	MYB	MYB5B | Transcription repressor
+Vitvi06g00166	EIL	ETHYLENE INSENSITIVE 3-like 3 protein
+Vitvi06g00187	AP2/ERF	AP2-03 | AP2-like ethylene-responsive transcription factor
+Vitvi06g00200	MYB	Myb/SANT-like DNA-binding domain
+Vitvi06g00214	MYB	MYB185 | transcription factor
+Vitvi06g00245	MYB	Myb-like DNA-binding domain
+Vitvi06g00272	ARF	Auxin response factors (ARFs) are transcriptional factors that bind specifically to the DNA sequence 5'-TGTCTC-3' found in the auxin-responsive promoter elements (AuxREs)
+Vitvi06g00276	HD-ZIP	homeobox-leucine zipper protein (REV)
+Vitvi06g00305	NAC	NAC domain-containing protein | ONAC010_3
+Vitvi06g00311	ARF	Auxin response factors (ARFs) are transcriptional factors that bind specifically to the DNA sequence 5'-TGTCTC-3' found in the auxin-responsive promoter elements (AuxREs) (ARF4)
+Vitvi06g00334	NAC	(NAC) domain-containing protein
+Vitvi06g00345	Dof	dof zinc finger protein
+Vitvi06g00380	WOX	WOX3_1 | wuschel-related homeobox
+Vitvi06g00414	MYB	MYB187 | Transcription factor
+Vitvi06g00445	WOX	Wuschel-related homeobox (WOX2)
+Vitvi06g00449	Dof	dof zinc finger protein
+Vitvi06g00489	GRAS	Belongs to the GRAS family
+Vitvi06g00490	GRAS	Belongs to the GRAS family
+Vitvi06g00491	GRAS	Belongs to the GRAS family
+Vitvi06g00492	GRAS	Belongs to the GRAS family
+Vitvi06g00611	MYB	MYB183 | transcription factor
+Vitvi06g00686	MYB	Myb-like DNA-binding domain
+Vitvi06g00707	CO-like	Zinc finger protein CONSTANS-like
+Vitvi06g00741	WRKY	WRKY transcription factor (WRKY25)
+Vitvi06g00972	YABBY	axial regulator YABBY
+Vitvi06g01036	EIL	ETHYLENE INSENSITIVE 3-like (EIN3)
+Vitvi06g01048	FAR1	Protein FAR1-RELATED SEQUENCE
+Vitvi06g01133	GRAS	Belongs to the GRAS family | SCL3_4
+Vitvi06g01139	MYB	MYB159 | Transcription factor
+Vitvi06g01321	MYB	MYB149 | MYB36_0 | transcription factor
+Vitvi06g01361	PLATZ	PLATZ transcription factor family protein
+Vitvi06g01384	NAC	NAC68_6 | No apical meristem (NAM) protein
+Vitvi06g01411	AP2/ERF	DREB1D_6 | Dehydration-responsive element-binding protein (OsDREB1F)
+Vitvi06g01414	AP2/ERF	DREB1D_3 | Dehydration-responsive element-binding protein (OsDREB1F)
+Vitvi06g01515	NAC	NAC domain-containing protein | NAC090_1
+Vitvi06g01536	NAC	NAC domain-containing protein
+Vitvi06g01569	GRAS	Belongs to the GRAS family
+Vitvi06g01574	WRKY	WRKY DNA -binding domain
+Vitvi06g01610	GATA	GATA zinc finger
+Vitvi06g01639	NAC	NAC domain-containing protein
+Vitvi06g01641	NAC	NAC domain-containing protein
+Vitvi06g01676	CO-like	Zinc finger protein CONSTANS-like
+Vitvi06g01738	NAC	NAC domain-containing protein
+Vitvi06g01861	C2H2	C2H2-type zinc finger
+Vitvi06g04036	GATA	GATA transcription factor | GATA20_2
+Vitvi06g04061	MYB	Myb/SANT-like DNA-binding domain
+Vitvi06g04075	NAC	NAC domain-containing protein
+Vitvi06g04078	NAC	NAC domain-containing protein
+Vitvi06g04079	NAC	NAC domain-containing protein
+Vitvi06g04080	NAC	NAC domain-containing protein
+Vitvi06g04095	GATA	GATA zinc finger; Protein-tyrosine
+Vitvi06g04165	GRAS	Belongs to the GRAS family
+Vitvi07g00002	bHLH	BHLH3 | transcription factor
+Vitvi07g00026	WRKY	WRKY Transcription Factor (WRKY21)
+Vitvi07g00238	ARF	Auxin response factors (ARFs) are transcriptional factors that bind specifically to the DNA sequence 5'-TGTCTC-3' found in the auxin-responsive promoter elements (AuxREs)
+Vitvi07g00267	HB-other	homeobox protein
+Vitvi07g00357	AP2/ERF	ERF057 | ERF1 | ethylene-responsive transcription factor
+Vitvi07g00371	MYB	Myb/SANT-like DNA-binding domain
+Vitvi07g00384	FAR1	Protein FAR1-RELATED SEQUENCE 11-like
+Vitvi07g00393	MYB	transcription factor (MYB12)
+Vitvi07g00413	bZIP	Ocs element-binding factor | bZIPC22
+Vitvi07g00418	GRAS	Belongs to the GRAS family
+Vitvi07g00421	WRKY	WRKY Transcription Factor
+Vitvi07g00434	WRKY	Transcription factor (WRKY23)
+Vitvi07g00455	MYB	MYB108B | transcription factor
+Vitvi07g00464	ARF	Belongs to the small GTPase superfamily. Arf family
+Vitvi07g00515	MYB	MYB55A | MYB61_3 | Transcription factor
+Vitvi07g00523	WRKY	WRKY transcription factor (WRKY47)
+Vitvi07g00590	AP2/ERF	ERF098_2 | ethylene-responsive transcription factor
+Vitvi07g00591	AP2/ERF	ERF1B_5 | ethylene-responsive transcription factor
+Vitvi07g00598	MYB	MYB14 | Myb-related protein
+Vitvi07g00619	NAC	NAC domain-containing protein 21
+Vitvi07g00627	GRAS	Belongs to the GRAS family
+Vitvi07g00941	MYB	ASIL2_4 | Myb/SANT-like DNA-binding domain
+Vitvi07g01198	FAR1	protein FAR1-RELATED SEQUENCE
+Vitvi07g01199	FAR1	protein FAR1-RELATED SEQUENCE
+Vitvi07g01234	ARF	Belongs to the small GTPase superfamily. Arf family
+Vitvi07g01298	Dof	DOF3.4_1 | dof zinc finger protein
+Vitvi07g01306	Dof	Dof zinc finger protein
+Vitvi07g01325	MYB	Myb-like DNA-binding domain
+Vitvi07g01401	Dof	dof zinc finger protein
+Vitvi07g01419	AP2/ERF	AP2-16 | AP2-like ethylene-responsive transcription factor
+Vitvi07g01441	MADS	MADS-box protein
+Vitvi07g01475	bHLH	BHLH96_2
+Vitvi07g01488	HD-ZIP	ATHB-6 | Homeobox-leucine zipper protein
+Vitvi07g01516	MADS	MADS-box transcription factor
+Vitvi07g01577	ARF	Belongs to the small GTPase superfamily. Arf family
+Vitvi07g01612	GRAS	Belongs to the GRAS family | SCL32_3
+Vitvi07g01676	MYB	MYB172 | transcription factor
+Vitvi07g01682	ARF	Belongs to the small GTPase superfamily. Arf family
+Vitvi07g01694	WRKY	WRKY Transcription Factor
+Vitvi07g01702	AP2/ERF	ERF008 | ethylene-responsive transcription factor
+Vitvi07g01706	AP2/ERF	AP2-13 | AP2_0 | Floral homeotic protein APETALA (AP2)
+Vitvi07g01749	HSF	HSF24_1 | heat shock factor
+Vitvi07g01755	AP2/ERF	ERF109_0 | ethylene-responsive transcription factor
+Vitvi07g01860	WRKY	WRKY Transcription Factor (WRKY13) | WRKY13_1
+Vitvi07g01929	NAC	NAC002_0
+Vitvi07g01957	MYB	Myb/SANT-like DNA-binding domain
+Vitvi07g02009	MYB	MYB3 | transcription
+Vitvi07g02069	AP2/ERF	ERF109_2 | ethylene-responsive transcription factor
+Vitvi07g02071	MADS	AGL62_8 | MADS
+Vitvi07g02073	GRAS	Belongs to the GRAS family
+Vitvi07g02075	MYB	MYB16_2 | transcription factor
+Vitvi07g02163	NAC	(NAC) domain-containing protein
+Vitvi07g02194	HSF	Heat shock factor binding protein 1
+Vitvi07g02214	GATA	GATA transcription factor
+Vitvi07g02480	FAR1	Protein FAR1-RELATED SEQUENCE
+Vitvi07g02482	CAMTA	calmodulin-binding transcription activator; Protein of unknown function (DUF3755)
+Vitvi07g02613	bHLH	BHLH93_4 | transcription factor
+Vitvi07g02707	MYB	Myb/SANT-like DNA-binding domain
+Vitvi07g02894	MYB	Myb-like protein X
+Vitvi07g03055	MYB	MYB148 | RAX3_2 | transcription factor
+Vitvi07g03056	HD-ZIP	homeobox-leucine zipper protein (HAT9)
+Vitvi07g03063	MYB	Myb-like protein X
+Vitvi07g03065	MADS	Agamous-like MADS-box protein
+Vitvi07g04055	ARF	Auxin response factors (ARFs) are transcriptional factors that bind specifically to the DNA sequence 5'-TGTCTC-3' found in the auxin-responsive promoter elements (AuxREs)
+Vitvi07g04280	HD-ZIP	Homeobox-leucine zipper protein ANTHOCYANINLESS
+Vitvi07g04307	ARF	Belongs to the small GTPase superfamily. Arf family; Mitogen-Activated Protein Kinase Kinase Kinase
+Vitvi07g04603	bHLH	BHLH131 | transcription factor
+Vitvi07g04782	WRKY	WRKY Transcription Factor
+Vitvi07g04783	NAC	(NAC) domain-containing protein
+Vitvi08g00007	GRAS	Belongs to the GRAS family (SCR)
+Vitvi08g00069	MYB	MYB60 | Myb-related protein (MYB60)
+Vitvi08g00107	MYB	MYB167 | transcription factor
+Vitvi08g00108	WOX	WOX11_0 | wuschel-related homeobox (WOX11)
+Vitvi08g00110	Dof	CDF2_3 | Cyclic dof factor
+Vitvi08g00177	CAMTA	Nucleolar GTP-binding protein; calmodulin-binding transcription activator
+Vitvi08g00274	YABBY	YABBY protein
+Vitvi08g00658	Trihelix	Trihelix transcription factor
+Vitvi08g00719	bHLH	BHLH140_1 | Helix-loop-helix DNA-binding domain
+Vitvi08g00746	GRAS	Belongs to the GRAS family | NSP2_4
+Vitvi08g00772	BES1	BES1/BZR1 plant transcription factor, N-terminal
+Vitvi08g00793	WRKY	WRKY transcription factor (WRKY33)
+Vitvi08g00868	WRKY	WRKY Transcription Factor
+Vitvi08g00891	FAR1	Protein FAR1-RELATED SEQUENCE
+Vitvi08g01033	ARF	Auxin response factors (ARFs) are transcriptional factors that bind specifically to the DNA sequence 5'-TGTCTC-3' found in the auxin-responsive promoter elements (AuxREs)
+Vitvi08g01052	NAC	NAC domain-containing protein | NAC025_2
+Vitvi08g01134	WRKY	WRKY Transcription Factor
+Vitvi08g01186	Dof	DOF3.6_4 | dof zinc finger protein
+Vitvi08g01214	GRAS	Belongs to the GRAS family
+Vitvi08g01221	WRKY	WRKY Transcription Factor (WRKY49)
+Vitvi08g01298	MYB	MYB176 | Transcription factor
+Vitvi08g01391	OFP	OFP6_1 | transcription repressor
+Vitvi08g01392	OFP	OFP13_2 | transcription repressor
+Vitvi08g01426	NAC	NAC domain-containing protein 90-like
+Vitvi08g01501	AP2/ERF	DREB1F_2 | Dehydration-responsive element-binding protein
+Vitvi08g01505	Trihelix	Trihelix transcription factor (PTL)
+Vitvi08g01513	HSF	Heat Stress Transcription Factor (HSFA3)
+Vitvi08g01540	MYB	Myb/SANT-like DNA-binding domain
+Vitvi08g01543	HD-ZIP	homeobox-leucine zipper protein
+Vitvi08g01579	PLATZ	PLATZ transcription factor family protein
+Vitvi08g01607	MYB	MYB27 | transcription factor
+Vitvi08g01623	MYB	MYB150 | MYB36_5 | transcription factor
+Vitvi08g01733	FAR1	Protein FAR1-RELATED SEQUENCE 5-like
+Vitvi08g01752	HD-ZIP	HAT14_1 | homeobox-leucine zipper protein (HAT14)
+Vitvi08g01831	GATA	GATA transcription factor | GATA9_3
+Vitvi08g01841	NAC	(NAC) domain-containing protein | NAC100_0 | NAC61
+Vitvi08g01843	NAC	NAC047_6
+Vitvi08g01861	AP2/ERF	AP2-like ethylene-responsive transcription factor
+Vitvi08g01919	AP2/ERF	AP2-like ethylene-responsive transcription factor
+Vitvi08g01920	AP2/ERF	AP2-like ethylene-responsive transcription factor
+Vitvi08g01931	HSF	HSFB3_0 | Heat Stress Transcription Factor
+Vitvi08g01935	MADS	Agamous-like MADS-box protein
+Vitvi08g01966	AP2/ERF	DREB2F_2 | Dehydration-responsive element-binding protein
+Vitvi08g01967	MADS	AGL80_19 | MADS-box transcription factor PHERES 2-like
+Vitvi08g01968	MADS	MADS
+Vitvi08g01969	GRAS	Belongs to the GRAS family
+Vitvi08g02190	AP2/ERF	CBF5_1 | H ACA ribonucleoprotein complex subunit
+Vitvi08g02196	MYB	Myb-related protein (MYB3R-5)
+Vitvi08g04121	GRAS	Belongs to the GRAS family
+Vitvi08g04221	MYB	MYB91A | Transcription factor
+Vitvi08g04335	MYB	Myb/SANT-like DNA-binding domain
+Vitvi08g04426	NAC	NAC domain-containing protein 67-like
+Vitvi08g04436	NAC	CARPO | NAC transcription factor
+Vitvi09g00108	AP2/ERF	AP2-10 | AP2-like ethylene-responsive transcription factor
+Vitvi09g00110	MYB	MYBPAL3 | transcription factor
+Vitvi09g00112	MYB	MYBPA5 | transcription factor
+Vitvi09g00113	MYB	MYBPA6 | transcription
+Vitvi09g00142	MYB	MYB26 | transcription factor
+Vitvi09g00210	Dof	DOF1.7_1 | dof zinc finger protein
+Vitvi09g00310	HD-ZIP	homeobox-leucine zipper protein
+Vitvi09g00311	GATA	Transcriptional activator that specifically binds 5'- GATA-3' or 5'-GAT-3' motifs within gene promoters
+Vitvi09g00323	AP2/ERF	DREB3_3 | transcription factor
+Vitvi09g00339	bHLH	Transcription factor bHLH68-like
+Vitvi09g00363	HD-ZIP	Homeobox-leucine zipper protein GLABRA
+Vitvi09g00650	FAR1	Protein FAR1-RELATED SEQUENCE
+Vitvi09g00837	AP2/ERF	ERF003_5 | ethylene-responsive transcription factor
+Vitvi09g01008	MYB	MYB family transcription factor
+Vitvi09g01122	WRKY	WRKY Transcription Factor (WRKY40)
+Vitvi09g01269	AP2/ERF	AP2-06 | AP2-like ethylene-responsive transcription factor
+Vitvi09g01352	GATA	GATA transcription factor
+Vitvi09g01459	MYB	MYB family transcription factor
+Vitvi09g01487	GRAS	Belongs to the GRAS family
+Vitvi09g01677	FAR1	Protein FAR1-RELATED SEQUENCE
+Vitvi09g04011	MYB	Myb/SANT-like DNA-binding domain
+Vitvi09g04200	FAR1	Protein FAR1-RELATED SEQUENCE
+Vitvi09g04520	WRKY	WRKY transcription factor
+Vitvi09g04521	WRKY	WRKY transcription factor
+Vitvi10g00033	HD-ZIP	PDF2_0 | homeobox-leucine zipper protein
+Vitvi10g00063	WRKY	WRKY Transcription Factor | WRKY6_2
+Vitvi10g00124	HB-other	homeobox protein
+Vitvi10g00130	OFP	transcription repressor OFP9
+Vitvi10g00219	CO-like	Zinc finger protein CONSTANS-like
+Vitvi10g00230	FAR1	protein FAR1-RELATED SEQUENCE
+Vitvi10g00270	WRKY	WRKY Transcription Factor
+Vitvi10g00271	GRAS	Belongs to the GRAS family (SCL13) | SCL13_0
+Vitvi10g00301	MYB	Myb family transcription factor
+Vitvi10g00302	MYB	MYB family transcription factor
+Vitvi10g00345	MYB	MYB136 | Myb-related protein
+Vitvi10g00444	Dof	dof zinc finger protein
+Vitvi10g00479	Dof	DOF5.3_1 | dof zinc finger protein
+Vitvi10g00480	Dof	dof zinc finger protein
+Vitvi10g00505	NAC	(NAC) domain-containing protein
+Vitvi10g00510	ARF	Auxin response factors (ARFs) are transcriptional factors that bind specifically to the DNA sequence 5'-TGTCTC-3' found in the auxin-responsive promoter elements (AuxREs) (ARF3)
+Vitvi10g00519	WOX	WOX9_1 | Wuschel-related homeobox
+Vitvi10g00581	Dof	dof zinc finger protein
+Vitvi10g00618	WRKY	WRKY Transcription Factor (WRKY65)
+Vitvi10g00632	OFP	OFP5_1 | transcription repressor
+Vitvi10g00636	BES1	BES1 BZR1 homolog protein
+Vitvi10g00732	WRKY	WRKY Transcription Factor (WRKY28) | WRKY28_3
+Vitvi10g00744	bHLH	BHLH144 | transcription factor
+Vitvi10g00842	MADS	MADS
+Vitvi10g00854	ARF	Auxin response factors (ARFs) are transcriptional factors that bind specifically to the DNA sequence 5'-TGTCTC-3' found in the auxin-responsive promoter elements (AuxREs)
+Vitvi10g00913	HD-ZIP	HOX32_1 | homeobox-leucine zipper protein
+Vitvi10g01078	WRKY	WRKY Transcription Factor (WRKY14)
+Vitvi10g01122	LSD	LSD1 zinc finger
+Vitvi10g01395	MADS	MADS-box transcription factor
+Vitvi10g01465	E2F/DP	E2F-associated phosphoprotein | Eapp
+Vitvi10g01588	MADS	AGL62_17 | Agamous-like MADS-box protein
+Vitvi10g01589	MADS	MADS
+Vitvi10g01590	MADS	MADS
+Vitvi10g01591	MADS	MADS
+Vitvi10g01592	MADS	MADS
+Vitvi10g01593	MADS	AGL62_16 | Agamous-like MADS-box protein
+Vitvi10g01608	MYB	CPC_9 | MYB-like transcription factor ETC1
+Vitvi10g01773	HD-ZIP	ATHB-52_1 | homeobox-leucine zipper protein
+Vitvi10g01793	MYB	MYB family transcription factor
+Vitvi10g01901	BES1	BES1 BZR1 homolog protein
+Vitvi10g02271	Trihelix	Trihelix transcription factor
+Vitvi10g04296	Dof	dof zinc finger protein
+Vitvi10g04375	HD-ZIP	homeobox-leucine zipper protein
+Vitvi11g00043	ARF	Auxin response factors (ARFs) are transcriptional factors that bind specifically to the DNA sequence 5'-TGTCTC-3' found in the auxin-responsive promoter elements (AuxREs)
+Vitvi11g00045	AP2/ERF	ERF017_3 | transcription factor
+Vitvi11g00097	MYB	MYBPAR | Transcription factor
+Vitvi11g00098	MYB	MYBPA4 | transcription
+Vitvi11g00165	bHLH	transcription factor bHLH041
+Vitvi11g00180	GATA	GATA transcription factor | GATA22_2
+Vitvi11g00228	MYB	MYB154 | transcription factor
+Vitvi11g00241	NAC	(NAC) domain-containing protein | NAC075_1
+Vitvi11g00303	bHLH	BHLH68_3 | transcription factor
+Vitvi11g00320	MYB	Myb-related protein
+Vitvi11g00337	OFP	OFP8_0 | Transcriptional repressor, ovate
+Vitvi11g00339	HSF	HSFC1_0 | Heat Stress Transcription Factor
+Vitvi11g00353	ARF	ARF guanine-nucleotide exchange factor
+Vitvi11g00406	CAMTA	calmodulin-binding transcription activator; Zinc finger CCCH domain-containing protein
+Vitvi11g00409	GRAS	Belongs to the GRAS family | GAI_1
+Vitvi11g00475	EIL	EIN3-binding F-box protein
+Vitvi11g00492	YABBY	axial regulator YABBY
+Vitvi11g00499	MYB	MYB82B | transcription factor
+Vitvi11g00601	HB-other	Homeobox protein knotted-1-like
+Vitvi11g00678	AP2/ERF	AP2 ERF and B3 domain-containing transcription factor
+Vitvi11g00694	WRKY	WRKY Transcription Factor (WRKY32)
+Vitvi11g00798	AP2/ERF	AP2-01 | AP2-like ethylene-responsive transcription factor
+Vitvi11g00920	ARF	Auxin response factors (ARFs) are transcriptional factors that bind specifically to the DNA sequence 5'-TGTCTC-3' found in the auxin-responsive promoter elements (AuxREs)
+Vitvi11g01188	WRKY	WRKY Transcription Factor
+Vitvi11g01231	AP2/ERF	AP2-09 | AP2-like ethylene-responsive transcription factor AIL5
+Vitvi11g01283	MYB	MYB151 | transcription factor
+Vitvi11g01301	ARF	Belongs to the small GTPase superfamily. Arf family
+Vitvi11g01309	CO-like	Zinc finger protein CONSTANS-like
+Vitvi11g01323	MYB	MYB180 | transcription factor
+Vitvi12g00001	CAMTA	serine threonine-protein phosphatase; calmodulin-binding transcription activator
+Vitvi12g00019	MADS	Floral homeotic protein (AG) | MADS1
+Vitvi12g00045	CAMTA	; calmodulin-binding transcription activator
+Vitvi12g00048	WRKY	WRKY Transcription Factor
+Vitvi12g00102	ARF	Auxin response factors (ARFs) are transcriptional factors that bind specifically to the DNA sequence 5'-TGTCTC-3' found in the auxin-responsive promoter elements (AuxREs) (ARF6)
+Vitvi12g00115	GATA	Allows the formation of correctly charged Gln-tRNA(Gln) through the transamidation of misacylated Glu-tRNA(Gln) in chloroplasts and mitochondria. The reaction takes place in the presence of glutamine 
+Vitvi12g00148	WRKY	DNA binding domain (WRKY69)
+Vitvi12g00170	CAMTA	calmodulin-binding transcription activator; Multiprotein-bridging factor
+Vitvi12g00177	MYB	MYB family transcription factor
+Vitvi12g00182	MYB	Alcohol dehydrogenase transcription factor Myb/SANT-like
+Vitvi12g00200	bHLH	Transcription factor bHLH30-like
+Vitvi12g00219	TCP	TCP family transcription factor
+Vitvi12g00255	NAC	(NAC) domain-containing protein | SND2
+Vitvi12g00376	MYB	MYB101 | MYB160 | transcription factor
+Vitvi12g00388	WRKY	WRKY Transcription Factor
+Vitvi12g00424	HB-other	homeobox protein
+Vitvi12g00451	AP2/ERF	ERF3_5 | ethylene-responsive transcription factor
+Vitvi12g00522	HD-ZIP	homeobox-leucine zipper protein
+Vitvi12g00559	MADS	MADS
+Vitvi12g00571	GRAS	Belongs to the GRAS family
+Vitvi12g00625	MYB	MYB137 | MYB15_5 | Myb-related protein Myb4-like
+Vitvi12g00626	MYB	MYB138 | Myb-related protein
+Vitvi12g00664	WRKY	WRKY Transcription Factor
+Vitvi12g00665	GRAS	Belongs to the GRAS family (PAT1) | PAT1
+Vitvi12g00713	FAR1	protein FAR1-RELATED SEQUENCE
+Vitvi12g00719	NF-Y	Nuclear transcription factor Y subunit (NF-YB3)
+Vitvi12g00757	CO-like	Zinc finger protein CONSTANS-like
+Vitvi12g01199	MADS	Belongs to the protein kinase superfamily. Ser Thr protein kinase family | MADS-box protein SOC1-like
+Vitvi12g01655	NAC	NAC104_2
+Vitvi12g01676	WRKY	WRKY Transcription Factor (WRKY9)
+Vitvi12g02073	FAR1	Protein FAR1-RELATED SEQUENCE
+Vitvi12g02122	ARF	Auxin response factors (ARFs) are transcriptional factors that bind specifically to the DNA sequence 5'-TGTCTC-3' found in the auxin-responsive promoter elements (AuxREs)
+Vitvi12g02150	NAC	NAC domain-containing protein
+Vitvi12g02204	MYB	MYB family transcription factor; Zinc knuckle family protein
+Vitvi12g02510	MYB	Myb family transcription factor; Myb-like DNA-binding domain containing protein; Reverse transcriptase (RNA-dependent DNA polymerase)
+Vitvi12g04129	WRKY	WRKY transcription factor
+Vitvi12g04209	MYB	Myb/SANT-like DNA-binding domain
+Vitvi12g04210	MYB	Myb/SANT-like DNA-binding domain
+Vitvi12g04306	GATA	GATA zinc finger
+Vitvi12g04651	NAC	NAC transcription factor
+Vitvi13g00076	MYB	MYB173 | Transcription factor
+Vitvi13g00088	MYB	Myb-like DNA-binding domain
+Vitvi13g00189	WRKY	WRKY Transcription Factor (WRKY55) | WRKY55_1
+Vitvi13g00298	Dof	dof zinc finger protein
+Vitvi13g00311	GRAS	Belongs to the GRAS family
+Vitvi13g00312	GRAS	Belongs to the GRAS family
+Vitvi13g00313	GRAS	GRAS domain family
+Vitvi13g00314	GRAS	Belongs to the GRAS family | SCL14_1
+Vitvi13g00494	MYB	MYB177 | Transcription factor
+Vitvi13g00529	AP2/ERF	AP2-11 | Transcription factor
+Vitvi13g00609	HD-ZIP	homeobox-leucine zipper protein
+Vitvi13g00614	GATA	Transcriptional activator that specifically binds 5'- GATA-3' or 5'-GAT-3' motifs within gene promoters
+Vitvi13g00698	NAC	(NAC) domain-containing protein
+Vitvi13g00699	NAC	(NAC) domain-containing protein
+Vitvi13g00740	Trihelix	Trihelix transcription factor
+Vitvi13g01001	OFP	OFP7 | transcription repressor
+Vitvi13g01043	bZIP	BZIP protein
+Vitvi13g01126	EIL	EIN3_1 | ETHYLENE INSENSITIVE 3-like (EIL1)
+Vitvi13g01139	FAR1	Protein FAR1-RELATED SEQUENCE
+Vitvi13g01245	ARF	Putative GTP-ase activating proteins for the small GTPase, ARF
+Vitvi13g01254	MYB	KIX domain | Myb/SANT-like DNA-binding domain
+Vitvi13g01291	NAC	NACA_0 | Nascent polypeptide-associated complex subunit alpha-like protein
+Vitvi13g01556	GRAS	Belongs to the GRAS family | SCL3_3
+Vitvi13g01609	bZIP	BZIP23_2 | Basic region leucine zipper
+Vitvi13g01737	MYB	MYB186 | transcription factor
+Vitvi13g01764	bHLH	BHLH130_4
+Vitvi13g01823	HD-ZIP	HAT14_0 | homeobox-leucine zipper protein
+Vitvi13g01861	MADS	Agamous-like MADS-box protein AGL15
+Vitvi13g01865	GRAS	Belongs to the GRAS family
+Vitvi13g01895	HD-ZIP	homeobox-leucine zipper protein
+Vitvi13g01916	WRKY	WRKY Transcription Factor (WRKY54)
+Vitvi13g02032	MYB	Myb/SANT-like DNA-binding domain
+Vitvi13g02039	WOX	WUSCHEL-related homeobox (WOX5)
+Vitvi13g02058	ARF	Auxin response factors (ARFs) are transcriptional factors that bind specifically to the DNA sequence 5'-TGTCTC-3' found in the auxin-responsive promoter elements (AuxREs)
+Vitvi13g04103	GRAS	GRAS domain family
+Vitvi13g04202	MADS	Agamous-like MADS-box protein AGL62
+Vitvi13g04208	MADS	Agamous-like MADS-box protein
+Vitvi13g04618	MYB	Myb/SANT-like DNA-binding domain
+Vitvi13g04798	MYB	MYB161 | Transcription factor (GAMYB)
+Vitvi14g00026	MADS	AGL80_4 | Agamous-like MADS-box protein
+Vitvi14g00093	HB-other	Homeobox protein knotted-1-like
+Vitvi14g00094	bZIP	BZIP53_5
+Vitvi14g00123	GATA	GATA transcription factor | GATA16_2
+Vitvi14g00266	MYB	Myb/SANT-like DNA-binding domain
+Vitvi14g00277	bHLH	BHLH96_4 | transcription factor
+Vitvi14g00433	Trihelix	Trihelix transcription factor
+Vitvi14g00465	HD-ZIP	homeobox-leucine zipper protein
+Vitvi14g00540	WRKY	WRKY Transcription Factor (WRKY39) | WRKY39
+Vitvi14g00612	MYB	MYB135 | Myb-related protein
+Vitvi14g00841	GRAS	Belongs to the GRAS family (GAI)
+Vitvi14g00901	ARF	Belongs to the small GTPase superfamily. Arf family
+Vitvi14g00925	MYB	MYBA7 | Transcription factor
+Vitvi14g00948	FAR1	Protein FAR1-RELATED SEQUENCE 5-like
+Vitvi14g00974	MYB	MYBC2-L3 | Myb-like DNA-binding domain
+Vitvi14g01247	MYB	MYB98 | Transcription factor
+Vitvi14g01248	AP2/ERF	AP2 ERF and B3 domain-containing transcription (RAV1)
+Vitvi14g01296	CO-like	Zinc finger protein CONSTANS-like (COL1)
+Vitvi14g01302	bZIP	BZIP43_0 | Basic leucine zipper
+Vitvi14g01333	MYB	DNA-binding transcription factor activity; Myb-like DNA-binding domain
+Vitvi14g01344	MADS	MADS-box protein (AGL2) | MADS2
+Vitvi14g01346	MYB	MYB121 | Transcription factor
+Vitvi14g01348	GRAS	Belongs to the GRAS family
+Vitvi14g01458	AP2/ERF	ERF113_1 | transcription factor
+Vitvi14g01487	CO-like	Zinc finger protein CONSTANS-like
+Vitvi14g01499	NAC	NAC domain-containing protein | NAC083_5
+Vitvi14g01510	GRAS	Belongs to the GRAS family
+Vitvi14g01523	WRKY	WRKY Transcription Factor | WRKY43
+Vitvi14g01602	Trihelix	Trihelix transcription factor
+Vitvi14g01615	MYB	MYB40 | Myb-related protein
+Vitvi14g01622	FAR1	Protein FAR1-RELATED SEQUENCE 5-like
+Vitvi14g01634	CO-like	COL16_2 | Zinc finger protein CONSTANS-like
+Vitvi14g01740	MYB	Myb-like DNA-binding domain
+Vitvi14g01748	ARF	Belongs to the small GTPase superfamily. Arf family
+Vitvi14g01750	MYB	MYB24 | Myb-related protein (MYB24)
+Vitvi14g01786	HD-ZIP	homeobox-leucine zipper protein (hb-1)
+Vitvi14g01845	MYB	MYB35A | transcription factor
+Vitvi14g01870	E2F/DP	E2F transcription factor-like
+Vitvi14g01902	AP2/ERF	AP2-02 | WRI1_4 | ethylene-responsive transcription factor
+Vitvi14g01907	WRKY	WRKY transcription factor (WRKY72)
+Vitvi14g01922	HD-ZIP	Homeobox-leucine zipper protein
+Vitvi14g01930	bHLH	BHLH154_0
+Vitvi14g01960	MYB	Myb-related protein
+Vitvi14g01973	Dof	Cyclic dof factor
+Vitvi14g01976	MYB	MYB168 | transcription factor
+Vitvi14g01985	NAC	(NAC) domain-containing protein | NAC11
+Vitvi14g01987	MYB	MYB141 | transcription factor
+Vitvi14g02007	WRKY	WRKY Transcription Factor
+Vitvi14g02030	FAR1	Protein FAR1-RELATED SEQUENCE
+Vitvi14g02033	C2H2	C2H2-type zinc finger
+Vitvi14g02430	MYB	MYB189 | ODORANT1-like
+Vitvi14g02454	ARF	Belongs to the small GTPase superfamily. Arf family
+Vitvi14g02733	CAMTA	calmodulin-binding transcription activator
+Vitvi14g02836	AP2/ERF	CBF1
+Vitvi14g03020	MYB	MYB156 | transcription factor (MYB66)
+Vitvi14g04101	HD-ZIP	homeobox-leucine zipper protein
+Vitvi14g04188	HD-ZIP	homeobox-leucine zipper protein
+Vitvi14g04716	bHLH	Transcription factor bHLH130-like
+Vitvi14g04719	NAC	(NAC) domain-containing protein
+Vitvi15g00225	MADS	MADS-box protein; transcription regulatory region sequence-specific DNA binding | SVP3
+Vitvi15g00539	WRKY	WRKY transcription factor (WRKY12)
+Vitvi15g00579	HD-ZIP	HAT3_0 | homeobox-leucine zipper protein
+Vitvi15g00594	MYB	MYB125 | transcription factor
+Vitvi15g00636	GATA	Transcriptional activator that specifically binds 5'- GATA-3' or 5'-GAT-3' motifs within gene promoters (GATA2)
+Vitvi15g00680	GRAS	Belongs to the GRAS family
+Vitvi15g00708	YABBY	YAB1_2 | axial regulator YABBY
+Vitvi15g00710	PLATZ	PLATZ transcription factor
+Vitvi15g00774	MADS	MADS-box protein (SOC1) | MADS8
+Vitvi15g00776	MADS	MADS-box transcription factor (AGL6) | MADS3
+Vitvi15g00839	HD-ZIP	homeobox-leucine zipper protein
+Vitvi15g00847	MYB	Myb-related protein
+Vitvi15g00889	NAC	NAC domain-containing protein | NAC043_2
+Vitvi15g00906	bHLH	BHLH14_1 | transcription factor
+Vitvi15g00912	HD-ZIP	homeobox-leucine zipper protein
+Vitvi15g00936	Dof	DOF3.7 | dof zinc finger protein
+Vitvi15g00938	MYB	MYB308_0 | MYBPA1 | transcription factor (MYBPA1)
+Vitvi15g00946	ARF	Auxin response factors (ARFs) are transcriptional factors that bind specifically to the DNA sequence 5'-TGTCTC-3' found in the auxin-responsive promoter elements (AuxREs) (ARF11)
+Vitvi15g00947	AP2/ERF	ERF023 | ethylene-responsive transcription factor
+Vitvi15g01003	WRKY	WRKY Transcription Factor
+Vitvi15g01087	WRKY	WRKY Transcription Factor (WRKY43) | WRKY24_1
+Vitvi15g01090	WRKY	WRKY Transcription Factor (WRKY22) | WRKY22_3
+Vitvi15g01161	MYB	MYB17A | transcription factor
+Vitvi15g01203	AP2/ERF	ERF2_10 | ethylene-responsive transcription factor
+Vitvi15g01212	MADS	Agamous-like MADS-box protein
+Vitvi15g01432	NAC	(NAC) domain-containing protein
+Vitvi15g01539	NAC	(NAC) domain-containing protein
+Vitvi15g01540	NAC	(NAC) domain-containing protein
+Vitvi15g01541	NAC	(NAC) domain-containing protein
+Vitvi15g01542	NAC	(NAC) domain-containing protein
+Vitvi15g01543	NAC	(NAC) domain-containing protein
+Vitvi15g01545	NAC	(NAC) domain-containing protein
+Vitvi15g01767	ARF	Auxin response factors (ARFs) are transcriptional factors that bind specifically to the DNA sequence 5'-TGTCTC-3' found in the auxin-responsive promoter elements (AuxREs)
+Vitvi15g04134	MADS	MADS
+Vitvi15g04464	NAC	(NAC) domain-containing protein
+Vitvi15g04466	NAC	(NAC) domain-containing protein
+Vitvi15g04514	bZIP	BZIP44_4 | Ocs element-binding factor
+Vitvi15g04521	AP2/ERF	AP2-like ethylene-responsive transcription factor
+Vitvi15g04655	MYB	MYB55B | MYB61_0 | Transcription factor
+Vitvi15g04687	NAC	(NAC) domain-containing protein
+Vitvi16g00083	PLATZ	PLATZ transcription factor family protein
+Vitvi16g00098	MYB	MYB181 | MYB39_2 | transcription factor
+Vitvi16g00114	HSF	Heat stress transcription factor (HSF3)
+Vitvi16g00125	MYB	MYB29_0 | RNA polymerase II transcription regulator recruiting activity
+Vitvi16g00126	WRKY	Transcription factor (WRKY23)
+Vitvi16g00129	MYB	MYB34_4 | RNA polymerase II transcription regulator recruiting activity
+Vitvi16g00349	AP2/ERF	ERF | ERF2_5 | transcription factor
+Vitvi16g00380	AP2/ERF	ERF5_27 | ethylene-responsive transcription factor (ERF5)
+Vitvi16g00441	MYB	MYB76 | transcription factor
+Vitvi16g00716	NAC	(NAC) domain-containing protein
+Vitvi16g00775	MYB	MYB191 | Myb-like DNA-binding domain
+Vitvi16g00894	MADS	MADS-box transcription factor (AGL6)
+Vitvi16g00898	MADS	MADS-box protein SOC1-like
+Vitvi16g00974	HD-ZIP	homeobox-leucine zipper protein
+Vitvi16g01015	MYB	MYB158 | transcription factor
+Vitvi16g01017	MYB	MYB17B | SANT  SWI3, ADA2, N-CoR and TFIIIB'' DNA-binding domains
+Vitvi16g01086	GRAS	Belongs to the GRAS family (SCL8)
+Vitvi16g01132	WRKY	WRKY Transcription Factor
+Vitvi16g01133	WRKY	WRKY Transcription Factor
+Vitvi16g01183	WRKY	WRKY Transcription Factor
+Vitvi16g01213	WRKY	WRKY Transcription Factor (WRKY30)
+Vitvi16g01327	NAC	(NAC) domain-containing protein
+Vitvi16g01362	HD-ZIP	homeobox-leucine zipper protein
+Vitvi16g01384	Dof	DOF4.6_0 | dof zinc finger protein
+Vitvi16g01402	RWP-RK	RWP-RK domain
+Vitvi16g01435	AP2/ERF	ERF5_13 | ethylene-responsive transcription factor
+Vitvi16g01437	AP2/ERF	ERF5_20 | ethylene-responsive transcription factor
+Vitvi16g01443	AP2/ERF	ERF5_11 | ethylene-responsive transcription factor
+Vitvi16g01524	MYB	MYB30_1
+Vitvi16g01539	ARF	Belongs to the small GTPase superfamily. Arf family
+Vitvi16g01846	TCP	TCP family transcription factor
+Vitvi16g02053	MYB	Myb SANT-like DNA-binding domain protein
+Vitvi16g04036	MYB	MYB10_1
+Vitvi16g04340	AP2/ERF	DREB1D_2
+Vitvi17g00029	MYB	Myb/SANT-like DNA-binding domain
+Vitvi17g00036	ARF	Auxin response factors (ARFs) are transcriptional factors that bind specifically to the DNA sequence 5'-TGTCTC-3' found in the auxin-responsive promoter elements (AuxREs)
+Vitvi17g00066	NAC	NAC transcription factor
+Vitvi17g00098	MADS	MADS-box transcription factor
+Vitvi17g00102	WRKY	WRKY Transcription Factor | WRKY52
+Vitvi17g00156	BBR-BPC	BBR/BPC2 | Protein BASIC PENTACYSTEINE2-like (BBR/BPC1)
+Vitvi17g00159	MYB	MYB169 | transcription factor
+Vitvi17g00216	WOX	Wuschel-related homeobox
+Vitvi17g00231	MYB	MYB7
+Vitvi17g00232	MYB	MYB6_1 | MYBC2-L2 | Myb-related protein 308-like
+Vitvi17g00238	MYB	Myb-like protein L
+Vitvi17g00309	MYB	MYB164 | transcription factor
+Vitvi17g00316	NAC	(NAC) domain-containing protein
+Vitvi17g00328	CO-like	COL16_0 | Zinc finger protein CONSTANS-like
+Vitvi17g00447	Dof	dof zinc finger protein
+Vitvi17g00471	MADS	MADS-box protein
+Vitvi17g00507	bHLH	BHLH79 | transcription factor
+Vitvi17g00510	MYB	MYB35B | transcription factor
+Vitvi17g00540	HD-ZIP	HAT5_3 | homeobox-leucine zipper protein
+Vitvi17g00556	WRKY	WRKY transcription factor
+Vitvi17g00598	MYB	MYB306_2 | MYB30A | Myb-related protein (MYB31)
+Vitvi17g00605	RWP-RK	RWP-RK domain
+Vitvi17g00611	Dof	Cyclic dof factor
+Vitvi17g00614	MADS	MADS-box protein
+Vitvi17g00622	NAC	(NAC) domain-containing protein
+Vitvi17g00623	MYB	MYB142 | transcription factor
+Vitvi17g00736	E2F/DP	E2F transcription factor-like E2FE (DEL1)
+Vitvi17g00770	MYB	bHLH-MYC and R2R3-MYB transcription factors N-terminal
+Vitvi17g00795	bHLH	BHLH167_4 | transcription factor
+Vitvi17g00809	Dof	dof zinc finger protein
+Vitvi17g00822	MYB	MYB157 | Transcription factor WER-like
+Vitvi17g00850	HB-other	Homeobox protein knotted-1-like
+Vitvi17g00888	HD-ZIP	homeobox-leucine zipper protein
+Vitvi17g00895	MYB	MYB147 | Myb-related protein
+Vitvi17g01040	GRAS	Belongs to the GRAS family
+Vitvi17g01050	Trihelix	Trihelix transcription factor
+Vitvi17g01227	NAC	NAC domain-containing protein
+Vitvi17g01232	HD-ZIP	Homeobox-leucine zipper protein
+Vitvi17g01358	HB-other	Homeobox protein knotted-1-like (FCL1)
+Vitvi17g04389	MYB	MYBC2-L4 | Myb-related protein
+Vitvi18g00036	bZIP	bZIP transcription factor
+Vitvi18g00039	FAR1	Protein FAR1-RELATED SEQUENCE
+Vitvi18g00084	WOX	WOX8_0 | wuschel-related homeobox
+Vitvi18g00192	MYB	Target of Myb protein
+Vitvi18g00221	MADS	Floral homeotic protein (PI) | MADS9 | PI
+Vitvi18g00300	GRAS	Belongs to the GRAS family
+Vitvi18g00337	ARF	Auxin response factors (ARFs) are transcriptional factors that bind specifically to the DNA sequence 5'-TGTCTC-3' found in the auxin-responsive promoter elements (AuxREs) (ARF17)
+Vitvi18g00361	MADS	Transcription factor; MADS-box transcription factor
+Vitvi18g00448	HD-ZIP	homeobox-leucine zipper protein
+Vitvi18g00463	bHLH	BHLH96_1 | transcription factor
+Vitvi18g00517	MADS	MADS-box protein
+Vitvi18g00537	GATA	GATA transcription factor (ZIM)
+Vitvi18g00538	GATA	GATA transcription factor
+Vitvi18g00553	MADS	MADS-box transcription factor; MADS
+Vitvi18g00602	HB-other	Homeobox protein knotted-1-like
+Vitvi18g00605	MYB	MYB152 | RAX3_4 | transcription factor
+Vitvi18g00618	AP2/ERF	AP2-19 | AP2-like ethylene-responsive transcription factor
+Vitvi18g00628	bZIP	BZIP4 | Ocs element-binding factor
+Vitvi18g00725	MYB	MYB174 | MYB44_9 | transcription factor
+Vitvi18g00739	MYB	bHLH-MYC and R2R3-MYB transcription factors N-terminal
+Vitvi18g00742	WRKY	WRKY Transcription Factor (WRKY7)
+Vitvi18g00757	WOX	WOX4_1 | Wuschel-related homeobox (WOX4)
+Vitvi18g00761	NAC	NAC domain-containing protein
+Vitvi18g00843	MYB	MYB175 | Transcription factor
+Vitvi18g00858	Dof	dof zinc finger protein
+Vitvi18g00937	AP2/ERF	ERF1-3_0 | eukaryotic peptide chain release factor subunit (ERF1-2)
+Vitvi18g00968	CAMTA	Maf-like protein; calmodulin-binding transcription activator
+Vitvi18g01005	bZIP	BZIP44_2 | Ocs element-binding factor
+Vitvi18g01086	ARF	Auxin response factors (ARFs) are transcriptional factors that bind specifically to the DNA sequence 5'-TGTCTC-3' found in the auxin-responsive promoter elements (AuxREs) (MP)
+Vitvi18g01101	MYB	Myb/SANT-like DNA-binding domain
+Vitvi18g01102	MYB	Myb/SANT-like DNA-binding domain
+Vitvi18g01209	MYB	MYB170 | MYB52_2 | transcription factor
+Vitvi18g01210	GRAS	Belongs to the GRAS family (SCL1) | SCL1_2
+Vitvi18g01254	Dof	dof zinc finger protein
+Vitvi18g01322	GRAS	Belongs to the GRAS family
+Vitvi18g01520	NAC	(NAC) domain-containing protein
+Vitvi18g01649	Trihelix	Trihelix transcription factor
+Vitvi18g01652	MYB	Myb/SANT-like DNA-binding domain
+Vitvi18g01678	AP2/ERF	eukaryotic peptide chain release factor subunit (ERF1-2)
+Vitvi18g01684	NAC	(NAC) domain-containing protein
+Vitvi18g01868	MYB	MYBC2-L6 | transcription
+Vitvi18g01884	FAR1	Protein FAR1-RELATED SEQUENCE 5-like
+Vitvi18g02011	NAC	NAC domain-containing protein
+Vitvi18g02133	MADS	AGL11 | Agamous-like MADS-box protein
+Vitvi18g02145	MADS	Agamous-like MADS-box protein AGL12
+Vitvi18g02191	AP2/ERF	ERF020_1 | ethylene-responsive transcription factor
+Vitvi18g02240	AP2/ERF	ERF021_1 | transcription factor
+Vitvi18g02241	AP2/ERF	ERF021_0 | transcription factor
+Vitvi18g02390	ARF	Auxin response factors (ARFs) are transcriptional factors that bind specifically to the DNA sequence 5'-TGTCTC-3' found in the auxin-responsive promoter elements (AuxREs)
+Vitvi18g02472	PLATZ	PLATZ transcription factor family protein
+Vitvi18g02489	RWP-RK	RWP-RK domain-containing protein
+Vitvi18g02732	NAC	NAC domain-containing protein
+Vitvi18g02939	HD-ZIP	homeobox-leucine zipper protein
+Vitvi18g03049	FAR1	Protein FAR1-RELATED SEQUENCE 5-like
+Vitvi18g03185	FAR1	Protein FAR1-RELATED SEQUENCE 5-like
+Vitvi18g04647	FAR1	Protein FAR1-RELATED SEQUENCE 5-like
+Vitvi18g04806	NAC	NAC domain-containing protein (NAC5) | NAC08
+Vitvi19g00198	MYB	bHLH-MYC and R2R3-MYB transcription factors N-terminal
+Vitvi19g00270	NAC	NAC domain-containing protein (NAC4) | NAC072_1
+Vitvi19g00271	NAC	NAC transcription factor
+Vitvi19g00367	bHLH	BHLH123_0 | transcription factor
+Vitvi19g00392	GRAS	Belongs to the GRAS family
+Vitvi19g00449	HD-ZIP	Homeobox-leucine zipper protein
+Vitvi19g00451	HD-ZIP	HDG2_4 | Homeobox-leucine zipper protein
+Vitvi19g00508	MYB	MYB162 | transcription factor
+Vitvi19g00530	WRKY	WRKY Transcription Factor
+Vitvi19g00558	AP2/ERF	ERF3_4 | ethylene-responsive transcription factor (ERF7)
+Vitvi19g00617	WRKY	Belongs to the Frigida family | WRKY Transcription Factor (WRKY20)
+Vitvi19g00619	GRAS	Belongs to the GRAS family | PAT2
+Vitvi19g00686	NF-Y	NFYB6_4 | emb 212,emb212,lec1,nf-yb9
+Vitvi19g00758	MYB	MYB80 | transcription factor
+Vitvi19g00932	GRAS	Belongs to the GRAS family (LAS)
+Vitvi19g01484	NAC	NAC domain-containing protein 21 | NAC021_0
+Vitvi19g01487	MADS	AGL62_3 | Agamous-like MADS-box protein
+Vitvi19g01491	MADS	Agamous-like MADS-box protein
+Vitvi19g01669	MYB	MYB139 | Myb-related protein
+Vitvi19g01706	GRAS	Belongs to the GRAS family
+Vitvi19g01742	MYB	APL_2 | MYB family transcription factor
+Vitvi19g01751	NAC	NAC domain-containing protein
+Vitvi19g01778	NAC	NAC domain-containing protein
+Vitvi19g01784	AP2/ERF	ERF4_2 | transcription factor
+Vitvi19g01785	MADS	AGL62_18 | Agamous-like MADS-box protein
+Vitvi19g01855	HD-ZIP	homeobox-leucine zipper protein
+Vitvi19g02067	NF-Y	emb 212,emb212,lec1,nf-yb9
+Vitvi19g02287	CO-like	Zinc finger protein CONSTANS-like
+Vitvi19g04010	MADS	MADS
+Vitvi19g04464	MADS	AGL62_5 | Agamous-like MADS-box protein
+Vitvi19g04652	WRKY	WRKY Transcription Factor (WRKY34)

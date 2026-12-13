@@ -1,0 +1,8 @@
+tf	target	sign	evidence	published_names
+Vitvi07g00598	STS	+	Holl2013_MYB14_activates_STS_promoters	VvMYB14 (VIT_07s0005g03340)
+Vitvi05g01733	STS	+	Holl2013_MYB15_activates_STS_promoters	VvMYB15 (VIT_05s0049g01020)
+Vitvi08g00793	STS	+	Vannozzi2018_WRKY24_activates_STS29_promoter;Liu2023_VqWRKY33_activates_VqNSTS3	VviWRKY24 (Vannozzi 2018) = VvWRKY33 (Merz 2015) = ortholog of VqWRKY33 (Liu 2023); VIT_08s0058g00690
+Vitvi01g01680	STS	-	Jiang2019_WRKY8_binds_MYB14_represses_STS;Mu2023_MYB30_MYB14_WRKY8_module	VvWRKY8 (Jiang 2019; protein XP_002275576.1) = VviWRKY03 (Vannozzi 2018); VIT_01s0010g03930
+Vitvi17g00581	STS	-	Mu2026_VviTCP14_RNAi_raises_STS	VviTCP14 (VIT_17s0000g06020)
+Vitvi04g00464	Vitvi07g00598	+	HY5_upstream_of_MYB14_light_UV	VvHY5 (VIT_04s0008g05210)
+Vitvi04g00464	Vitvi05g01733	+	HY5_upstream_of_MYB15_light_UV	VvHY5 (VIT_04s0008g05210)

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article and this software release."
+title: "grape_stilbene_meta: analysis code for a 13-study cross-species meta-analysis of grapevine stilbene regulation"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/ymou2506-sudo/grape_stilbene_meta"
+doi: 10.5281/zenodo.25119068
+authors:
+  - family-names: Yang
+    given-names: Xianlong
+    affiliation: "College of Horticulture, Gansu Agricultural University"
+  - family-names: Yang
+    given-names: Mingqiang
+    affiliation: "College of Landscape Architecture and Horticulture, Southwest Forestry University"
+preferred-citation:
+  type: article
+  title: "Conserved MYB–WRKY cis-regulatory grammar and candidate regulators of grapevine stilbene biosynthesis: a 13-study cross-species meta-analysis"
+  authors:
+    - family-names: Yang
+      given-names: Xianlong
+    - family-names: Yang
+      given-names: Mingqiang
+  status: submitted

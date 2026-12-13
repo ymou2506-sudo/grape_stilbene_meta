@@ -1,0 +1,19 @@
+run_accession	sample_accession	sample_alias	sample_title	experiment_title
+SRR11103285	SAMN14125130	S_C_6h	Plant sample from Vitis quinquangularis	Illumina HiSeq 2500 sequencing: S_C_6S_rep3
+SRR11103283	SAMN14125131	S_C_24h	Plant sample from Vitis quinquangularis	Illumina HiSeq 2500 sequencing: S_C_24S_rep2
+SRR11103286	SAMN14125135	S_T_96h	Plant sample from Vitis quinquangularis	Illumina HiSeq 2500 sequencing: S_T_96S_rep3
+SRR11103290	SAMN14125134	S_T_24h	Plant sample from Vitis quinquangularis	Illumina HiSeq 2500 sequencing: S_T_24S_rep2
+SRR11103282	SAMN14125131	S_C_24h	Plant sample from Vitis quinquangularis	Illumina HiSeq 2500 sequencing: S_C_24S_rep3
+SRR11103291	SAMN14125134	S_T_24h	Plant sample from Vitis quinquangularis	Illumina HiSeq 2500 sequencing: S_T_24S_rep1
+SRR11103284	SAMN14125131	S_C_24h	Plant sample from Vitis quinquangularis	Illumina HiSeq 2500 sequencing: S_C_24S_rep1
+SRR11103287	SAMN14125135	S_T_96h	Plant sample from Vitis quinquangularis	Illumina HiSeq 2500 sequencing: S_T_96S_rep2
+SRR11103292	SAMN14125133	S_T_6h	Plant sample from Vitis quinquangularis	Illumina HiSeq 2500 sequencing: S_T_6S_rep3
+SRR11103295	SAMN14125130	S_C_6h	Plant sample from Vitis quinquangularis	Illumina HiSeq 2500 sequencing: S_C_6S_rep1
+SRR11103278	SAMN14125133	S_T_6h	Plant sample from Vitis quinquangularis	Illumina HiSeq 2500 sequencing: S_T_6S_rep1
+SRR11103279	SAMN14125132	S_C_96h	Plant sample from Vitis quinquangularis	Illumina HiSeq 2500 sequencing: S_C_96S_rep3
+SRR11103280	SAMN14125132	S_C_96h	Plant sample from Vitis quinquangularis	Illumina HiSeq 2500 sequencing: S_C_96S_rep2
+SRR11103281	SAMN14125132	S_C_96h	Plant sample from Vitis quinquangularis	Illumina HiSeq 2500 sequencing: S_C_96S_rep1
+SRR11103288	SAMN14125135	S_T_96h	Plant sample from Vitis quinquangularis	Illumina HiSeq 2500 sequencing: S_T_96S_rep1
+SRR11103289	SAMN14125134	S_T_24h	Plant sample from Vitis quinquangularis	Illumina HiSeq 2500 sequencing: S_T_24S_rep3
+SRR11103293	SAMN14125133	S_T_6h	Plant sample from Vitis quinquangularis	Illumina HiSeq 2500 sequencing: S_T_6S_rep2
+SRR11103294	SAMN14125130	S_C_6h	Plant sample from Vitis quinquangularis	Illumina HiSeq 2500 sequencing: S_C_6S_rep2
