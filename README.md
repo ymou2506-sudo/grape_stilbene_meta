@@ -2,8 +2,7 @@
 
 Analysis code for
 
-> Yang X., Yang M. **Conserved MYB–WRKY cis-regulatory grammar and candidate regulators
-> of grapevine stilbene biosynthesis: a 13-study cross-species meta-analysis.**
+> Yang X., Yang M. **Stilbene synthase induction is a reproducible response to powdery mildew but not a general stress response in grapevine: a meta-analysis of 13 transcriptome studies.**
 
 A purely computational study: 17 public grapevine stress/elicitor transcriptome studies
 were audited, 13 studies (521 samples: 467 RNA-seq, 54 microarray) were re-processed

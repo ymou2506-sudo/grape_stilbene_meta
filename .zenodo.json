@@ -1,7 +1,7 @@
 {
   "title": "grape_stilbene_meta: code and analysis data for a 13-study cross-species meta-analysis of grapevine stilbene regulation",
   "upload_type": "software",
-  "description": "Analysis pipeline (R and Python), configuration, curated reference tables and derived results (gene-level expression matrices for 521 samples, per-study differential expression, random-effects meta-analysis, WGCNA, machine-learning rankings, consensus regulator ranking and network, promoter-motif and GO/KEGG enrichment) for: Yang X, Yang M. Conserved MYB–WRKY cis-regulatory grammar and candidate regulators of grapevine stilbene biosynthesis: a 13-study cross-species meta-analysis. Raw sequencing and microarray data are public in NCBI SRA/GEO and figshare (accessions in datasets/studies.tsv).",
+  "description": "Analysis pipeline (R and Python), configuration, curated reference tables and derived results (gene-level expression matrices for 521 samples, per-study differential expression, random-effects meta-analysis, WGCNA, machine-learning rankings, consensus regulator ranking and network, promoter-motif and GO/KEGG enrichment) for: Yang X, Yang M. Stilbene synthase induction is a reproducible response to powdery mildew but not a general stress response in grapevine: a meta-analysis of 13 transcriptome studies. Raw sequencing and microarray data are public in NCBI SRA/GEO and figshare (accessions in datasets/studies.tsv).",
   "creators": [
     {"name": "Yang, Xianlong", "affiliation": "College of Horticulture, Gansu Agricultural University"},
     {"name": "Yang, Mingqiang", "affiliation": "College of Landscape Architecture and Horticulture, Southwest Forestry University"}
