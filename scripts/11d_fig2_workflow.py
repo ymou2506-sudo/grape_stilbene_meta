@@ -139,7 +139,7 @@ text(CX+CW/2, 73.6, "mean of 3 scaled evidence streams", size=8.3,
      color=LIGHT, ha="center")
 text(CX+CW/2, 70.6, "meta  +  WGCNA  +  ML", size=9.2, color="white",
      weight="bold", ha="center")
-text(CX+CW/2, 67.4, "n_pools records independent support", size=8.0,
+text(CX+CW/2, 67.4, "n_pools records supporting streams", size=8.0,
      color=LIGHT, ha="center")
 text(CX+CW/2, 64.6, "\u2192 tiered candidate list", size=8.6, color="white",
      ha="center", style="italic")
@@ -160,7 +160,7 @@ text(CX+1.4, 33.6,
 text(CX+1.4, 30.8,
      "VvMYB14/15, VvWRKY24 (= WRKY33), VviTCP14", size=8.3)
 text(CX+1.4, 27.2,
-     "Mechanistic anchors:", size=8.4, color=NAVY, weight="bold")
+     "Promoter and functional support:", size=8.4, color=NAVY, weight="bold")
 text(CX+1.4, 24.4,
      "AC-element / extended W-box enrichment", size=8.1)
 text(CX+1.4, 22.3,
@@ -184,7 +184,7 @@ box(1.5, 16, 35, 12, "#f4f7fa", ec=GREY, lw=1.0)
 text(19, 25.6, "Sensitivity track (S06, analysed separately)", size=8.6,
      color=GREY, weight="bold", ha="center")
 text(19, 22.4,
-     "Constitutive defence in resistant V. piasezkii 'Baishui-40':",
+     "Time course in resistant V. piasezkii 'Baishui-40':",
      size=7.9, color="#445566", ha="center")
 text(19, 19.6,
      "high baseline STS \u2192 decline post inoculation; included as sensitivity analysis only",
